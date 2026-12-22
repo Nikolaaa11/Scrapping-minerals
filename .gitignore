@@ -17,3 +17,6 @@ node_modules/
 .next/
 __pycache__/
 .venv/
+
+# Información comercial privada
+/privado/
