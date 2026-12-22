@@ -1,0 +1,19 @@
+# Datos recolectados y contactos: nunca en git
+/data/
+/exports/
+*.sqlite
+*.db
+*.dump
+*.xlsx
+*.csv
+!**/fixtures/*.csv
+
+# Secretos
+.env
+.env.*
+!.env.example
+
+node_modules/
+.next/
+__pycache__/
+.venv/
