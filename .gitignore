@@ -6,6 +6,8 @@
 *.dump
 *.xlsx
 *.csv
+!/fuentes/*.csv
+!/web/downloads/*.csv
 !**/fixtures/*.csv
 
 # Secretos

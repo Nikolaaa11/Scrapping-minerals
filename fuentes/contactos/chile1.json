@@ -1,0 +1,721 @@
+[
+ {
+  "empresa": "CL-corporacion-nacional-cobre",
+  "sitio": "https://www.codelco.com/",
+  "sitio_fuente": "https://codelco.com/nosotros/oficinas-y-representantes/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(56-2) 2690 3000",
+    "fuente": "https://codelco.com/nosotros/oficinas-y-representantes/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Huérfanos 1270, Casilla Postal 150-D, Santiago, Chile",
+    "fuente": "https://codelco.com/nosotros/oficinas-y-representantes/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "proveedores",
+    "valor": "+56 227120247",
+    "fuente": "https://www.codelco.com/prontus_codelco/site/docs/20230628/20230628153213/procesoinscripcionproveedores_esp2__1_.pdf",
+    "oficial": true
+   }
+  ],
+  "nota": "La mesa de ayuda de abastecimiento también figura con el correo portalcompras@codelco.cl en resultados de codelco.com, pero no se pudo identificar la página exacta.",
+  "nota_fuente": "https://www.codelco.com/proveedores"
+ },
+ {
+  "empresa": "CL-nacional-mineria",
+  "sitio": "https://www.enami.cl/",
+  "sitio_fuente": "https://www.enami.cl/SobreENAMI/Pages/Donde-Estamos.aspx",
+  "canales": [],
+  "nota": "Los resultados (enami.cl y guiaminera.cl) muestran estos datos, sin que se pudiera identificar la página exacta de cada uno: Copiapó, Colipí 260, (56-52) 2536199, oficinadepartes@enami.cl; Santiago, Mac Iver 459, (56-2) 2435 5000, info@enami.cl. Varias de las fuentes son de 2009 a 2015: confirmar en la página \"Dónde Estamos\". No confundir con ENAMI EP de Ecuador.",
+  "nota_fuente": "https://www.enami.cl/SobreENAMI/Pages/Donde-Estamos.aspx"
+ },
+ {
+  "empresa": "CL-albemarle",
+  "sitio": "https://www.albemarle.com/cl/es",
+  "sitio_fuente": "https://albemarle.com/au/en/global-locations/chile",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+56.55.235.1008",
+    "fuente": "https://www.albemarle.com/us/en/location/santiago-chile",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Av. Apoquindo 2730, Torre 1, piso 10, Las Condes, Santiago de Chile",
+    "fuente": "https://www.albemarle.com/us/en/location/santiago-chile",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+56.55.234.1500",
+    "fuente": "https://albemarle.com/au/en/global-locations/chile",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Avenida Héctor Gómez Cobo 975, lote 4, Antofagasta, Chile",
+    "fuente": "https://www.albemarle.com/cl/en/location/la-negra-chile",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "proveedores",
+    "valor": "proveedores.rwl@albemarle.com",
+    "fuente": "https://www.albemarle.com/sites/default/files/2026-08/albemarle-chile-invoicing-guide-2026-es.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "formulario",
+    "area": "general",
+    "valor": "https://www.albemarle.com/cl/en/contact-us-4",
+    "fuente": "https://www.albemarle.com/cl/en/contact-us-4",
+    "oficial": true
+   }
+  ],
+  "nota": "El correo de proveedores corresponde a cuentas por pagar (facturación), no a compras.",
+  "nota_fuente": "https://www.albemarle.com/sites/default/files/2026-08/albemarle-chile-invoicing-guide-2026-es.pdf"
+ },
+ {
+  "empresa": "CL-sqm-salar",
+  "sitio": "https://sqm.com/en/",
+  "sitio_fuente": "https://www.sqm.com/en/contact/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+56 2 2425-2000",
+    "fuente": "https://ir.sqm.com/system/files-encrypted/nasdaq_kms/assets/2024/12/20/9-41-18/sqm-2023-12-31-20f_esp.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "El Trovador 4285, piso 6, Las Condes, Santiago",
+    "fuente": "https://ir.sqm.com/system/files-encrypted/nasdaq_kms/assets/2024/12/20/9-41-18/sqm-2023-12-31-20f_esp.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "inversionistas",
+    "valor": "ir@sqm.com",
+    "fuente": "https://ir.sqm.com/English/contacts/ir-contacts/default.aspx",
+    "oficial": true
+   }
+  ],
+  "nota": "Canales corporativos de la matriz SQM. El portal de proveedores está en sqm.com/en/portal-proveedores.",
+  "nota_fuente": "https://sqm.com/en/portal-proveedores"
+ },
+ {
+  "empresa": "CL-quiborax",
+  "sitio": "https://quiborax.com/",
+  "sitio_fuente": "https://quiborax.com/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "comercial",
+    "valor": "+56 2 23612100",
+    "fuente": "https://quiborax.com/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "comercial",
+    "valor": "sales@quiborax.com",
+    "fuente": "https://quiborax.com/es/products",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Alonso de Córdova 2700 Suite 31, Santiago, Chile",
+    "fuente": "https://quiborax.com/",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "CL-escondida",
+  "sitio": "https://www.bhp.com/",
+  "sitio_fuente": "https://www.bhp.com/es/what-we-do/global-locations/offices",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+56 22579 5000",
+    "fuente": "https://www.bhp.com/es/what-we-do/global-locations/offices",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Cerro El Plomo 6000, Las Condes 7560623, Chile",
+    "fuente": "https://www.bhp.com/es/what-we-do/global-locations/offices",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Avda. de la Minería 501, Antofagasta, Chile",
+    "fuente": "https://www.bhp.com/es/-/media/documents/media/reports-and-presentations/2021/211027_chilesustainabilityreport2020_en.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "comunidad",
+    "valor": "Contacto.comunidades@bhp.com",
+    "fuente": "https://www.bhp.com/sustainability/communities/local-communities",
+    "oficial": true
+   }
+  ],
+  "nota": "Los proveedores nuevos o existentes gestionan su perfil en la plataforma GCMS de BHP.",
+  "nota_fuente": "https://www.bhp.com/es/suppliers/new-and-existing-suppliers"
+ },
+ {
+  "empresa": "CL-lundin-mining",
+  "sitio": "https://lundinmining.com/",
+  "sitio_fuente": "https://www.lundinmining.com/about/contact/",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@lundinmining.com",
+    "fuente": "https://lundinmining.com/_resources/pdfs/technical_reports/technical_report_candelaria.pdf?v=061309",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+1 416 342 5560",
+    "fuente": "https://lundinmining.com/_resources/pdfs/technical_reports/technical_report_candelaria.pdf?v=022507",
+    "oficial": true
+   }
+  ],
+  "nota": "Canales corporativos (Toronto) tomados de un informe técnico antiguo; no se halló teléfono ni correo de la operación en Chile.",
+  "nota_fuente": "https://lundinmining.com/_resources/pdfs/technical_reports/technical_report_candelaria.pdf?v=061309"
+ },
+ {
+  "empresa": "CL-carmen-andacollo",
+  "sitio": "https://www.teck.com/",
+  "sitio_fuente": "https://www.teck.com/acerca-de-es/contacto-es/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "56.51.431.589",
+    "fuente": "https://www.teck.com/acerca-de-es/contacto-es/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Camino a Chepiquilla s/n, Andacollo, Región de Coquimbo, Chile",
+    "fuente": "https://www.teck.com/acerca-de-es/contacto-es/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "56 2 2 4645700",
+    "fuente": "https://www.teck.com/acerca-de-es/contacto-es/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Alonso de Córdova 4580, Piso 10, Las Condes, Santiago, Chile",
+    "fuente": "https://www.teck.com/acerca-de-es/contacto-es/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "inversionistas",
+    "valor": "investors@teck.com",
+    "fuente": "https://www.teck.com/acerca-de-es/contacto-es/",
+    "oficial": true
+   }
+  ],
+  "nota": "El teléfono 56 2 2 4645700 y la dirección de Las Condes son de la oficina de Teck en Santiago. Teck tiene una red de proveedores locales con Corfo en Andacollo.",
+  "nota_fuente": "https://reporteminero.cl/noticia/noticias/2026/09/red-proveedores-teck-cda-corfo-certifica-diez-empresas-andacollo"
+ },
+ {
+  "empresa": "CL-lomas-bayas",
+  "sitio": "https://www.glencore.cl/operaciones-y-empresas-conjuntas/compania-minera-lomas-bayas",
+  "sitio_fuente": "https://www.glencore.cl/operaciones-y-empresas-conjuntas/compania-minera-lomas-bayas",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "proveedores",
+    "valor": "proveedores@glencore.cl",
+    "fuente": "https://portalproveedores.glencore.cl/cmlb/login.aspx",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "comunidad",
+    "valor": "comunicaciones.lomasbayas@glencore.cl",
+    "fuente": "https://minedocs.com/24/Lomas-Bayas-SR-2021.pdf",
+    "oficial": false
+   }
+  ],
+  "nota": "El correo de comunicaciones procede del reporte de sostenibilidad 2021, alojado en un sitio de terceros.",
+  "nota_fuente": "https://minedocs.com/24/Lomas-Bayas-SR-2021.pdf"
+ },
+ {
+  "empresa": "CL-mantos-oro",
+  "sitio": "https://www.kinrosschile.cl/",
+  "sitio_fuente": "https://www.kinrosschile.cl/contacto/default.aspx",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+56 52 2523402",
+    "fuente": "https://www.kinrosschile.cl/contacto/default.aspx",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Avenida Los Carrera 6651, Copiapó, Región de Atacama",
+    "fuente": "https://www.kinrosschile.cl/contacto/default.aspx",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "proveedores",
+    "valor": "Proveedores.Chile@Kinross.com",
+    "fuente": "https://www.kinrosschile.cl/proveedores/comunicacin-con-el-proveedor/default.aspx",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "proveedores",
+    "valor": "Administracion.Proveedores@Kinross.com",
+    "fuente": "https://www.kinrosschile.cl/proveedores/comunicacin-con-el-proveedor/default.aspx",
+    "oficial": true
+   }
+  ],
+  "nota": "Canales de Kinross Chile, matriz. Proveedores.Chile es para facturación; Administracion.Proveedores, para documentos de garantía.",
+  "nota_fuente": "https://www.kinrosschile.cl/proveedores/comunicacin-con-el-proveedor/default.aspx"
+ },
+ {
+  "empresa": "CL-abra",
+  "sitio": "https://www.elabra.cl/",
+  "sitio_fuente": "https://www.elabra.cl/contacto/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(+562) 2873 1200",
+    "fuente": "https://www.elabra.cl/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Rosario Norte 100, piso 17, Las Condes, Santiago",
+    "fuente": "https://www.elabra.cl/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(+5655) 281 8886",
+    "fuente": "https://www.elabra.cl/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Av. Chorrillos 1631, Edificio Business Park, Piso 6, Torre 1, Calama",
+    "fuente": "https://www.elabra.cl/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "comunidad",
+    "valor": "consultascomunidades.elabra@fmi.com",
+    "fuente": "https://www.elabra.cl/procedimiento-de-retroalimentacion/",
+    "oficial": true
+   },
+   {
+    "tipo": "formulario",
+    "area": "general",
+    "valor": "https://www.elabra.cl/contacto/",
+    "fuente": "https://www.elabra.cl/procedimiento-de-retroalimentacion/",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "CL-complejo-metalurgico-altonorte",
+  "sitio": "https://www.glencore.cl/operaciones-y-empresas-conjuntas/complejo-metalurgico-altonorte",
+  "sitio_fuente": "https://www.glencore.cl/operaciones-y-empresas-conjuntas/complejo-metalurgico-altonorte",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "proveedores",
+    "valor": "+56552628321",
+    "fuente": "https://portalproveedores.glencore.cl/alto/login.aspx",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "comunidad",
+    "valor": "comunicaciones.altonorte@glencore.cl",
+    "fuente": "https://www.glencore.cl/.rest/api/v1/documents/f509bfd36c58c4c4c75224fd0a4323e0/Reporte%2BSostenibilidad%2BAltonorte%2B2024.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Panamericana Norte Km 1.348, sector La Negra, Antofagasta",
+    "fuente": "https://glencore.com/.rest/api/v1/documents/2957b5a8ec50680417a9f19f18bae583/Altonorte-informe-de-gesti%C3%B3n-y-sostenibilidad-2021.pdf",
+    "oficial": true
+   }
+  ],
+  "nota": "El teléfono de proveedores atiende consultas de facturas, lunes a viernes de 16:00 a 17:00. Se omitió el teléfono general del informe 2021 (+56 2 2628100) porque parece incompleto o con código de área errado.",
+  "nota_fuente": "https://glencore.com/.rest/api/v1/documents/2957b5a8ec50680417a9f19f18bae583/Altonorte-informe-de-gesti%C3%B3n-y-sostenibilidad-2021.pdf"
+ },
+ {
+  "empresa": "CL-lumina-copper-chile",
+  "sitio": "https://www.caserones.cl/",
+  "sitio_fuente": "https://www.caserones.cl/proveedores/",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "proveedores",
+    "valor": "pagos.lundin@lundinmining.com",
+    "fuente": "https://www.caserones.cl/proveedores/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Avenida Isidora Goyenechea 2800, Piso 20 – Oficina 2001, Las Condes, Santiago",
+    "fuente": "https://www.caserones.cl/wp-content/uploads/2025/08/Informe-Red-Flag-2024.pdf",
+    "oficial": true
+   }
+  ],
+  "nota": "El correo de proveedores es para consultas de pago. En páginas de caserones.cl figuran además el teléfono (56 2) 2628 5000 y el correo de comunidades informaciones@caserones.cl, sin que se pudiera identificar la página exacta.",
+  "nota_fuente": "https://www.caserones.cl/proveedores/"
+ },
+ {
+  "empresa": "CL-molibdenos-metales",
+  "sitio": "https://molymet.com/",
+  "sitio_fuente": "https://molymet.com/en/presencia/oficinas-comerciales/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "comercial",
+    "valor": "+56 2 2937 6600",
+    "fuente": "https://molymet.com/en/presencia/oficinas-comerciales/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "comercial",
+    "valor": "contacto@molymet.cl",
+    "fuente": "https://molymet.com/en/presencia/oficinas-comerciales/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Camino Nos a los Morros 66, San Bernardo",
+    "fuente": "https://molymet.com/en/presencia/oficinas-comerciales/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@molymet.cl",
+    "fuente": "https://molymet.com/wp-content/uploads/2024/06/Memoria-Molymet-2023-ING-v4-compressed.pdf",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "CL-florida",
+  "sitio": "https://panamericansilver.com/operations/gold-segment/minera-florida/",
+  "sitio_fuente": "https://panamericansilver.com/operations/gold-segment/minera-florida/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+56 2 2428 2200",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Cerro Colorado 5240, Torres del Parque II Piso 9, Las Condes, RM",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@panamericansilver.com",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "inversionistas",
+    "valor": "ir@panamericansilver.com",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   }
+  ],
+  "nota": "Teléfono y dirección son de la oficina de Pan American Silver en Chile (Minera Yamana Chile SpA); los correos son corporativos de Vancouver.",
+  "nota_fuente": "https://panamericansilver.com/about/contact/"
+ },
+ {
+  "empresa": "CL-manganesos-atacama",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [],
+  "nota": "Ningún resultado menciona a esta empresa por su nombre.",
+  "nota_fuente": null
+ },
+ {
+  "empresa": "CL-punta-cobre",
+  "sitio": "https://www.pucobre.cl/",
+  "sitio_fuente": "https://www.pucobre.cl/contacto/",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "proveedores",
+    "valor": "proveedores@pucobre.cl",
+    "fuente": "https://www.pucobre.cl/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(+56) 52 220 5800",
+    "fuente": "https://www.pucobre.cl/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Rancagua 200, Copiapó",
+    "fuente": "https://www.pucobre.cl/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(+56) 22 666 9800",
+    "fuente": "https://www.pucobre.cl/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "El Bosque Sur 130, Piso 14, Las Condes",
+    "fuente": "https://www.pucobre.cl/contacto/",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "CL-cerro-bayo",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "inversionistas",
+    "valor": "+61 8 6243 6542",
+    "fuente": "https://weissratings.com/en/stock/adslf-otc-pk/profile",
+    "oficial": false
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "8 Richardson Street, Level 2, West Perth, WA 6005",
+    "fuente": "https://weissratings.com/en/stock/adslf-otc-pk/profile",
+    "oficial": false
+   }
+  ],
+  "nota": "El yacimiento cerró en 2022 y hoy lo reactiva Andean Silver (Australia); los canales son de esa matriz. Sus comunicados a la bolsa ASX citan info@andeansilver.com, sin que se pudiera identificar el documento exacto.",
+  "nota_fuente": "https://www.reporteminero.cl/noticia/noticias/2026/11/andean-silver-reactiva-cerro-bayo-plata-oro-aysen"
+ },
+ {
+  "empresa": "CL-cemin",
+  "sitio": "https://www.cemin.com/",
+  "sitio_fuente": "https://www.cemin.com/contacto/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+56 2 2471 3600",
+    "fuente": "https://www.cemin.com/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "contacto@cemin.com",
+    "fuente": "https://www.cemin.com/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Miraflores 178, Santiago de Chile",
+    "fuente": "https://www.cemin.com/contacto/",
+    "oficial": true
+   }
+  ],
+  "nota": "No confundir con cemin.cl, que es un centro médico de Villa Alemana.",
+  "nota_fuente": "https://cemin.cl/"
+ },
+ {
+  "empresa": "CL-korea-resources",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Badajoz 130, oficina 605, Las Condes, Santiago",
+    "fuente": "https://www.portalchile.org/diario-oficial/2022/04/06/korea-mine-rehabilitation-and-mineral-resources-agencia-en-chile-59-175-150-6-2110368",
+    "oficial": false
+   }
+  ],
+  "nota": "La agencia en Chile figura desde 2022 como Korea Mine Rehabilitation and Mineral Resources (KOMIR). No se confirmó que conserve la mina Estrellita.",
+  "nota_fuente": "https://www.portalchile.org/diario-oficial/2022/04/06/korea-mine-rehabilitation-and-mineral-resources-agencia-en-chile-59-175-150-6-2110368"
+ },
+ {
+  "empresa": "CL-franke",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [],
+  "nota": "KGHM vendió el 100% de SCM Franke a Grupo Minero Las Cenizas en 2022. No se halló contacto vigente; solo un directorio con datos sin fecha.",
+  "nota_fuente": "https://mccarthy.ca/en/work/cases/kghm-international-ltd-sells-100-its-shares-scm-franke"
+ },
+ {
+  "empresa": "CL-acf",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [],
+  "nota": "Solo aparecieron un portal de soporte sin datos de contacto y un informe de fiscalización de 2015 con un correo nominal, que se omitió. La relación con acfnitratos.cl no está confirmada.",
+  "nota_fuente": "https://soporte.acfminera.cl/"
+ },
+ {
+  "empresa": "CL-michilla",
+  "sitio": "https://minerahmc.cl/en/home/",
+  "sitio_fuente": "https://minerahmc.cl/en/michilla-mine-site/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+56 228969179",
+    "fuente": "https://minerahmc.cl/en/michilla-mine-site/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "hmc@minerahmc.cl",
+    "fuente": "https://firma.sea.gob.cl/publicaciones/2023/10/31/1698783836_2160409548",
+    "oficial": false
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "56 2 28969150",
+    "fuente": "https://firma.sea.gob.cl/publicaciones/2023/10/31/1698783836_2160409548",
+    "oficial": false
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Asturias 280, oficina 401, Las Condes, Santiago",
+    "fuente": "https://firma.sea.gob.cl/publicaciones/2023/10/31/1698783836_2160409548",
+    "oficial": false
+   }
+  ],
+  "nota": "Antofagasta plc vendió Michilla a Haldeman Mining Company (HMC) en 2016; los canales son de HMC.",
+  "nota_fuente": "https://www.miningweekly.com/article/antofagasta-sells-michilla-legacy-mine-for-52m-2016-11-26"
+ },
+ {
+  "empresa": "CL-cosayach-nitratos",
+  "sitio": "https://www.cosayach.cl/?lang=es",
+  "sitio_fuente": "https://www.cosayach.cl/contacto/?lang=es",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+56 2 25406049",
+    "fuente": "https://www.cosayach.cl/contacto/?lang=es",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "comercial",
+    "valor": "sales@cosayach.cl",
+    "fuente": "https://www.cosayach.cl/contacto/?lang=es",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Amunategui 178, piso 6, Santiago de Chile",
+    "fuente": "https://www.cosayach.cl/contacto/?lang=es",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "CL-capacho-viejo",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [],
+  "nota": "Sin canal institucional verificable. La empresa tramita ambientalmente la reactivación de su faena en Tocopilla (2026).",
+  "nota_fuente": "https://www.reporteminero.cl/noticia/noticias/2026/07/capacho-viejo-reactivacion-faena-minera-seia-tocopilla"
+ },
+ {
+  "empresa": "CL-pacifico",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [],
+  "nota": "Ningún resultado identifica a esta empresa. No confundir con Compañía Minera del Pacífico (CMP), productora de hierro.",
+  "nota_fuente": null
+ },
+ {
+  "empresa": "CL-bahia-inglesa",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [],
+  "nota": "Sin resultados con el nombre de esta sociedad. Bifox desarrolla el proyecto de fosfato Selaqueos en Bahía Inglesa, pero no se confirmó que sea la misma titular.",
+  "nota_fuente": "https://www.bcinsight.crugroup.com/2026/06/17/bifox-secures-bayovar-9-phosphate-rock-project/"
+ }
+]

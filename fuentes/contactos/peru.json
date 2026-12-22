@@ -1,0 +1,1022 @@
+[
+ {
+  "empresa": "PE-minas-buenaventura",
+  "sitio": "https://buenaventura.com/",
+  "sitio_fuente": "https://buenaventura.com/en/contacto/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(511) 419 2500",
+    "fuente": "https://buenaventura.com/en/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Las Begonias 415, Piso 19, San Isidro, Lima",
+    "fuente": "https://buenaventura.com/en/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "inversionistas",
+    "valor": "valores.bvn@buenaventura.pe",
+    "fuente": "https://buenaventura.com/wp-content/uploads/2024/09/kit2024-1.pdf",
+    "oficial": true
+   }
+  ],
+  "nota": "El correo de valores proviene de un aviso a accionistas de 2024.",
+  "nota_fuente": "https://buenaventura.com/wp-content/uploads/2024/09/kit2024-1.pdf"
+ },
+ {
+  "empresa": "PE-minsur",
+  "sitio": "https://www.minsur.com",
+  "sitio_fuente": "https://stportalwebminsurprd.blob.core.windows.net/documentos/File_c776e38b-fbf0-4992-8148-2c683c929076",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(511) 215-8330",
+    "fuente": "https://stportalwebminsurprd.blob.core.windows.net/documentos/File_c776e38b-fbf0-4992-8148-2c683c929076",
+    "oficial": false
+   },
+   {
+    "tipo": "correo",
+    "area": "comunidad",
+    "valor": "aacc@minsur.com",
+    "fuente": "https://stportalwebminsurprd.blob.core.windows.net/documentos/File_c776e38b-fbf0-4992-8148-2c683c929076",
+    "oficial": false
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Calle Bernini 149, Int. 501-A, San Borja, Lima, Perú",
+    "fuente": "https://stportalwebminsurprd.blob.core.windows.net/documentos/File_c776e38b-fbf0-4992-8148-2c683c929076",
+    "oficial": false
+   }
+  ],
+  "nota": "Datos del Reporte de Sostenibilidad 2024 de Minsur, alojado en un servidor externo al dominio minsur.com.",
+  "nota_fuente": "https://stportalwebminsurprd.blob.core.windows.net/documentos/File_c776e38b-fbf0-4992-8148-2c683c929076"
+ },
+ {
+  "empresa": "PE-southern-peru-copper",
+  "sitio": "https://southerncoppercorp.com/",
+  "sitio_fuente": "https://southerncoppercorp.com/wp-content/uploads/2024/02/riesgo.pdf",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+(511) 512-0440",
+    "fuente": "https://southerncoppercorp.com/wp-content/uploads/2024/02/riesgo.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Av. Caminos del Inca 171, Lima 15038 – Perú",
+    "fuente": "https://southerncoppercorp.com/wp-content/uploads/2024/02/riesgo.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "inversionistas",
+    "valor": "southerncopper@southernperu.com.pe",
+    "fuente": "https://southerncoppercorp.com/wp-content/uploads/2026/04/np260428.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "inversionistas",
+    "valor": "+(602) 264-1375",
+    "fuente": "https://southerncoppercorp.com/wp-content/uploads/2026/04/np260428.pdf",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "PE-volcan",
+  "sitio": "https://www.volcan.com.pe/",
+  "sitio_fuente": "https://www.volcan.com.pe/",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "contacto@volcan.com.pe",
+    "fuente": "https://www.volcan.com.pe/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+51 1 416 7000",
+    "fuente": "https://stockanalysis.com/quote/bvl/VOLCABC1/company/",
+    "oficial": false
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Av. Manuel Olguín 373, Lima",
+    "fuente": "https://stockanalysis.com/quote/bvl/VOLCABC1/company/",
+    "oficial": false
+   }
+  ],
+  "nota": "Teléfono y dirección provienen de un perfil bursátil de terceros; confirmar vigencia.",
+  "nota_fuente": "https://stockanalysis.com/quote/bvl/VOLCABC1/company/"
+ },
+ {
+  "empresa": "PE-ares",
+  "sitio": "https://www.hochschildmining.com/es/",
+  "sitio_fuente": "https://www.hochschildmining.com/es/contactos/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+511 317 2000",
+    "fuente": "https://www.hochschildmining.com/es/contactos/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Calle La Colonia No. 180, Urb. El Vivero de Monterrico, Santiago de Surco, Lima 15023",
+    "fuente": "https://www.hochschildmining.com/es/contactos/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@hocplc.com",
+    "fuente": "https://www.hochschildmining.com/media/0m3nc3mh/hoc-2025-nom-final.pdf",
+    "oficial": true
+   }
+  ],
+  "nota": "Filial de Hochschild Mining plc; el correo es el general de la matriz.",
+  "nota_fuente": "https://www.bnamericas.com/es/perfil-empresa/compania-minera-ares-sac"
+ },
+ {
+  "empresa": "PE-nexa-resources-atacocha",
+  "sitio": "https://www.nexaresources.com/",
+  "sitio_fuente": "https://www.nexaresources.com/es/contacto/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+51 (511) 710-5500",
+    "fuente": "https://www.nexaresources.com/es/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "comercial",
+    "valor": "comercial_latam@nexaresources.com",
+    "fuente": "https://www.nexaresources.com/es/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "proveedores",
+    "valor": "gestaodefornecedores@nexaresources.com",
+    "fuente": "https://www.nexaresources.com/es/proveedores/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Av. Circunvalación del Golf los Incas, 170 - Santiago de Surco, Lima",
+    "fuente": "https://www.nexaresources.com/es/contacto/",
+    "oficial": true
+   }
+  ],
+  "nota": "Canales corporativos del grupo Nexa en Perú; no se hallaron canales propios de esta sociedad. Antes Compañía Minera Atacocha S.A.A.",
+  "nota_fuente": "https://bnamericas.com/en/company-profile/compania-minera-atacocha-saa"
+ },
+ {
+  "empresa": "PE-nexa-resources-porvenir",
+  "sitio": "https://www.nexaresources.com/",
+  "sitio_fuente": "https://www.nexaresources.com/es/contacto/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+51 (511) 710-5500",
+    "fuente": "https://www.nexaresources.com/es/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "comercial",
+    "valor": "comercial_latam@nexaresources.com",
+    "fuente": "https://www.nexaresources.com/es/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "proveedores",
+    "valor": "gestaodefornecedores@nexaresources.com",
+    "fuente": "https://www.nexaresources.com/es/proveedores/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Av. Circunvalación del Golf los Incas, 170 - Santiago de Surco, Lima",
+    "fuente": "https://www.nexaresources.com/es/contacto/",
+    "oficial": true
+   }
+  ],
+  "nota": "Canales corporativos del grupo Nexa en Perú; no se hallaron canales propios de esta sociedad.",
+  "nota_fuente": "https://www.nexaresources.com/es/contacto/"
+ },
+ {
+  "empresa": "PE-chungar",
+  "sitio": "https://www.volcan.com.pe/",
+  "sitio_fuente": "https://www.volcan.com.pe/",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "contacto@volcan.com.pe",
+    "fuente": "https://www.volcan.com.pe/",
+    "oficial": true
+   }
+  ],
+  "nota": "Filial de Volcan Compañía Minera; canal de la matriz. Antes Empresa Administradora Chungar S.A.C.",
+  "nota_fuente": "https://www.bnamericas.com/en/company-profile/empresa-administradora-chungar-sac"
+ },
+ {
+  "empresa": "PE-brocal",
+  "sitio": "https://www.elbrocal.pe/",
+  "sitio_fuente": "https://stockanalysis.com/quote/bvl/BROCALC1/company/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "511 419 2500",
+    "fuente": "https://stockanalysis.com/quote/bvl/BROCALC1/company/",
+    "oficial": false
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Calle Las Begonias 415, piso 19, Lima",
+    "fuente": "https://stockanalysis.com/quote/bvl/BROCALC1/company/",
+    "oficial": false
+   }
+  ],
+  "nota": "Datos de un perfil bursátil de terceros; el teléfono coincide con la central de su matriz, Buenaventura.",
+  "nota_fuente": "https://buenaventura.com/en/contacto/"
+ },
+ {
+  "empresa": "PE-agregados-calcareos",
+  "sitio": "https://comacsa.com.pe/",
+  "sitio_fuente": null,
+  "canales": [],
+  "nota": "Holcim compró el 100% de las acciones de Comacsa. El sitio proviene de la lista de entrada; no se halló ningún canal de contacto.",
+  "nota_fuente": "https://gestion.pe/noticias/comacsa/"
+ },
+ {
+  "empresa": "PE-inkabor",
+  "sitio": "https://www.inkabor.com/en/",
+  "sitio_fuente": "https://www.inkabor.com/en/contacto/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(054) 444400",
+    "fuente": "https://www.inkabor.com/en/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@inkabor.com",
+    "fuente": "https://www.inkabor.com/en/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "comercial",
+    "valor": "ventas@inkabor.com",
+    "fuente": "https://www.inkabor.com/en/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "proveedores",
+    "valor": "abastecimientos@inkabor.com",
+    "fuente": "https://www.inkabor.com/en/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Avenida Italia 101, Parque Industrial Río Seco, Cerro Colorado, Arequipa - Perú",
+    "fuente": "https://www.inkabor.com/en/contacto/",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "PE-nexa-resources-cajamarquilla",
+  "sitio": "https://www.nexaresources.com/",
+  "sitio_fuente": "https://www.nexaresources.com/es/contacto/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+51 (511) 710-5500",
+    "fuente": "https://www.nexaresources.com/es/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "comercial",
+    "valor": "comercial_latam@nexaresources.com",
+    "fuente": "https://www.nexaresources.com/es/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "proveedores",
+    "valor": "gestaodefornecedores@nexaresources.com",
+    "fuente": "https://www.nexaresources.com/es/proveedores/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Av. Circunvalación del Golf los Incas, 170 - Santiago de Surco, Lima",
+    "fuente": "https://www.nexaresources.com/es/contacto/",
+    "oficial": true
+   }
+  ],
+  "nota": "Canales corporativos del grupo Nexa en Perú; no se hallaron canales propios de esta sociedad.",
+  "nota_fuente": "https://www.nexaresources.com/es/contacto/"
+ },
+ {
+  "empresa": "PE-anglo-american-quellaveco",
+  "sitio": "https://peru.angloamerican.com/",
+  "sitio_fuente": "https://peru.angloamerican.com/es-es/contactanos",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(51 1) 614-6000",
+    "fuente": "https://peru.angloamerican.com/~/media/Files/A/Anglo-American-Group/Peru/documento-proveedores/Gua%20General%20para%20rdenes%20de%20Compra%20PE%20-%20Espaol.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "proveedores",
+    "valor": "proveedor.peru@angloamerican.com",
+    "fuente": "https://peru.angloamerican.com/~/media/Files/A/Anglo-American-Group/Peru/Guia-de-Inscripcion-para-Proveedores-Potenciales-20200805R1.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Calle Esquilache 371, piso 10, San Isidro, Lima",
+    "fuente": "https://peru.angloamerican.com/~/media/Files/A/Anglo-American-Group/Peru/documento-proveedores/Gua%20General%20para%20rdenes%20de%20Compra%20PE%20-%20Espaol.pdf",
+    "oficial": true
+   }
+  ],
+  "nota": "El correo de proveedores figura en una guía oficial de 2020; confirmar vigencia.",
+  "nota_fuente": "https://peru.angloamerican.com/~/media/Files/A/Anglo-American-Group/Peru/Guia-de-Inscripcion-para-Proveedores-Potenciales-20200805R1.pdf"
+ },
+ {
+  "empresa": "PE-antamina",
+  "sitio": "https://www.antamina.com/",
+  "sitio_fuente": "https://www.antamina.com/contactenos/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "01-2173000",
+    "fuente": "https://www.antamina.com/contactenos/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "comunicaciones@antamina.com",
+    "fuente": "https://www.antamina.com/contactenos/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "proveedores",
+    "valor": "A_AnaliticaCadena@antamina.com",
+    "fuente": "https://www.antamina.com/sobre-antamina/nuestras-operaciones/logistica/registro-de-proveedores/",
+    "oficial": true
+   },
+   {
+    "tipo": "formulario",
+    "area": "proveedores",
+    "valor": "https://portalproveedores.asip.antamina.com/",
+    "fuente": "https://www.antamina.com/sobre-antamina/nuestras-operaciones/logistica/registro-de-proveedores/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Av. El Derby #055, Edificio Cronos, Torre 1, Piso 8, Surco",
+    "fuente": "https://www.antamina.com/contactenos/",
+    "oficial": true
+   }
+  ],
+  "nota": "El correo de proveedores es para empresas ya registradas; las nuevas usan el portal.",
+  "nota_fuente": "https://www.antamina.com/sobre-antamina/nuestras-operaciones/logistica/registro-de-proveedores/"
+ },
+ {
+  "empresa": "PE-antapaccay",
+  "sitio": "https://www.glencoreperu.pe/operaciones/division-cobre/antapaccay/quienes-somos",
+  "sitio_fuente": "https://www.glencoreperu.pe/operaciones/division-cobre/antapaccay/quienes-somos",
+  "canales": [
+   {
+    "tipo": "formulario",
+    "area": "proveedores",
+    "valor": "https://www.glencoreperu.pe/proveedores",
+    "fuente": "https://www.glencoreperu.pe/proveedores",
+    "oficial": true
+   }
+  ],
+  "nota": "Página de proveedores de Glencore Perú, con enrolamiento de proveedores nuevos de Antapaccay. No se halló correo ni teléfono vigente.",
+  "nota_fuente": "https://www.glencoreperu.pe/proveedores"
+ },
+ {
+  "empresa": "PE-hudbay-peru",
+  "sitio": "https://hudbayminerals.com/peru/default.aspx",
+  "sitio_fuente": "https://hudbayminerals.com/peru/default.aspx",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "416.362.8181",
+    "fuente": "https://www.hudbayminerals.com/contact-us/default.aspx",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@hudbayminerals.com",
+    "fuente": "https://www.hudbayminerals.com/contact-us/default.aspx",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Suite 800 - 25 York Street, Toronto, ON M5J2V5, Canada",
+    "fuente": "https://www.hudbayminerals.com/contact-us/default.aspx",
+    "oficial": true
+   }
+  ],
+  "nota": "Canales de la matriz en Toronto, de una página que puede estar desactualizada; no se hallaron canales de la oficina en Perú.",
+  "nota_fuente": "https://www.hudbayminerals.com/contact-us/default.aspx"
+ },
+ {
+  "empresa": "PE-marcobre",
+  "sitio": "https://www.marcobre.com/",
+  "sitio_fuente": "https://www.marcobre.com/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(511) 617-1300",
+    "fuente": "https://www.marcobre.com/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "aacc@marcobre.com",
+    "fuente": "https://www.marcobre.com/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Jr. Lorenzo Bernini 149, Oficina 301, San Borja, Lima 27. Perú",
+    "fuente": "https://www.marcobre.com/",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "PE-chinalco-peru",
+  "sitio": "https://www.chinalco.com.pe/",
+  "sitio_fuente": "https://www.chinalco.com.pe/en/contact-us",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "708 8000",
+    "fuente": "https://www.chinalco.com.pe/en/contact-us",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "comunicaciones@chinalco.com.pe",
+    "fuente": "https://www.chinalco.com.pe/en/contact-us",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "proveedores",
+    "valor": "facturacion_proveedores@chinalco.com.pe",
+    "fuente": "https://proveedores.chinalco.com.pe/",
+    "oficial": true
+   },
+   {
+    "tipo": "formulario",
+    "area": "proveedores",
+    "valor": "https://proveedores.chinalco.com.pe/",
+    "fuente": "https://proveedores.chinalco.com.pe/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Santa Cruz N° 180, Torre A, San Isidro",
+    "fuente": "https://www.chinalco.com.pe/en/contact-us",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "PE-las-bambas",
+  "sitio": "https://www.lasbambas.com/",
+  "sitio_fuente": "https://www.lasbambas.com/contact-us",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+51 01 418-4444",
+    "fuente": "https://www.mmg.com/our-business/las-bambas/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "contacto.lasbambas@mmg.com",
+    "fuente": "https://www.mmg.com/our-business/las-bambas/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "comunicaciones.LasBambas@mmg.com",
+    "fuente": "https://www.lasbambas.com/contact-us",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Avenida El Derby #055, Edificio Cronos, Torre 3, Piso 9, Surco",
+    "fuente": "https://www.lasbambas.com/contact-us",
+    "oficial": true
+   }
+  ],
+  "nota": "Una versión del sitio lista 478-4444 en lugar de 418-4444; este último coincide en MMG y en la página de contacto en español.",
+  "nota_fuente": "https://www.mmg.com/our-business/las-bambas/"
+ },
+ {
+  "empresa": "PE-shouxin-peru",
+  "sitio": "https://www.shouxin.com.pe/",
+  "sitio_fuente": "https://www.shouxin.com.pe/",
+  "canales": [
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "República de Chile 262, piso 8, Jesús María, Lima",
+    "fuente": "https://shouxin.com.pe/cumplimiento.php",
+    "oficial": true
+   }
+  ],
+  "nota": "Solo se hallaron correos de cumplimiento, denuncias y selección de personal, que se omiten por no ser canales comerciales.",
+  "nota_fuente": "https://shouxin.com.pe/cumplimiento.php"
+ },
+ {
+  "empresa": "PE-cerro-verde",
+  "sitio": "https://www.cerroverde.pe/",
+  "sitio_fuente": "https://www.cerroverde.pe/mineria-cobre-molibdeno-arequipa-minera-contacto",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(+51) 54 381515",
+    "fuente": "https://www.cerroverde.pe/mineria-cobre-molibdeno-arequipa-minera-contacto",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "proveedores",
+    "valor": "proveedores@fmi.com",
+    "fuente": "https://www.cerroverde.pe/mineria-cobre-molibdeno-arequipa-minera-contacto",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "smcv@fmi.com",
+    "fuente": "https://www.cerroverde.pe/mineria-cobre-molibdeno-arequipa-minera-contacto",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Av. Alfonso Ugarte 304, Arequipa",
+    "fuente": "https://www.cerroverde.pe/mineria-cobre-molibdeno-arequipa-minera-contacto",
+    "oficial": true
+   }
+  ],
+  "nota": "Otra versión de la página de contacto indica CVE-GSC-Proveedores@fmi.com para proveedores; confirmar cuál está vigente.",
+  "nota_fuente": "https://www.cerroverde.pe/mineria-cobre-molibdeno-arequipa-minera-contacto"
+ },
+ {
+  "empresa": "PE-nexa-resources-peru",
+  "sitio": "https://www.nexaresources.com/",
+  "sitio_fuente": "https://www.nexaresources.com/es/contacto/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+51 (511) 710-5500",
+    "fuente": "https://www.nexaresources.com/es/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "comercial",
+    "valor": "comercial_latam@nexaresources.com",
+    "fuente": "https://www.nexaresources.com/es/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "proveedores",
+    "valor": "gestaodefornecedores@nexaresources.com",
+    "fuente": "https://www.nexaresources.com/es/proveedores/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Av. Circunvalación del Golf los Incas, 170 - Santiago de Surco, Lima",
+    "fuente": "https://www.nexaresources.com/es/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "inversionistas",
+    "valor": "+51 7105561",
+    "fuente": "https://riperu.nexaresources.com/investor-services/talk-to-ir/",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "PE-raura",
+  "sitio": "https://raura.com.pe/",
+  "sitio_fuente": "https://raura.com.pe/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(01) 215 8330, anexo 5301",
+    "fuente": "https://raura.com.pe/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "operaciones@raura.com.pe",
+    "fuente": "https://raura.com.pe/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Jr. Giovanni Batista Lorenzo Bernini 149, Of. 501-A, Torre Trazzo, San Borja, Lima, Perú",
+    "fuente": "https://raura.com.pe/",
+    "oficial": true
+   }
+  ],
+  "nota": "Según Mining Data Online, la empresa quedó bajo control de NFC (China) a inicios de 2026; los datos de contacto pueden ser anteriores al cambio.",
+  "nota_fuente": "https://miningdataonline.com/property/2368/Raura-Mine.aspx"
+ },
+ {
+  "empresa": "PE-miski-mayo-r-l",
+  "sitio": "https://www.miskimayo.com/",
+  "sitio_fuente": "https://miskimayo.com/direccion.htm",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(51-73) 283491",
+    "fuente": "https://miskimayo.com/direccion.htm",
+    "oficial": true
+   }
+  ],
+  "nota": "Las páginas del sitio dan direcciones de Lima distintas entre sí, y el correo publicado usa el dominio de Vale, que no es la propietaria actual; ambos se omiten.",
+  "nota_fuente": "https://bnamericas.com/en/company-profile/compania-minera-miski-mayo-srl"
+ },
+ {
+  "empresa": "PE-shahuindo",
+  "sitio": "https://panamericansilver.com/",
+  "sitio_fuente": "https://panamericansilver.com/about/contact/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+51 1 618-9700",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "inversionistas",
+    "valor": "ir@panamericansilver.com",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Ave. La Floresta 497 Of. 101 Charcarilla del Estanque, San Borja Lima 41, Lima 15037 Peru",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   }
+  ],
+  "nota": "Filial de Pan American Silver; canales de Pan American Silver Peru S.A.C. y de la matriz.",
+  "nota_fuente": "https://panamericansilver.com/about/contact/"
+ },
+ {
+  "empresa": "PE-catalina-huanca",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Av. Santo Toribio 173, San Isidro, Lima",
+    "fuente": "https://tramitesperu.com/empresas/catalina-huanca-sociedad-minera-s-a-c-20509551767/",
+    "oficial": false
+   }
+  ],
+  "nota": "Domicilio fiscal según un directorio de terceros; un aviso de prensa da otra oficina. No se halló sitio oficial, teléfono ni correo.",
+  "nota_fuente": "https://tramitesperu.com/empresas/catalina-huanca-sociedad-minera-s-a-c-20509551767/"
+ },
+ {
+  "empresa": "PE-los-quenuales",
+  "sitio": "https://alpayana.com/",
+  "sitio_fuente": "https://alpayana.com/en/contact/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(01) 610-1200",
+    "fuente": "https://alpayana.com/en/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "formulario",
+    "area": "proveedores",
+    "valor": "https://alpayana.com/portal-proveedores/",
+    "fuente": "https://alpayana.com/portal-proveedores/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Jr. Contralmirante Montero No. 429, Magdalena del Mar, Lima 15076",
+    "fuente": "https://alpayana.com/en/contact/",
+    "oficial": true
+   }
+  ],
+  "nota": "Hoy pertenece al grupo Alpayana; su portal de proveedores cubre Yauliyacu e Iscaycruz.",
+  "nota_fuente": "https://alpayana.com/portal-proveedores/"
+ },
+ {
+  "empresa": "PE-milpo",
+  "sitio": "https://www.nexaresources.com/",
+  "sitio_fuente": "https://www.nexaresources.com/es/contacto/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+51 (511) 710-5500",
+    "fuente": "https://www.nexaresources.com/es/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "comercial",
+    "valor": "comercial_latam@nexaresources.com",
+    "fuente": "https://www.nexaresources.com/es/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "proveedores",
+    "valor": "gestaodefornecedores@nexaresources.com",
+    "fuente": "https://www.nexaresources.com/es/proveedores/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Av. Circunvalación del Golf los Incas, 170 - Santiago de Surco, Lima",
+    "fuente": "https://www.nexaresources.com/es/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "inversionistas",
+    "valor": "+51 7105561",
+    "fuente": "https://riperu.nexaresources.com/investor-services/talk-to-ir/",
+    "oficial": true
+   }
+  ],
+  "nota": "Milpo pasó a llamarse Nexa Resources Perú. La mina Chapi fue vendida a Quilla Resources, por lo que estos canales ya no corresponden a esa mina.",
+  "nota_fuente": "https://www.rumbominero.com/peru/noticias/mineria/nexa-venta-de-mina-de-cobre-chapi-a-quilla-resources/"
+ },
+ {
+  "empresa": "PE-doe-run-peru-r-l",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [],
+  "nota": "Empresa en liquidación; las fuentes discrepan sobre quién es el liquidador vigente. No se hallaron canales de contacto.",
+  "nota_fuente": "https://www.infobae.com/peru/2025/11/17/doe-run-peru-alva-legal-asesoria-empresarial-es-el-nuevo-liquidador-de-los-ultimos-us20-millones-de-la-oroya/"
+ },
+ {
+  "empresa": "PE-pan-american-silver",
+  "sitio": "https://panamericansilver.com/",
+  "sitio_fuente": "https://panamericansilver.com/about/contact/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+51 1 618-9700",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "inversionistas",
+    "valor": "ir@panamericansilver.com",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Ave. La Floresta 497 Of. 101 Charcarilla del Estanque, San Borja Lima 41, Lima 15037 Peru",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "PE-condestable",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [],
+  "nota": "Rio2 completó el 30 de enero de 2026 la compra del 99,1% de Condestable a Southern Peaks Mining. No se hallaron canales propios ni de Rio2; los de la antigua dueña se omiten.",
+  "nota_fuente": "https://www.rio2.com/post/rio2-completes-acquisition-of-the-condestable-mine"
+ },
+ {
+  "empresa": "PE-santa-luisa",
+  "sitio": "https://cmslsa.com/",
+  "sitio_fuente": "https://cmslsa.com/contacto/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+51 1 221-2484",
+    "fuente": "https://cmslsa.com/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "formulario",
+    "area": "general",
+    "valor": "https://cmslsa.com/contacto/",
+    "fuente": "https://cmslsa.com/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Av. República de Panamá 3531, Piso 15, San Isidro, Lima",
+    "fuente": "https://cmslsa.com/contacto/",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "PE-casapalca",
+  "sitio": "https://alpayana.com/",
+  "sitio_fuente": "https://alpayana.com/en/contact/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(01) 610-1200",
+    "fuente": "https://alpayana.com/en/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "formulario",
+    "area": "proveedores",
+    "valor": "https://alpayana.com/portal-proveedores/",
+    "fuente": "https://alpayana.com/portal-proveedores/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Jr. Contralmirante Montero No. 429, Magdalena del Mar, Lima 15076",
+    "fuente": "https://alpayana.com/en/contact/",
+    "oficial": true
+   }
+  ],
+  "nota": "Compañía Minera Casapalca pasó a llamarse Alpayana a fines de 2019.",
+  "nota_fuente": "https://proactivo.com.pe/compania-minera-casapalca-ahora-es-alpayana/"
+ },
+ {
+  "empresa": "PE-malaga",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [],
+  "nota": "En mayo de 2013 Malaga advirtió que podría vender sus activos peruanos por problemas financieros; no se identificó al dueño actual ni canales vigentes.",
+  "nota_fuente": "https://www.miningweekly.com/article/malaga-could-sell-peruvian-tungsten-assets-as-financial-woes-deepen-2013-05-21"
+ },
+ {
+  "empresa": "PE-southern-peaks-mining-lp",
+  "sitio": "https://southernpeaksmining.com/",
+  "sitio_fuente": "https://southernpeaksmining.com/contact/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+511 200-5000",
+    "fuente": "https://southernpeaksmining.com/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@spm.pe",
+    "fuente": "https://southernpeaksmining.com/contact/",
+    "oficial": true
+   }
+  ],
+  "nota": "Vendió su participación de 99,1% en Condestable a Rio2 en enero de 2026; los canales pueden ser anteriores a la venta.",
+  "nota_fuente": "https://www.rio2.com/post/rio2-completes-acquisition-of-the-condestable-mine"
+ },
+ {
+  "empresa": "PE-corona",
+  "sitio": "https://www.mineracorona.com.pe/",
+  "sitio_fuente": "https://www.mineracorona.com.pe/contacto/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(511) 630-3100",
+    "fuente": "https://www.mineracorona.com.pe/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "contacto@sierrametals.com",
+    "fuente": "https://www.mineracorona.com.pe/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Av. Pedro de Osma Nº 450, Barranco, Lima, Perú",
+    "fuente": "https://www.mineracorona.com.pe/contacto/",
+    "oficial": true
+   }
+  ],
+  "nota": "Un perfil bursátil lista otro teléfono, 51 1610 1200; confirmar cuál está vigente.",
+  "nota_fuente": "https://stockanalysis.com/quote/bvl/MINCORI1/company/"
+ }
+]

@@ -17,6 +17,7 @@ empresa_que_contacta: ""      # quién escribe a las mineras
 producto_o_servicio: ""       # qué se ofrece y qué problema resuelve
 cliente_ideal: ""             # minerales, tamaño, etapa y proceso que más interesan
 cargos_objetivo: [Gerencia General, Operaciones, Planta/Procesos, Abastecimiento, Proyectos/Desarrollo]
+minerales_objetivo: criticos   # todo mineral en la lista crítica de EE. UU. 2025, UE 2023 o India 2023
 paises_fase_1: [Chile, Bolivia]
 paises_fase_2: [Perú, Argentina, Brasil, Colombia, México, Ecuador]
 paises_fase_3: [resto de Latinoamérica]
@@ -32,7 +33,7 @@ Si `producto_o_servicio` o `cliente_ideal` están vacíos, construye igual los d
 
 Actúa como arquitecto de software, ingeniero de datos geoespaciales e investigador de empresas mineras. Construye una aplicación web que funcione de verdad y me permita:
 
-1. Encontrar las empresas mineras de Latinoamérica, empezando por Chile y Bolivia.
+1. Encontrar todas las empresas que producen o exploran minerales críticos en Latinoamérica, empezando por Chile y Bolivia.
 2. Ver en un mapa sus faenas, plantas, proyectos y concesiones.
 3. Saber quién es quién: razón social, matriz, filiales, operador y titular.
 4. Llegar al contacto profesional más directo que se pueda respaldar con una fuente.

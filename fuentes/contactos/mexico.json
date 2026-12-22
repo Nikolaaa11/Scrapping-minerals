@@ -1,0 +1,1216 @@
+[
+ {
+  "empresa": "MX-industrial-mexico",
+  "sitio": "https://www.gmexico.com",
+  "sitio_fuente": "https://www.gmexico.com/Pages/proveedores.aspx",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "proveedores",
+    "valor": "(55) 1103 5000",
+    "fuente": "https://www.gmexico.com/Pages/proveedores.aspx",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "proveedores",
+    "valor": "mesadeservicios@csc.gmexico.com",
+    "fuente": "https://www.gmexico.com/en/Pages/vendors.aspx",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Campos Elíseos N° 400, Colonia Lomas de Chapultepec, Delegación Miguel Hidalgo, C.P. 11000, México",
+    "fuente": "https://southerncoppercorp.com/contacto/",
+    "oficial": true
+   }
+  ],
+  "nota": "Canales de la matriz (Grupo México / Southern Copper); no se encontró un canal propio de esta filial.",
+  "nota_fuente": "https://www.gmexico.com/Pages/divisiones.aspx"
+ },
+ {
+  "empresa": "MX-industrias-penoles-b",
+  "sitio": "https://www.penoles.com.mx",
+  "sitio_fuente": "https://www.penoles.com.mx/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "comercial",
+    "valor": "(+52) 871 729 5500",
+    "fuente": "https://www.penoles.com.mx/clientes.html",
+    "oficial": true
+   },
+   {
+    "tipo": "formulario",
+    "area": "proveedores",
+    "valor": "https://www.penoles.com.mx/proveedores-y-contratistas.html",
+    "fuente": "https://www.penoles.com.mx/proveedores-y-contratistas.html",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "5552793000",
+    "fuente": "https://www.bmv.com.mx/es/emisoras/perfil/PE&OLES-5608",
+    "oficial": false
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Calzada Legaria No. 549, Torre 2, Piso 14, Col. 10 de Abril, 11250, México, CDMX",
+    "fuente": "https://www.bmv.com.mx/es/emisoras/perfil/PE&OLES-5608",
+    "oficial": false
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "MX-mexicana-cobre",
+  "sitio": "https://www.gmexico.com",
+  "sitio_fuente": "https://www.gmexico.com/Pages/proveedores.aspx",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "proveedores",
+    "valor": "(55) 1103 5000",
+    "fuente": "https://www.gmexico.com/Pages/proveedores.aspx",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "proveedores",
+    "valor": "mesadeservicios@csc.gmexico.com",
+    "fuente": "https://www.gmexico.com/en/Pages/vendors.aspx",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Campos Elíseos N° 400, Colonia Lomas de Chapultepec, Delegación Miguel Hidalgo, C.P. 11000, México",
+    "fuente": "https://southerncoppercorp.com/contacto/",
+    "oficial": true
+   }
+  ],
+  "nota": "Canales de la matriz (Grupo México / Southern Copper); no se encontró un canal propio de esta filial.",
+  "nota_fuente": "https://www.gmexico.com/Pages/divisiones.aspx"
+ },
+ {
+  "empresa": "MX-autlan-b",
+  "sitio": "https://www.autlan.com.mx",
+  "sitio_fuente": "https://www.autlan.com.mx/negocios/autlan-metallorum/unidad-columbia/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+52 (81) 8152-1500",
+    "fuente": "https://www.autlan.com.mx/wp-content/uploads/2019/09/Reporte-Anual-2022-BMV.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "inversionistas",
+    "valor": "ir@autlan.com.mx",
+    "fuente": "https://www.autlan.com.mx/wp-content/uploads/2019/09/Reporte-Anual-2022-BMV.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+52 (55) 5262-9000",
+    "fuente": "https://www.autlan.com.mx/negocios/autlan-metallorum/unidad-columbia/",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "MX-fresnillo",
+  "sitio": "https://www.fresnilloplc.com",
+  "sitio_fuente": "https://www.fresnilloplc.com/investors/",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "inversionistas",
+    "valor": "IR@fresnilloplc.com",
+    "fuente": "https://www.fresnilloplc.com/media/c1lmy4lb/261225-probe-gold-statement-of-information-on-corporate-restructuring.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "inversionistas",
+    "valor": "+52 55 52 79 3206",
+    "fuente": "https://www.fresnilloplc.com/media/c1lmy4lb/261225-probe-gold-statement-of-information-on-corporate-restructuring.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "inversionistas",
+    "valor": "+44 (0) 20 7399 2470",
+    "fuente": "https://www.fresnilloplc.com/media/c1lmy4lb/261225-probe-gold-statement-of-information-on-corporate-restructuring.pdf",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "MX-minerales-arcillas",
+  "sitio": "https://www.minar.mx",
+  "sitio_fuente": "https://www.minar.mx/es/contacto",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+52 (81) 8048-9940",
+    "fuente": "https://www.minar.mx/es/contacto",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "comercial",
+    "valor": "ventas@minar.mx",
+    "fuente": "https://www.minar.mx/es/contacto",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Carr. Galeana - Dr. Arroyo KM. 20, Santa Clara de González, Galeana, N.L. (planta de molienda)",
+    "fuente": "https://www.minar.mx/es/contacto",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "MX-buenavista-cobre",
+  "sitio": "https://www.gmexico.com",
+  "sitio_fuente": "https://www.gmexico.com/Pages/proveedores.aspx",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "proveedores",
+    "valor": "(55) 1103 5000",
+    "fuente": "https://www.gmexico.com/Pages/proveedores.aspx",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "proveedores",
+    "valor": "mesadeservicios@csc.gmexico.com",
+    "fuente": "https://www.gmexico.com/en/Pages/vendors.aspx",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Campos Elíseos N° 400, Colonia Lomas de Chapultepec, Delegación Miguel Hidalgo, C.P. 11000, México",
+    "fuente": "https://southerncoppercorp.com/contacto/",
+    "oficial": true
+   }
+  ],
+  "nota": "Canales de la matriz (Grupo México / Southern Copper); no se encontró un canal propio de esta filial.",
+  "nota_fuente": "https://www.gmexico.com/Pages/divisiones.aspx"
+ },
+ {
+  "empresa": "MX-grupo-mexico-b",
+  "sitio": "https://www.gmexico.com",
+  "sitio_fuente": "https://www.gmexico.com/Pages/proveedores.aspx",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "proveedores",
+    "valor": "(55) 1103 5000",
+    "fuente": "https://www.gmexico.com/Pages/proveedores.aspx",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "proveedores",
+    "valor": "mesadeservicios@csc.gmexico.com",
+    "fuente": "https://www.gmexico.com/en/Pages/vendors.aspx",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Campos Elíseos N° 400, Colonia Lomas de Chapultepec, Delegación Miguel Hidalgo, C.P. 11000, México",
+    "fuente": "https://southerncoppercorp.com/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "inversionistas",
+    "valor": "55 5836 8200",
+    "fuente": "https://www.bmv.com.mx/es/emisoras/perfil/GMEXICO-6008",
+    "oficial": false
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "MX-grafitos-mexicanos",
+  "sitio": "https://www.asbury.com",
+  "sitio_fuente": "https://www.asbury.com/about-us/locations/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "52-662-267-8598",
+    "fuente": "https://www.asbury.com/about-us/locations/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Blvd Jose Maria Morelos No. 389 Nte, Local #03, Plaza Guayacanes, Colinas del Bacho, Hermosillo, Sonora, 83148",
+    "fuente": "https://www.asbury.com/about-us/locations/",
+    "oficial": true
+   }
+  ],
+  "nota": "El sitio de Asbury la publica como \"Graphitos Mexicanos de Asbury\"; confirmar que es la misma razón social.",
+  "nota_fuente": "https://www.asbury.com/about-us/locations/"
+ },
+ {
+  "empresa": "MX-pan-american-silver",
+  "sitio": "https://panamericansilver.com",
+  "sitio_fuente": "https://panamericansilver.com/about/contact/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+52 618 128-0709",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Ave. Universidad No. 234, 6th Floor, Col. Lomas del Guadiana, Durango, C.P. 34110, México",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+1 (604) 684-1175",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@panamericansilver.com",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "inversionistas",
+    "valor": "ir@panamericansilver.com",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "MX-united-states-antimony",
+  "sitio": "https://usantimony.com",
+  "sitio_fuente": "https://usantimony.com/operations/",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@usantimony.com",
+    "fuente": "https://usantimony.com/press-releases",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "406-827-3523",
+    "fuente": "https://usantimony.com/press-releases",
+    "oficial": true
+   }
+  ],
+  "nota": "Contacto corporativo en EE. UU.; no se encontró uno propio de la fundición de Madero, Coahuila.",
+  "nota_fuente": "https://usantimony.com/operations/"
+ },
+ {
+  "empresa": "MX-metalurgica-met-mex-penoles",
+  "sitio": "https://www.penoles.com.mx",
+  "sitio_fuente": "https://www.penoles.com.mx/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "comercial",
+    "valor": "(+52) 871 729 5500",
+    "fuente": "https://www.penoles.com.mx/clientes.html",
+    "oficial": true
+   },
+   {
+    "tipo": "formulario",
+    "area": "proveedores",
+    "valor": "https://www.penoles.com.mx/proveedores-y-contratistas.html",
+    "fuente": "https://www.penoles.com.mx/proveedores-y-contratistas.html",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Laguna 3200, Metalúrgica, Torreón, Coah., CP 27370",
+    "fuente": "https://www.seccionamarilla.com.mx/resultados/metales-compra-venta-y-oficinas-de-ensaye/coahuila/1",
+    "oficial": false
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "MX-metalurgica-boleo-p-i",
+  "sitio": "https://www.mmboleo.com",
+  "sitio_fuente": "https://www.mmboleo.com/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(615) 152 5200",
+    "fuente": "https://mundominero.mx/wp-content/uploads/2024/03/Directorio-2023-FINAL-WEB.pdf",
+    "oficial": false
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@mmboleo.com",
+    "fuente": "https://mundominero.mx/wp-content/uploads/2024/03/Directorio-2023-FINAL-WEB.pdf",
+    "oficial": false
+   }
+  ],
+  "nota": "Los datos provienen de un directorio sectorial de 2023; un medio publicó que la mina está en venta.",
+  "nota_fuente": "https://mundominero.mx/mina-el-boleo-en-venta/"
+ },
+ {
+  "empresa": "MX-cobre-mayo",
+  "sitio": "https://www.cobredelmayo.com",
+  "sitio_fuente": "https://www.cobredelmayo.com/about/supplies",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "proveedores",
+    "valor": "suppliers@cobredelmayo.com",
+    "fuente": "https://www.cobredelmayo.com/about/supplies",
+    "oficial": true
+   }
+  ],
+  "nota": "Frontera Copper y Kupari anunciaron un proceso de venta del complejo Piedras Verdes.",
+  "nota_fuente": "https://www.prnewswire.com/mx/comunicados-de-prensa/frontera-y-kupari-anuncian-el-inicio-del-proceso-de-venta-estrategica-del-complejo-minero-de-cobre-de-propiedad-conjunta-piedras-verdes-en-sonora-mexico-302808594.html"
+ },
+ {
+  "empresa": "MX-parrena",
+  "sitio": "https://www.penoles.com.mx",
+  "sitio_fuente": "https://www.penoles.com.mx/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "comercial",
+    "valor": "(+52) 871 729 5500",
+    "fuente": "https://www.penoles.com.mx/clientes.html",
+    "oficial": true
+   },
+   {
+    "tipo": "formulario",
+    "area": "proveedores",
+    "valor": "https://www.penoles.com.mx/proveedores-y-contratistas.html",
+    "fuente": "https://www.penoles.com.mx/proveedores-y-contratistas.html",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "5552793000",
+    "fuente": "https://www.bmv.com.mx/es/emisoras/perfil/PE&OLES-5608",
+    "oficial": false
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Calzada Legaria No. 549, Torre 2, Piso 14, Col. 10 de Abril, 11250, México, CDMX",
+    "fuente": "https://www.bmv.com.mx/es/emisoras/perfil/PE&OLES-5608",
+    "oficial": false
+   }
+  ],
+  "nota": "Canales de la matriz, Industrias Peñoles; no se encontró un canal propio de esta filial.",
+  "nota_fuente": "https://www.penoles.com.mx/en/our-operations/mining-units/milpillas.html"
+ },
+ {
+  "empresa": "MX-maria",
+  "sitio": "https://www.minerafrisco.com.mx",
+  "sitio_fuente": "https://www.minerafrisco.com.mx/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "21222600",
+    "fuente": "https://www.minerafrisco.com.mx/directorio/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Paseo de Las Palmas No. 781, Piso 7, Col. Lomas de Chapultepec III Sección, Miguel Hidalgo, CDMX, C.P. 11000",
+    "fuente": "https://www.minerafrisco.com.mx/directorio/",
+    "oficial": true
+   }
+  ],
+  "nota": "Una base de datos minera indica que Minera Real de Ángeles absorbió a Minera María el 1 de octubre de 2024; no confirmado en fuente oficial. Canales de la matriz, Minera Frisco.",
+  "nota_fuente": "https://miningdataonline.com/property/1691/privacy-policy.aspx"
+ },
+ {
+  "empresa": "MX-red-tiger-mining",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [],
+  "nota": "La empresa anunció el cese de la explotación en la mina Luz del Cobre. Solo se hallaron contactos de 2012, que se omiten por antiguos.",
+  "nota_fuente": "https://ca.marketscreener.com/quote/stock/RED-TIGER-MINING-INC-120795281/news/Red-Tiger-Mining-Inc-Announces-Ceasing-Mining-Operations-at-Luz-del-Cobre-Copper-Mine-35247871/"
+ },
+ {
+  "empresa": "MX-penasquito",
+  "sitio": "https://operations.newmont.com/latin-america/penasquito-mexico/",
+  "sitio_fuente": "https://operations.newmont.com/latin-america/penasquito-mexico/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "52 (55) 5201-9600",
+    "fuente": "https://operations.newmont.com/latin-america/penasquito-mexico/",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "MX-baramin",
+  "sitio": "https://baramin.com.mx",
+  "sitio_fuente": "https://baramin.com.mx/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+52 (55) 5550 8734",
+    "fuente": "https://baramin.com.mx/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "contacto@baramin.com.mx",
+    "fuente": "https://baramin.com.mx/",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "MX-barita-santa-rosa",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Ave Topo Chico 570, San Nicolás de los Garza, NL 66450",
+    "fuente": "https://ai.fmcsa.dot.gov/SMS/Carrier/677804/Overview.aspx",
+    "oficial": false
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "MX-barita-sonora",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "MX-negociacion-santa-maria-paz",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "MX-aura-minerals",
+  "sitio": "https://www.auraminerals.com",
+  "sitio_fuente": "https://www.auraminerals.com/en/",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@auraminerals.com",
+    "fuente": "https://auraminerals.com/company/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(305) 239 9332",
+    "fuente": "https://auraminerals.com/company/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "inversionistas",
+    "valor": "ri@auraminerals.com",
+    "fuente": "https://finviz.com/news/355761/aura-announces-its-2025-sustainability-report",
+    "oficial": false
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "MX-sierra-metals",
+  "sitio": "https://www.sierrametals.com",
+  "sitio_fuente": "https://www.sierrametals.com/contact-us/default.aspx",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@sierrametals.com",
+    "fuente": "https://www.barchart.com/story/news/33827248/alpayana-completes-privatization-of-sierra-metals-inc",
+    "oficial": false
+   },
+   {
+    "tipo": "telefono",
+    "area": "inversionistas",
+    "valor": "+1 (866) 721-7437",
+    "fuente": "https://www.barchart.com/story/news/33827248/alpayana-completes-privatization-of-sierra-metals-inc",
+    "oficial": false
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Blas Cano de los Rios #500, Col. San Felipe, Chihuahua, C.P. 31203",
+    "fuente": "https://www.sierrametals.com/contact-us/default.aspx",
+    "oficial": true
+   }
+  ],
+  "nota": "Alpayana completó la compra de Sierra Metals en agosto de 2025; los contactos podrían haber cambiado.",
+  "nota_fuente": "https://www.barchart.com/story/news/33827248/alpayana-completes-privatization-of-sierra-metals-inc"
+ },
+ {
+  "empresa": "MX-frisco-b",
+  "sitio": "https://www.minerafrisco.com.mx",
+  "sitio_fuente": "https://www.minerafrisco.com.mx/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "21222600",
+    "fuente": "https://www.minerafrisco.com.mx/directorio/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Paseo de Las Palmas No. 781, Piso 7, Col. Lomas de Chapultepec III Sección, Miguel Hidalgo, CDMX, C.P. 11000",
+    "fuente": "https://www.minerafrisco.com.mx/directorio/",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "MX-gold-resource",
+  "sitio": "https://goldresourcecorp.com",
+  "sitio_fuente": "https://goldresourcecorp.com/contact/contact-info/",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "Info@grc-usa.com",
+    "fuente": "https://goldresourcecorp.com/contact/back-forty-michigan-office/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "303-320-7708",
+    "fuente": "https://goldresourcecorp.com/contact/back-forty-michigan-office/",
+    "oficial": true
+   }
+  ],
+  "nota": "Desde el 17 de julio de 2026 es filial de Goldgroup Mining; los contactos podrían haber cambiado.",
+  "nota_fuente": "https://www.businesswire.com/news/home/20260717529862/en/"
+ },
+ {
+  "empresa": "MX-capstone-copper",
+  "sitio": "https://capstonecopper.com",
+  "sitio_fuente": "https://capstonecopper.com/contact-us/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+52-492-491-4710",
+    "fuente": "https://capstonecopper.com/contact-us/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "604-684-8894",
+    "fuente": "https://capstonecopper.com/about-us/directory",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@capstonecopper.com",
+    "fuente": "https://www.engineeringnews.co.za/article/cozamin-mine-mexico-2024-08-30",
+    "oficial": false
+   }
+  ],
+  "nota": "Capstone acordó vender Cozamin a Luca Mining, con cierre previsto para el cuarto trimestre de 2026. El primer teléfono es el de la mina.",
+  "nota_fuente": "https://capstonecopper.com/operations/cozamin/"
+ },
+ {
+  "empresa": "MX-mexichem-fluor",
+  "sitio": "https://www.orbia-fem.com",
+  "sitio_fuente": "https://www.orbia-fem.com/contact",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "fem@orbia.com",
+    "fuente": "https://www.orbia-fem.com/contact",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Torre Reforma, Paseo de la Reforma 483, Piso 47, Colonia Cuauhtémoc, C.P. 06500, Ciudad de México",
+    "fuente": "https://www.orbia-fem.com/contact",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+52 44 4826-7700",
+    "fuente": "https://www.orbia-fem.com/contact",
+    "oficial": true
+   }
+  ],
+  "nota": "Opera con el nombre comercial Orbia Fluor & Energy Materials (antes Koura). El teléfono es del centro de innovación en San Luis Potosí.",
+  "nota_fuente": "https://www.orbia-fem.com/contact"
+ },
+ {
+  "empresa": "MX-fluorita-mexico",
+  "sitio": "https://www.orbia-fem.com",
+  "sitio_fuente": "https://www.orbia-fem.com/contact",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "fem@orbia.com",
+    "fuente": "https://www.orbia-fem.com/contact",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Torre Reforma, Paseo de la Reforma 483, Piso 47, Colonia Cuauhtémoc, C.P. 06500, Ciudad de México",
+    "fuente": "https://www.orbia-fem.com/contact",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Avenida Parque 245, Múzquiz, Coahuila de Zaragoza 26340",
+    "fuente": "https://es.panjiva.com/Fluorita-De-Mexico-S-A-De-C-V/1456456",
+    "oficial": false
+   }
+  ],
+  "nota": "Filial de Koura (Orbia); el correo y la oficina de Ciudad de México son de la matriz.",
+  "nota_fuente": "https://dialogue.earth/es/?p=60103096"
+ },
+ {
+  "empresa": "MX-san-francisco-oro",
+  "sitio": "https://www.minerafrisco.com.mx",
+  "sitio_fuente": "https://www.minerafrisco.com.mx/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "6285251000",
+    "fuente": "https://www.minerafrisco.com.mx/directorio/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "21222600",
+    "fuente": "https://www.minerafrisco.com.mx/directorio/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Paseo de Las Palmas No. 781, Piso 7, Col. Lomas de Chapultepec III Sección, Miguel Hidalgo, CDMX, C.P. 11000",
+    "fuente": "https://www.minerafrisco.com.mx/directorio/",
+    "oficial": true
+   }
+  ],
+  "nota": "El primer teléfono es de la Unidad San Francisco del Oro; el resto, de la matriz Minera Frisco.",
+  "nota_fuente": "https://www.minerafrisco.com.mx/directorio/"
+ },
+ {
+  "empresa": "MX-tayahua",
+  "sitio": "https://www.minerafrisco.com.mx",
+  "sitio_fuente": "https://www.minerafrisco.com.mx/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "8484242800",
+    "fuente": "https://www.minerafrisco.com.mx/directorio/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "21222600",
+    "fuente": "https://www.minerafrisco.com.mx/directorio/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Paseo de Las Palmas No. 781, Piso 7, Col. Lomas de Chapultepec III Sección, Miguel Hidalgo, CDMX, C.P. 11000",
+    "fuente": "https://www.minerafrisco.com.mx/directorio/",
+    "oficial": true
+   }
+  ],
+  "nota": "El primer teléfono es de la Unidad Tayahua; el resto, de la matriz Minera Frisco.",
+  "nota_fuente": "https://www.minerafrisco.com.mx/directorio/"
+ },
+ {
+  "empresa": "MX-tizapa",
+  "sitio": "https://www.penoles.com.mx",
+  "sitio_fuente": "https://www.penoles.com.mx/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "comercial",
+    "valor": "(+52) 871 729 5500",
+    "fuente": "https://www.penoles.com.mx/clientes.html",
+    "oficial": true
+   },
+   {
+    "tipo": "formulario",
+    "area": "proveedores",
+    "valor": "https://www.penoles.com.mx/proveedores-y-contratistas.html",
+    "fuente": "https://www.penoles.com.mx/proveedores-y-contratistas.html",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "5552793000",
+    "fuente": "https://www.bmv.com.mx/es/emisoras/perfil/PE&OLES-5608",
+    "oficial": false
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Calzada Legaria No. 549, Torre 2, Piso 14, Col. 10 de Abril, 11250, México, CDMX",
+    "fuente": "https://www.bmv.com.mx/es/emisoras/perfil/PE&OLES-5608",
+    "oficial": false
+   }
+  ],
+  "nota": "Canales de la matriz, Industrias Peñoles; no se encontró un canal propio de esta filial.",
+  "nota_fuente": "https://panjiva.com/Minera-Tizapa-SA-De-Cv/31207892"
+ },
+ {
+  "empresa": "MX-first-majestic-silver-dowa-mining-joint-venture",
+  "sitio": "https://firstmajestic.com",
+  "sitio_fuente": "https://firstmajestic.com/projects/producing-mines/cerro-los-gatos/",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@firstmajestic.com",
+    "fuente": "https://firstmajestic.com/_resources/annual-reports/2025-annual-report.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "604 688 3033",
+    "fuente": "https://firstmajestic.com/_resources/annual-reports/2025-annual-report.pdf",
+    "oficial": true
+   }
+  ],
+  "nota": "Los Gatos es 70% de First Majestic y 30% de Dowa Metals & Mining; canales de First Majestic.",
+  "nota_fuente": "https://firstmajestic.com/projects/producing-mines/cerro-los-gatos/"
+ },
+ {
+  "empresa": "MX-fresnillo-pan-american-silver-joint-venture",
+  "sitio": "https://www.fresnilloplc.com",
+  "sitio_fuente": "https://www.fresnilloplc.com/investors/",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "inversionistas",
+    "valor": "IR@fresnilloplc.com",
+    "fuente": "https://www.fresnilloplc.com/media/c1lmy4lb/261225-probe-gold-statement-of-information-on-corporate-restructuring.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "inversionistas",
+    "valor": "+52 55 52 79 3206",
+    "fuente": "https://www.fresnilloplc.com/media/c1lmy4lb/261225-probe-gold-statement-of-information-on-corporate-restructuring.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "inversionistas",
+    "valor": "+44 (0) 20 7399 2470",
+    "fuente": "https://www.fresnilloplc.com/media/c1lmy4lb/261225-probe-gold-statement-of-information-on-corporate-restructuring.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+1 (604) 684-1175",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@panamericansilver.com",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "inversionistas",
+    "valor": "ir@panamericansilver.com",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   }
+  ],
+  "nota": "Pan American Silver adquirió MAG Silver en septiembre de 2025 y con ello el 44% de Juanicipio; Fresnillo plc tiene el 56% y es el operador. Canales de los socios.",
+  "nota_fuente": "https://www.sec.gov/Archives/edgar/data/771992/000077199225000071/magcompletionnr.htm"
+ },
+ {
+  "empresa": "MX-pemex-fertilizantes",
+  "sitio": "https://www.pemex.com",
+  "sitio_fuente": "https://www.pemex.com/nuestro-negocio/Paginas/clientes-fertilizantes.aspx",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(+52) 55 1944 2500",
+    "fuente": "https://www.pemex.com/nuestro-negocio/Paginas/clientes-fertilizantes.aspx",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Avenida Marina Nacional 329, Colonia Verónica Anzures, CDMX",
+    "fuente": "https://www.pemex.com/nuestro-negocio/Paginas/clientes-fertilizantes.aspx",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "MX-primero",
+  "sitio": "https://firstmajestic.com",
+  "sitio_fuente": "https://firstmajestic.com/projects/producing-mines/san-dimas",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@firstmajestic.com",
+    "fuente": "https://firstmajestic.com/_resources/annual-reports/2025-annual-report.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "604 688 3033",
+    "fuente": "https://firstmajestic.com/_resources/annual-reports/2025-annual-report.pdf",
+    "oficial": true
+   }
+  ],
+  "nota": "Filial de First Majestic Silver; canales de la matriz.",
+  "nota_fuente": "https://firstmajestic.com/projects/producing-mines/san-dimas"
+ },
+ {
+  "empresa": "MX-mexicana-cienega",
+  "sitio": "https://www.fresnilloplc.com",
+  "sitio_fuente": "https://www.fresnilloplc.com/investors/",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "inversionistas",
+    "valor": "IR@fresnilloplc.com",
+    "fuente": "https://www.fresnilloplc.com/media/c1lmy4lb/261225-probe-gold-statement-of-information-on-corporate-restructuring.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "inversionistas",
+    "valor": "+52 55 52 79 3206",
+    "fuente": "https://www.fresnilloplc.com/media/c1lmy4lb/261225-probe-gold-statement-of-information-on-corporate-restructuring.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "inversionistas",
+    "valor": "+44 (0) 20 7399 2470",
+    "fuente": "https://www.fresnilloplc.com/media/c1lmy4lb/261225-probe-gold-statement-of-information-on-corporate-restructuring.pdf",
+    "oficial": true
+   }
+  ],
+  "nota": "Canales de la matriz, Fresnillo plc; no se encontró un canal propio de esta filial.",
+  "nota_fuente": "https://www.fresnilloplc.com/portfolio/mines-in-operation/cienega/"
+ },
+ {
+  "empresa": "MX-coeur-mexicana",
+  "sitio": "https://www.coeur.com",
+  "sitio_fuente": "https://www.coeur.com/operations-projects/palmarejo-mx/default.aspx",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "palmarejo@coeur.com",
+    "fuente": "https://www.coeur.com/operations-projects/palmarejo-mx/default.aspx",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+52 614 420 9654",
+    "fuente": "https://www.coeur.com/operations-projects/palmarejo-mx/default.aspx",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "José Fuentes Maras 2702, Zona Centro, 31090 Chihuahua, México",
+    "fuente": "https://www.coeur.com/operations-projects/palmarejo-mx/default.aspx",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "MX-sabinas",
+  "sitio": "https://www.penoles.com.mx",
+  "sitio_fuente": "https://www.penoles.com.mx/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "comercial",
+    "valor": "(+52) 871 729 5500",
+    "fuente": "https://www.penoles.com.mx/clientes.html",
+    "oficial": true
+   },
+   {
+    "tipo": "formulario",
+    "area": "proveedores",
+    "valor": "https://www.penoles.com.mx/proveedores-y-contratistas.html",
+    "fuente": "https://www.penoles.com.mx/proveedores-y-contratistas.html",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "5552793000",
+    "fuente": "https://www.bmv.com.mx/es/emisoras/perfil/PE&OLES-5608",
+    "oficial": false
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Calzada Legaria No. 549, Torre 2, Piso 14, Col. 10 de Abril, 11250, México, CDMX",
+    "fuente": "https://www.bmv.com.mx/es/emisoras/perfil/PE&OLES-5608",
+    "oficial": false
+   }
+  ],
+  "nota": "Canales de la matriz, Industrias Peñoles; no se encontró un canal propio de esta filial.",
+  "nota_fuente": "https://miningdataonline.com/property/783/Sabinas-Mine.aspx"
+ },
+ {
+  "empresa": "MX-fortuna-mining",
+  "sitio": "https://fortunamining.com",
+  "sitio_fuente": "https://fortunamining.com/contact/",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@fmcmail.com",
+    "fuente": "https://fortunamining.com/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+1.604.484.4085",
+    "fuente": "https://fortunamining.com/contact/",
+    "oficial": true
+   }
+  ],
+  "nota": "Fortuna vendió la mina San José (Compañía Minera Cuzcatlán) a JRC Ingeniería y Construcción en abril de 2025; ya no la opera.",
+  "nota_fuente": "https://www.miningweekly.com/article/fortuna-sells-san-jose-mine-to-perus-jrc-ingeniera-2025-04-15"
+ },
+ {
+  "empresa": "MX-gogold-resources",
+  "sitio": "https://gogoldresources.com",
+  "sitio_fuente": "https://gogoldresources.com/contact-us/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "902 482-1998",
+    "fuente": "https://gogoldresources.com/images/uploads/files/PR_20130918.pdf",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "MX-golden-minerals",
+  "sitio": "https://goldenminerals.com",
+  "sitio_fuente": "https://goldenminerals.com/contact-details",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "information@goldenminerals.com",
+    "fuente": "https://goldenminerals.com/contact-details",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "inversionistas",
+    "valor": "investor.relations@goldenminerals.com",
+    "fuente": "https://goldenminerals.com/contact-details",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(303) 839-5060",
+    "fuente": "https://goldenminerals.com/contact-details",
+    "oficial": true
+   }
+  ],
+  "nota": "La empresa vendió Velardeña (cierre en octubre de 2025) y declara no tener ya participación en esas propiedades.",
+  "nota_fuente": "https://goldenminerals.com/pdfs/report/Form_10k_Annual_Report_BW_Booklet.pdf"
+ },
+ {
+  "empresa": "MX-plata-panamericana",
+  "sitio": "https://panamericansilver.com",
+  "sitio_fuente": "https://panamericansilver.com/about/contact/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+52 618 128-0709",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Ave. Universidad No. 234, 6th Floor, Col. Lomas del Guadiana, Durango, C.P. 34110, México",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+1 (604) 684-1175",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@panamericansilver.com",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "inversionistas",
+    "valor": "ir@panamericansilver.com",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   }
+  ],
+  "nota": "Filial de Pan American Silver; los correos son de la matriz.",
+  "nota_fuente": "https://bnamericas.com/en/company-profile/plata-panamericana-sa-de-cv-plata-panamericana"
+ },
+ {
+  "empresa": "MX-minas-celestita",
+  "sitio": "https://minasdecelestita.com",
+  "sitio_fuente": "https://minasdecelestita.com/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "5280-7080",
+    "fuente": "https://www.minasdecelestita.com/wp-content/uploads/2013/05/Aviso-de-Privacidad-Minas-de-CelestitaMembre.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Moliere No. 39, piso 7, Polanco Chapultepec, Miguel Hidalgo, CP 11560, Ciudad de México",
+    "fuente": "https://www.minasdecelestita.com/wp-content/uploads/2013/05/Aviso-de-Privacidad-Minas-de-CelestitaMembre.pdf",
+    "oficial": true
+   }
+  ],
+  "nota": "Teléfono sin lada, tomado de un aviso de privacidad antiguo; conviene verificarlo.",
+  "nota_fuente": "https://www.minasdecelestita.com/wp-content/uploads/2013/05/Aviso-de-Privacidad-Minas-de-CelestitaMembre.pdf"
+ },
+ {
+  "empresa": "MX-kemet-mexico",
+  "sitio": "http://www.kemet.com",
+  "sitio_fuente": "http://www.kemet.com/About",
+  "canales": [
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Av. Carlos Salazar y Blvd. M. Cavazos Lerma No. 15, Valle Alto, Matamoros, Tamaulipas, 87380",
+    "fuente": "https://www.emis.cn/php/company-profile/MX/Kemet_De_Mexico_SA_De_CV_en_2585560.html",
+    "oficial": false
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ }
+]

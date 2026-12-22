@@ -1,0 +1,44 @@
+# Minerales críticos de Latinoamérica
+
+Mapa de minas y plantas de minerales críticos en 17 países: quién opera cada sitio, qué produce y cómo contactar a la empresa.
+
+Al 22-12-2026 hay 849 sitios y 449 empresas. Se buscó el contacto de 212 empresas y se encontró al menos un canal para 169; 122 tienen correo.
+
+## Ver en local
+
+```bash
+python3 -m http.server 8000 -d web
+```
+
+El sitio es HTML, CSS y JavaScript sin compilación. Vercel publica la carpeta `web/`.
+
+## Datos
+
+| Archivo | Contenido |
+|---|---|
+| `fuentes/usgs_instalaciones_2024_latam.csv` | USGS, instalaciones minerales, edición 2024 |
+| `fuentes/usgs_instalaciones_lac_2016.csv` | USGS, instalaciones de Latinoamérica y el Caribe, datos de 2013 a 2015 |
+| `fuentes/anm_minas_criticos_2025.geojson` | ANM Brasil, minas de minerales críticos 2025 |
+| `fuentes/contactos/*.json` | Canales institucionales por empresa, cada uno con su fuente |
+
+Para rehacer la web después de editar un contacto:
+
+```bash
+python3 scripts/publicar.py
+```
+
+`scripts/datos.py` rehace los sitios. Necesita además `cities500.json` (GeoNames) y las divisiones de primer nivel de Natural Earth.
+
+## Reglas
+
+- Solo canales de la empresa. Sin personas, correos nominales ni correos deducidos por patrón.
+- Los titulares que son personas naturales se excluyen.
+- Un sitio ubicado solo por localidad o región se dibuja como punto hueco.
+- Si la empresa vendió o cerró el sitio, sus canales no se muestran.
+
+## Límites
+
+- No están todas las mineras. Faltan los catastros de Chile, Bolivia, Perú y Argentina, la pequeña minería y los proyectos en exploración.
+- Los contactos se leyeron en resultados de un buscador, sin abrir cada página ni probarlos.
+- 97 sitios vienen de datos de 2014.
+- De las listas de minerales críticos se confirmaron en línea los 10 minerales que EE. UU. agregó en 2025 y la lista de India. El resto de la lista de EE. UU. y algunos minerales de la UE falta cotejarlos con el texto oficial.

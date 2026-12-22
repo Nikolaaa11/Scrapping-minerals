@@ -1,0 +1,43 @@
+@font-face { font-family: "Instrument Sans"; src: url(../fonts/instrument-sans-latin-standard-normal.woff2) format("woff2"); font-weight: 400 700; font-stretch: 75% 100%; font-display: swap; }
+@font-face { font-family: "IBM Plex Mono"; src: url(../fonts/ibm-plex-mono-latin-400-normal.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "IBM Plex Mono"; src: url(../fonts/ibm-plex-mono-latin-500-normal.woff2) format("woff2"); font-weight: 500; font-display: swap; }
+:root { --suite-h: 0px; --ink-3: #6d737d; }
+.marca { font: 640 19px/1 var(--f-display); font-stretch: 88%; letter-spacing: -.02em; display: flex; align-items: center; gap: 10px; }
+.hero { min-height: calc(100vh - 64px); }
+.hero .display { font-size: clamp(40px, 5vw, 74px); }
+.lede { max-width: 42ch; }
+.atlas { position: relative; margin: 0; }
+.atlas svg { width: 100%; height: auto; max-height: calc(100vh - 130px); display: block; }
+.atlas .pais { fill: #e9ecf1; stroke: #fff; stroke-width: 1; }
+.atlas circle { stroke: #fff; stroke-width: .6; }
+.atlas .legend { left: 0; right: auto; bottom: 8%; }
+.elementos { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 8px; }
+.elemento { display: grid; gap: 2px; text-align: left; padding: 12px 12px 11px; border: 1px solid var(--hair); border-radius: var(--r-sm); background: var(--paper); color: var(--ink); cursor: pointer; font: 400 12px/1.25 var(--f-body); transition: border-color .2s ease; }
+.elemento b { font: 640 26px/1 var(--f-display); font-stretch: 88%; letter-spacing: -.02em; }
+.elemento span { color: var(--ink-2); overflow-wrap: anywhere; }
+.elemento i { font: 500 12px/1 var(--f-mono); color: var(--cobre); margin-top: 6px; }
+.elemento:hover { border-color: var(--ink-3); }
+.elemento[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+.elemento[aria-pressed="true"] span { color: #d5d9e0; } .elemento[aria-pressed="true"] i { color: var(--g3); }
+.elementos__bar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 14px; }
+.canales { list-style: none; margin: 0 0 18px; padding: 0; display: grid; gap: 8px; }
+.canales li { border: 1px solid var(--hair); border-radius: var(--r-sm); padding: 11px 12px; display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; }
+.canales .v { font-weight: 500; font-size: 15px; overflow-wrap: anywhere; color: var(--ink); }
+.canales a.v { color: var(--cobre); }
+.canales .m { grid-column: 1; font-size: 12px; color: var(--ink-3); }
+.copiar { grid-row: span 2; align-self: center; border: 1px solid var(--hair); background: none; border-radius: 999px; height: 32px; padding: 0 12px; font: 500 12px/1 var(--f-body); color: var(--ink); cursor: pointer; }
+.copiar:hover { background: var(--mist); }
+.sinc { background: var(--mist); border-radius: var(--r-sm); padding: 12px 14px; font-size: 14px; color: var(--ink-2); margin: 0 0 18px; }
+.lista { list-style: none; margin: 10px 0 0; padding: 0; } .lista button { width: 100%; text-align: left; background: none; border: 0; border-bottom: 1px solid var(--hair); padding: 10px 0; font: 500 14px/1.35 var(--f-body); color: var(--ink); cursor: pointer; } .lista small { display: block; font-weight: 400; color: var(--ink-3); }
+.seg { display: grid; gap: 8px; } .seg select, .seg textarea { width: 100%; border: 1px solid var(--hair); border-radius: var(--r-sm); padding: 10px 12px; font: 400 14px/1.4 var(--f-body); background: var(--paper); color: var(--ink); }
+.seg label { font-size: 13px; color: var(--ink-2); display: grid; gap: 4px; }
+.vacio { padding: 28px; color: var(--ink-2); }
+.table th { cursor: default; } .table td { white-space: normal; vertical-align: top; } .table td button { background: none; border: 0; padding: 0; font: 500 14px/1.35 var(--f-body); color: var(--cobre); cursor: pointer; text-align: left; }
+.mas { margin: 14px auto 0; display: flex; }
+.cob td, .cob th { text-align: right; } .cob td:first-child, .cob th:first-child { text-align: left; }
+.sources a { overflow-wrap: anywhere; }
+@media (max-width: 1080px) { .atlas svg { max-height: 640px; margin: 0 auto; } }
+@media (max-width: 640px) { .hero .display { font-size: 42px; } .section { padding-top: 64px; padding-bottom: 64px; } .nav { padding: 0 16px; } .marca { font-size: 17px; } }
+@media (max-width: 640px) { .elementos { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.section--mist .section__head { max-width: calc(var(--max) - 2 * var(--pad-x)); }
+@media (min-width: 641px) { .elementos { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); } }

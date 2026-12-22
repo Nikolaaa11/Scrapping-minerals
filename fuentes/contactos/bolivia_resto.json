@@ -1,0 +1,992 @@
+[
+ {
+  "empresa": "BO-corporacion-bolivia",
+  "sitio": "https://www.comibol.gob.bo",
+  "sitio_fuente": "https://ns1.comibol.gob.bo/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(591-2) 2682100",
+    "fuente": "https://ns1.comibol.gob.bo/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "comibol@comibol.gob.bo",
+    "fuente": "https://ns1.comibol.gob.bo/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Av. Camacho N° 1396, La Paz",
+    "fuente": "https://www.comibol.gob.bo/images/poa2017.pdf",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "BO-sinchi-wayra",
+  "sitio": "https://www.sinchiwayra.com.bo/",
+  "sitio_fuente": "https://www.sinchiwayra.com.bo/contacto/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+591 2153399",
+    "fuente": "https://www.sinchiwayra.com.bo/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "comunicacioncorporativa@sinchiwayra.com.bo",
+    "fuente": "https://www.sinchiwayra.com.bo/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Avenida Arce esquina Rosendo Gutiérrez, Edificio Multicentro, Torre B, pisos 1 y 2, La Paz",
+    "fuente": "https://www.sinchiwayra.com.bo/contacto/",
+    "oficial": true
+   }
+  ],
+  "nota": "Filial de Santacruz Silver Mining Ltd.",
+  "nota_fuente": "https://www.bnamericas.com/en/company-profile/sinchi-wayra-sa"
+ },
+ {
+  "empresa": "BO-unificada",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "22423131",
+    "fuente": "http://vci.produccion.gob.bo/siexco/web/app.php/empresa/mostrar/1301",
+    "oficial": false
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "emusapre@entelnet.bo",
+    "fuente": "http://vci.produccion.gob.bo/siexco/web/app.php/empresa/mostrar/1301",
+    "oficial": false
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Av. 20 de Octubre N° 1963, Edificio Emusa, piso 5, Sopocachi, La Paz",
+    "fuente": "http://vci.produccion.gob.bo/siexco/web/app.php/empresa/mostrar/1301",
+    "oficial": false
+   }
+  ],
+  "nota": "Datos de un registro estatal de exportadores, sin sitio oficial que los confirme; pueden estar desactualizados. Otro directorio muestra el teléfono como (+591) 2423131.",
+  "nota_fuente": "https://www.directorio.com.bo/46184-empresa-minera-unificada-sa-emusa-sa"
+ },
+ {
+  "empresa": "BO-huanuni",
+  "sitio": "https://www.emhuanuni.gob.bo/",
+  "sitio_fuente": "https://www.emhuanuni.gob.bo/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "25520033",
+    "fuente": "https://www.emhuanuni.gob.bo/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "25520034",
+    "fuente": "https://www.emhuanuni.gob.bo/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "minera@emhuanuni.gob.bo",
+    "fuente": "http://www.emhuanuni.gob.bo/index.php/convocatorias/contratacion-de-bienes",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Santa Elena, Huanuni, Oruro, Bolivia (Casilla 6500)",
+    "fuente": "https://www.emhuanuni.gob.bo/",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "BO-comibol-smi-joint-venture",
+  "sitio": "https://santacruzsilver.com/",
+  "sitio_fuente": "https://santacruzsilver.com/",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@santacruzsilver.com",
+    "fuente": "https://santacruzsilver.com/",
+    "oficial": true
+   }
+  ],
+  "nota": "Bolívar y Porco pertenecen a la operación conjunta Illapa entre Santacruz Silver y COMIBOL; el canal es de la matriz Santacruz. Para la operación en Bolivia, ver también Sinchi Wayra.",
+  "nota_fuente": "https://santacruzsilver.com/"
+ },
+ {
+  "empresa": "BO-yacimientos-litio-bolivianos",
+  "sitio": "https://www.ylb.gob.bo",
+  "sitio_fuente": "https://www.ylb.gob.bo/inicio/oficinas_ylb",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "comercial",
+    "valor": "ventas@ylb.gob.bo",
+    "fuente": "https://www.ylb.gob.bo/misionvision",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "comercial",
+    "valor": "+591 2 2145725",
+    "fuente": "https://www.ylb.gob.bo/misionvision",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "comercial",
+    "valor": "Avenida Mariscal Santa Cruz, Edificio HANSA, piso 19, La Paz",
+    "fuente": "https://www.ylb.gob.bo/misionvision",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "ylb@ylb.gob.bo",
+    "fuente": "https://www.ylb.gob.bo/precios",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+591 2 2155891",
+    "fuente": "https://www.ylb.gob.bo/precios",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+591 2 2145711",
+    "fuente": "https://www.ylb.gob.bo/precios",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+591 2 2145724",
+    "fuente": "https://www.ylb.gob.bo/precios",
+    "oficial": true
+   }
+  ],
+  "nota": "Otra página del mismo sitio publica info@ylb.gob.bo como correo general; no se pudo determinar cuál está vigente.",
+  "nota_fuente": "https://www.ylb.gob.bo/index.php/numero-de-telefono-para-contacto-general/"
+ },
+ {
+  "empresa": "BO-inti-raymi",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Calle 16, #8241, Zona Calacoto, entre calles 22 y 23, La Paz",
+    "fuente": "https://www.emis.com/php/company-profile/BO/Minera_Inti_Raymi_SA_es_3275285.html",
+    "oficial": false
+   }
+  ],
+  "nota": "Dirección tomada de un directorio comercial; no se encontró teléfono, correo ni sitio oficial.",
+  "nota_fuente": "https://www.emis.com/php/company-profile/BO/Minera_Inti_Raymi_SA_es_3275285.html"
+ },
+ {
+  "empresa": "BO-amg-raptor-joint-venture",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [],
+  "nota": "Sin canales verificables. Un directorio alemán indica que Amalgamated Gold and Silver Inc. ya no cotiza en bolsa.",
+  "nota_fuente": "https://www.goldseiten.de/minen/2747--Amalgamated-Gold-and-Silver-Inc"
+ },
+ {
+  "empresa": "BO-fundestano-oruro",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [],
+  "nota": "Sin canales verificables; solo aparecen menciones históricas y no se confirmó si sigue operando.",
+  "nota_fuente": "https://search.library.wisc.edu/digital/AMUPYWELXICVZ38I/text/A6W4NXKGWDU6J28P"
+ },
+ {
+  "empresa": "BO-operaciones-metalurgicas",
+  "sitio": "https://www.omsabo.com/web3/",
+  "sitio_fuente": "https://www.omsabo.com/web3/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+591 2 5245054",
+    "fuente": "https://www.omsabo.com/web3/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+591 2 5245055",
+    "fuente": "https://www.omsabo.com/web3/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "omsa@omsabo.com",
+    "fuente": "https://www.omsabo.com/web3/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "comercial",
+    "valor": "comercial@omsabo.com",
+    "fuente": "https://www.omsabo.com/2.0/index_en.html",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "contacto@omsabo.com",
+    "fuente": "https://www.omsabo.com/2.0/index_en.html",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@omsabo.com",
+    "fuente": "https://www.omsabo.com/2.0/index_en.html",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Huajara Km. 3.5 Camino A Capachos, zona Huajara, Oruro",
+    "fuente": "https://www.emis.cn/php/company-profile/BO/Operaciones_Metalurgicas_SA_en_1120640.html",
+    "oficial": false
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "BO-metalurgica-vinto",
+  "sitio": "https://vinto.gob.bo/",
+  "sitio_fuente": "https://vinto.gob.bo/?page_id=92",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+591 252 70853",
+    "fuente": "https://vinto.gob.bo/wp-content/uploads/2023/06/documento.pdf",
+    "oficial": true
+   }
+  ],
+  "nota": "Teléfono leído en un informe de auditoría de 2018 publicado en el sitio oficial (figura con interno); puede estar desactualizado. La página Contáctanos (vinto.gob.bo/?page_id=694) no mostró datos en los resultados.",
+  "nota_fuente": "https://vinto.gob.bo/wp-content/uploads/2023/06/documento.pdf"
+ },
+ {
+  "empresa": "BO-bernal-hermanos",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(+591) 26942256",
+    "fuente": "https://www.directorio.com.bo/ciudad/tupiza?page=12",
+    "oficial": false
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Plaza Independencia esquina calle 7 de Noviembre s/n, zona Central, Tupiza, Potosí",
+    "fuente": "https://www.directorio.com.bo/ciudad/tupiza?page=12",
+    "oficial": false
+   }
+  ],
+  "nota": "Datos de un directorio de terceros; sin sitio oficial que los confirme.",
+  "nota_fuente": "https://www.directorio.com.bo/ciudad/tupiza?page=12"
+ },
+ {
+  "empresa": "BO-cooperativa-locatarios-tasna",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [],
+  "nota": "Sin canales institucionales en los resultados.",
+  "nota_fuente": null
+ },
+ {
+  "empresa": "BO-pan-american-silver",
+  "sitio": "https://panamericansilver.com/",
+  "sitio_fuente": "https://panamericansilver.com/about/contact/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+591 2 279-6990",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+591 2 279-6988",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@panamericansilver.com",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Ave. Fuerza Naval No. 500 Esq. Calle 20 de Calacoto, Casilla No. 13745, La Paz, Bolivia",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   }
+  ],
+  "nota": "El correo es el general de la matriz en Vancouver.",
+  "nota_fuente": "https://panamericansilver.com/about/contact/"
+ },
+ {
+  "empresa": "BO-paititi",
+  "sitio": "https://www.orvana.com/",
+  "sitio_fuente": "https://www.orvana.com/English/operations/don-mario-district/default.aspx",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(+591) 3432808",
+    "fuente": "https://www.directorio.com.bo/46136-empresa-minera-paititi-sa-emipa",
+    "oficial": false
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Calle Tucuman (6 Este) N° 7, Zona Equipetrol, Santa Cruz",
+    "fuente": "https://www.directorio.com.bo/46136-empresa-minera-paititi-sa-emipa",
+    "oficial": false
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "416 369 1629",
+    "fuente": "https://www.orvana.com/English/contact/default.aspx",
+    "oficial": true
+   }
+  ],
+  "nota": "Sitio y teléfono 416 369 1629 corresponden a la matriz Orvana Minerals (Toronto). Los datos de Santa Cruz vienen de un directorio de terceros.",
+  "nota_fuente": "https://www.orvana.com/English/operations/don-mario-district/default.aspx"
+ },
+ {
+  "empresa": "BO-corocobre",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [],
+  "nota": "Sin canales propios. El USGS (2016) describe Coro Coro como propiedad de Korea Resource Corp. y COMIBOL a través de Corocobre; contactar vía COMIBOL. La estatal Empresa Minera Corocoro es una entidad distinta.",
+  "nota_fuente": "https://pubs.usgs.gov/myb/vol3/2016/myb3-2016-bolivia.pdf"
+ },
+ {
+  "empresa": "BO-colquiri",
+  "sitio": "https://colquiri.gob.bo",
+  "sitio_fuente": "https://colquiri.gob.bo/wp-content/uploads/2022/06/ESPECIFICACIONES-TECNICAS-DIQUE-DE-COLAS-15-06-2022.pdf",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "colquiri@colquiri.gob.bo",
+    "fuente": "https://colquiri.gob.bo/wp-content/uploads/2022/06/ESPECIFICACIONES-TECNICAS-DIQUE-DE-COLAS-15-06-2022.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "22136245",
+    "fuente": "https://colquiri.gob.bo/wp-content/uploads/2024/04/DATOS-TECNICOS.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(591-2) 2126152",
+    "fuente": "https://colquiri.gob.bo/wp-content/uploads/2022/06/ESPECIFICACIONES-TECNICAS-DIQUE-DE-COLAS-15-06-2022.pdf",
+    "oficial": true
+   }
+  ],
+  "nota": "Los teléfonos difieren entre documentos oficiales: (591-2) 2126152 es de 2022 y 22136245 de 2024.",
+  "nota_fuente": "https://colquiri.gob.bo/wp-content/uploads/2024/04/DATOS-TECNICOS.pdf"
+ },
+ {
+  "empresa": "BO-san-cristobal",
+  "sitio": "https://www.minerasancristobal.com/v3/es/",
+  "sitio_fuente": "https://www.minerasancristobal.com/v3/es/",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@minerasancristobal.com",
+    "fuente": "https://www.minerasancristobal.com/v3/es/inicio/noticias-publicaciones/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(591-2) 262-3400",
+    "fuente": "https://www.minerasancristobal.com/v3/es/inicio/noticias-publicaciones/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(591-2) 612-0487",
+    "fuente": "https://www.minerasancristobal.com/v3/es/inicio/noticias-publicaciones/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(591-2) 2153777",
+    "fuente": "https://www.minerasancristobal.com/v3/es/inicio/noticias-publicaciones/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Calacoto, calle 15, Torre Ketal, piso 5, La Paz, Bolivia",
+    "fuente": "https://www.minerasancristobal.com/v3/es/inicio/noticias-publicaciones/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Calle Tarija No 12, ex Banco Bisa, planta alta, Potosí",
+    "fuente": "https://www.minerasancristobal.com/v3/es/inicio/noticias-publicaciones/contacto/",
+    "oficial": true
+   }
+  ],
+  "nota": "La página de proveedores enlaza un portal de proveedores y contratistas y las licitaciones públicas.",
+  "nota_fuente": "https://www.minerasancristobal.com/v3/es/inicio/proveedores/"
+ },
+ {
+  "empresa": "BO-santa-lucia",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Av. 6 de Agosto No. 2577, Edificio Las Dos Torres, Piso 3, Oficina 3, Sopocachi, La Paz",
+    "fuente": "https://www.emis.cn/php/company-profile/BO/Empresa_Minera_Santa_Lucia_Ltda_en_3521831.html",
+    "oficial": false
+   }
+  ],
+  "nota": "Dirección de un directorio comercial; coincide la razón social, pero no se confirmó el vínculo con la mina.",
+  "nota_fuente": "https://www.emis.cn/php/company-profile/BO/Empresa_Minera_Santa_Lucia_Ltda_en_3521831.html"
+ },
+ {
+  "empresa": "BO-metalurgica-karachipampa",
+  "sitio": "http://karachipampa.gob.bo/",
+  "sitio_fuente": "http://karachipampa.gob.bo/index.php/contacto",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(591-2) 6262217",
+    "fuente": "http://karachipampa.gob.bo/index.php/contacto",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(591-2) 6262203",
+    "fuente": "http://karachipampa.gob.bo/index.php/contacto",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "karachipampa@karachipampa.gob.bo",
+    "fuente": "http://karachipampa.gob.bo/index.php/contacto",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Km 7 carretera a Sucre, Potosí, Bolivia",
+    "fuente": "http://karachipampa.gob.bo/index.php/contacto",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "BO-manquiri",
+  "sitio": "https://andeanpm.com/",
+  "sitio_fuente": "https://andeanpm.com/san-bartolome/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+591 2 279 8444",
+    "fuente": "https://ambientesust.manquiri.com.bo/1_14_f_suge.php",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+591 2 627 9985",
+    "fuente": "https://ambientesust.manquiri.com.bo/1_14_f_suge.php",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "comunidad",
+    "valor": "ambientesust@manquiri.com.bo",
+    "fuente": "https://ambientesust.manquiri.com.bo/1_14_f_suge.php",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@andeanpm.com",
+    "fuente": "https://andeanpm.com/directory/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "inversionistas",
+    "valor": "ir@andeanpm.com",
+    "fuente": "https://andeanpm.com/contact-us/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Calle 14 esq. Sánchez Bustamante # 100, Ed. Metrobol P1, La Paz, Bolivia",
+    "fuente": "https://ambientesust.manquiri.com.bo/1_14_f_suge.php",
+    "oficial": true
+   }
+  ],
+  "nota": "Sitio y correos andeanpm.com son de la matriz, Andean Precious Metals; el correo de Manquiri es del área ambiental.",
+  "nota_fuente": "https://andeanpm.com/san-bartolome/"
+ },
+ {
+  "empresa": "BO-barrosquira",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(+591) 2407766",
+    "fuente": "https://www.directorio.com.bo/46002-empresa-minera-barrosquira-ltda",
+    "oficial": false
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "barrosquira@hansa.com.bo",
+    "fuente": "https://www.directorio.com.bo/46002-empresa-minera-barrosquira-ltda",
+    "oficial": false
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Av. Mariscal Santa Cruz esquina Yanacocha, edificio Hansa, piso 3, zona Central, La Paz",
+    "fuente": "https://www.directorio.com.bo/46002-empresa-minera-barrosquira-ltda",
+    "oficial": false
+   }
+  ],
+  "nota": "Datos de un directorio de terceros. Según COMIBOL, Caracoles pasó a ser unidad productiva propia desde 2007, así que esta empresa puede no operar ya la mina.",
+  "nota_fuente": "https://www.comibol.gob.bo/images/POA2021.pdf"
+ },
+ {
+  "empresa": "BO-himalaya",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(+591) 2407766",
+    "fuente": "https://www.directorio.com.bo/46072-empresa-minera-himalaya-ltda",
+    "oficial": false
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "barrosquira@hansa.com.bo",
+    "fuente": "https://www.directorio.com.bo/46072-empresa-minera-himalaya-ltda",
+    "oficial": false
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Av. Mariscal Santa Cruz esquina Yanacocha, edificio Hansa, piso 3, zona Central, La Paz",
+    "fuente": "https://www.directorio.com.bo/46072-empresa-minera-himalaya-ltda",
+    "oficial": false
+   }
+  ],
+  "nota": "La mina fue revertida al Estado en 2013 y cedida a la Cooperativa Minera Cerro Negro; esta empresa ya no figura como operadora. El directorio le asigna los mismos datos que a Barrosquira.",
+  "nota_fuente": "https://eju.tv/?p=304468"
+ },
+ {
+  "empresa": "GT-minas-guatemala",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [],
+  "nota": "Sin canales verificables. Una guía secundaria lista sus minas Clavito y Torlon como inactivas.",
+  "nota_fuente": "https://livinginguatemala.com/guides/mining-in-guatemala/"
+ },
+ {
+  "empresa": "GT-guatemalteca-niquel",
+  "sitio": "https://cgn.com.gt",
+  "sitio_fuente": "https://cgn.com.gt/contacto/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(502) 2419-0200",
+    "fuente": "https://cgn.com.gt/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Diagonal 6, 10-65 Zona 10, Centro Gerencial Las Margaritas, Nivel 5, Oficina 501, Ciudad de Guatemala",
+    "fuente": "https://cgn.com.gt/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "comunidad",
+    "valor": "quejascgn@gmail.com",
+    "fuente": "https://cgn.com.gt/quejas/",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "GT-pan-american-silver",
+  "sitio": "https://panamericansilver.com/",
+  "sitio_fuente": "https://panamericansilver.com/about/contact/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+502 2463-9300",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Km 14.5 Carretera a El Salvador, Ofibodegas Muxbal, Bodega No.2, Zona 8, Santa Catarina Pinula, 01051 Guatemala",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@panamericansilver.com",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "inversionistas",
+    "valor": "ir@panamericansilver.com",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   }
+  ],
+  "nota": "Escobal está en cuidado y mantenimiento, con la licencia suspendida a la espera de la consulta. Los correos son de la matriz.",
+  "nota_fuente": "https://panamericansilver.com/operations/silver-segment/escobal/"
+ },
+ {
+  "empresa": "GT-tenango-mining",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [],
+  "nota": "Sin resultados sobre la empresa.",
+  "nota_fuente": null
+ },
+ {
+  "empresa": "GT-quetzal",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [],
+  "nota": "Sin resultados sobre la empresa. Quetzal Copper Corp. (Canadá) aparece con nombre parecido, sin vínculo comprobado.",
+  "nota_fuente": "https://bnamericas.com/en/company-profile/quetzal-copper-corp"
+ },
+ {
+  "empresa": "GT-goldcorp",
+  "sitio": "https://www.newmont.com/",
+  "sitio_fuente": "https://www.newmont.com/about-us/contact-us/default.aspx",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "303.863.7414",
+    "fuente": "https://www.newmont.com/about-us/contact-us/default.aspx",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "inversionistas",
+    "valor": "investor.relations@newmont.com",
+    "fuente": "https://www.newmont.com/about-us/contact-us/default.aspx",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "6900 E Layton Avenue, Suite 700, Denver, CO 80237",
+    "fuente": "https://www.newmont.com/about-us/contact-us/default.aspx",
+    "oficial": true
+   }
+  ],
+  "nota": "Goldcorp se combinó con Newmont en abril de 2019; los canales son de Newmont. La producción de Marlin terminó en mayo de 2017.",
+  "nota_fuente": "https://www.newmont.com/investors/news-release/news-details/2019/Newmont-and-Goldcorp-Successfully-Create-Worlds-Leading-Gold-Company/default.aspx"
+ },
+ {
+  "empresa": "HN-american-pacific-honduras",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [],
+  "nota": "Ascendant Resources vendió la empresa a Kirungu Corporation en abril de 2020. Un listado de terceros indica kirungu.com como sitio, sin confirmar; no se hallaron canales vigentes.",
+  "nota_fuente": "https://www.engineeringnews.co.za/article/ascendant-sells-honduran-mine-to-focus-on-portugal-project-2020-04-21"
+ },
+ {
+  "empresa": "PA-panama",
+  "sitio": "https://cobrepanama.com",
+  "sitio_fuente": "https://cobrepanama.com/asuntos-comunitarios/mapa",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "507 294-5700",
+    "fuente": "https://cobrepanama.com/asuntos-comunitarios/mapa",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Torre De Las Américas, Torre A, Piso 21, Punta Pacífica, Ciudad de Panamá",
+    "fuente": "https://cobrepanama.com/asuntos-comunitarios/mapa",
+    "oficial": true
+   }
+  ],
+  "nota": "La mina está bajo un Plan de Preservación y Gestión Segura. Las compras se anuncian como Expresiones de Interés en cobrepanama.com.",
+  "nota_fuente": "https://gacetaoficial.gob.pa/storage/gacetas/2026/04/30498/101925.pdf"
+ },
+ {
+  "empresa": "CO-cerro-matoso",
+  "sitio": "https://cerromatoso.com.co",
+  "sitio_fuente": "https://cerromatoso.com.co/contacto/",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "proveedores",
+    "valor": "CMSA.PaymentQueries@south32.net",
+    "fuente": "https://proveedorescmsa.south32.net/es-ES",
+    "oficial": false
+   }
+  ],
+  "nota": "South32 vendió Cerro Matoso a CoreX Holding (cierre en diciembre de 2025). El correo es del portal de proveedores alojado en el dominio de South32 y puede haber dejado de funcionar.",
+  "nota_fuente": "https://www.elheraldo.co/economia/2025/12/02/corex-asumio-el-control-total-de-la-operacion-de-cerro-matoso/"
+ },
+ {
+  "empresa": "CO-atico-mineral-roble-joint-venture",
+  "sitio": "https://aticomining.com/",
+  "sitio_fuente": "https://aticomining.com/contact-us/contact-information/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+57.4.266.0811",
+    "fuente": "https://aticomining.com/contact-us/contact-information/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+1.604-633-9022",
+    "fuente": "https://aticomining.com/contact-us/contact-information/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@aticomining.com",
+    "fuente": "https://www.miningweekly.com/print-version/el-roble-mine-colombia-2022-05-27",
+    "oficial": false
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Carrera 43 N 1A SUR-69, Oficina 701, Medellín, Colombia",
+    "fuente": "https://aticomining.com/contact-us/contact-information/",
+    "oficial": true
+   }
+  ],
+  "nota": "Canales de la matriz Atico Mining; el correo proviene de una ficha de prensa de 2022.",
+  "nota_fuente": "https://www.miningweekly.com/print-version/el-roble-mine-colombia-2022-05-27"
+ },
+ {
+  "empresa": "CO-fostatos-huila",
+  "sitio": "http://www.fosfatosdelhuila.com/",
+  "sitio_fuente": "http://www.fosfatosdelhuila.com/",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "proveedores",
+    "valor": "891101163@factureinbox.co",
+    "fuente": "https://fosfatosdelhuila.com/fhportal/ojo-proveedores/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Carrera 7 Nro. 22 - 03, Neiva, Huila",
+    "fuente": "https://www.emis.com/php/company-profile/CO/Empresa_De_Fosfatos_Del_Huila_SA_en_1193337.html",
+    "oficial": false
+   }
+  ],
+  "nota": "El correo es solo para recibir facturas electrónicas de proveedores, no para contacto comercial. El nombre correcto es Fosfatos del Huila.",
+  "nota_fuente": "https://fosfatosdelhuila.com/fhportal/ojo-proveedores/"
+ },
+ {
+  "empresa": "CO-zijin-mining",
+  "sitio": "https://www.continentalgold.com/en/",
+  "sitio_fuente": "https://www.continentalgold.com/en/",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "proveedores",
+    "valor": "licitaciones.proyectos@continentalgold.com",
+    "fuente": "https://www.continentalgold.com/licitacion-publica-para-la-contratacion-de-los-servicios-para-la-operacion-del-deposito-de-relaves-tsf-de-2026-de-la-mina-buritica-operacion-aurifera-a-cargo-de-zijin-continental-gold/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(+60) 4 312 1026",
+    "fuente": "https://www.continentalgold.com/wp-content/uploads/2025/07/Zijin_CG_%20Informe%20de%20Sostenibilidad%202024_GRI.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Carrera 43 A Nº 1-50 Of. 1052, San Fernando Plaza, Medellín",
+    "fuente": "https://www.continentalgold.com/wp-content/uploads/2025/07/Zijin_CG_%20Informe%20de%20Sostenibilidad%202024_GRI.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "contactzj@zijinmining.com",
+    "fuente": "https://es.zijinmining.com/about/contact_us.htm",
+    "oficial": true
+   }
+  ],
+  "nota": "La filial local es Zijin-Continental Gold. El correo de licitaciones viene de una convocatoria ya finalizada; contactzj@ es de la casa matriz en China.",
+  "nota_fuente": "https://www.continentalgold.com/licitacion-publica-para-la-contratacion-de-los-servicios-para-la-operacion-del-deposito-de-relaves-tsf-de-2026-de-la-mina-buritica-operacion-aurifera-a-cargo-de-zijin-continental-gold/"
+ },
+ {
+  "empresa": "CO-aris-mining",
+  "sitio": "https://www.aris-mining.com/",
+  "sitio_fuente": "https://www.aris-mining.com/contact-us",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+57(4) 448 5220",
+    "fuente": "https://www.aris-mining.com/contact-us",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "inversionistas",
+    "valor": "info@aris-mining.com",
+    "fuente": "https://www.aris-mining.com/contact-us",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Cra. 43 A # 14-57, Piso 13, Edificio San Francisco, Medellín",
+    "fuente": "https://www.aris-mining.com/contact-us",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "CU-moa-nickel",
+  "sitio": "https://sherritt.com/",
+  "sitio_fuente": "https://sherritt.com/contact-us/",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "comercial",
+    "valor": "sales@sherritt.com",
+    "fuente": "https://sherritt.com/contact-us/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@sherritt.com",
+    "fuente": "https://sherritt.com/contact-us/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+1 (416) 924-4551",
+    "fuente": "https://sherritt.com/contact-us/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "inversionistas",
+    "valor": "investor@sherritt.com",
+    "fuente": "https://sherritt.com/contact-us/",
+    "oficial": true
+   }
+  ],
+  "nota": "Canales de Sherritt, socio al 50% de la empresa conjunta Moa. Sherritt informó que suspendió su participación directa en las actividades en Cuba desde el 7 de mayo de 2026.",
+  "nota_fuente": "https://sherritt.com/sherritt-reports-second-quarter-2026-results/"
+ }
+]

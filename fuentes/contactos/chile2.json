@@ -1,0 +1,659 @@
+[
+ {
+  "empresa": "CL-antofagasta-minerals",
+  "sitio": "https://www.aminerals.cl/",
+  "sitio_fuente": "https://www.aminerals.cl/contacto",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+562 2 798 7000",
+    "fuente": "https://www.antofagasta.co.uk/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Apoquindo 4001, Piso 18, Las Condes, Santiago, Chile",
+    "fuente": "https://www.antofagasta.co.uk/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@antofagasta.co.uk",
+    "fuente": "https://www.antofagasta.co.uk/contact/",
+    "oficial": true
+   }
+  ],
+  "nota": "El correo info@ corresponde a la oficina registrada de la matriz (Antofagasta plc) en Londres.",
+  "nota_fuente": "https://www.antofagasta.co.uk/contact/"
+ },
+ {
+  "empresa": "CL-anglo-american-sur",
+  "sitio": "https://chile.angloamerican.com/",
+  "sitio_fuente": "https://chile.angloamerican.com/es-es/site-services/contactanos",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+56 (2) 2230 6000",
+    "fuente": "https://chile.angloamerican.com/es-es/acerca-de-nosotros/nuestras-operaciones-en-chile",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "600 655 05 00",
+    "fuente": "https://chile.angloamerican.com/es-es/site-services/contactanos",
+    "oficial": true
+   },
+   {
+    "tipo": "formulario",
+    "area": "general",
+    "valor": "https://chile.angloamerican.com/es-es/site-services/your-voice",
+    "fuente": "https://chile.angloamerican.com/es-es/site-services/contactanos",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Isidora Goyenechea 2800, Torre Titanium, piso 47, Las Condes, Santiago",
+    "fuente": "https://chile.angloamerican.com/es-es/acerca-de-nosotros/nuestras-operaciones-en-chile",
+    "oficial": true
+   }
+  ],
+  "nota": "Los correos aparecen ocultos en los resultados de búsqueda, por eso no se incluyen.",
+  "nota_fuente": "https://chile.angloamerican.com/es-es/medios/contactos-de-prensa"
+ },
+ {
+  "empresa": "CL-guano-rojo",
+  "sitio": "http://guanorojosa.cl/",
+  "sitio_fuente": "http://guanorojosa.cl/Nuestra-Empresa/",
+  "canales": [],
+  "nota": "Sitio oficial encontrado, pero sin teléfono, correo ni dirección en los resultados.",
+  "nota_fuente": "http://guanorojosa.cl/Nuestra-Empresa/"
+ },
+ {
+  "empresa": "CL-mantos-blancos",
+  "sitio": "https://capstonecopper.com/",
+  "sitio_fuente": "https://capstonecopper.com/operations/mantos-blancos/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+56 55 269 3001",
+    "fuente": "https://capstonecopper.com/Spanish/quienes-somos/directorio/default.aspx",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Antonio Bellet 292 of.706, Providencia, Santiago, Chile",
+    "fuente": "https://capstonecopper.com/Spanish/quienes-somos/directorio/default.aspx",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "inversionistas",
+    "valor": "info@capstonecopper.com",
+    "fuente": "https://capstonecopper.com/contact-us/",
+    "oficial": true
+   }
+  ],
+  "nota": "Operación de Capstone Copper; el correo es el corporativo de la matriz (inversionistas y comunicaciones).",
+  "nota_fuente": "https://capstonecopper.com/contact-us/"
+ },
+ {
+  "empresa": "CL-dona-ines-collahuasi",
+  "sitio": "https://www.collahuasi.cl/",
+  "sitio_fuente": "https://www.collahuasi.cl/en/contactenos/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+56 57 251 6400",
+    "fuente": "https://www.collahuasi.cl/en/contactenos/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+56 2 2362 6435",
+    "fuente": "https://www.collahuasi.cl/en/contactenos/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Baquedano 902, Iquique",
+    "fuente": "https://www.collahuasi.cl/en/contactenos/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Avenida Andrés Bello 2457, piso 39, Providencia, Santiago",
+    "fuente": "https://www.collahuasi.cl/en/contactenos/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "proveedores",
+    "valor": "consultadepagos@collahuasi.cl",
+    "fuente": "https://www.collahuasi.cl/en/proveedores/",
+    "oficial": true
+   }
+  ],
+  "nota": "El correo de proveedores es para consultas de acceso al portal de pagos, no para ofertas comerciales.",
+  "nota_fuente": "https://www.collahuasi.cl/en/proveedores/"
+ },
+ {
+  "empresa": "CL-candelaria",
+  "sitio": "https://www.distritocandelaria.cl/",
+  "sitio_fuente": "https://distritocandelaria.cl/contacto/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+56 52 246 1400",
+    "fuente": "https://distritocandelaria.cl/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "comunicaciones.candelaria@lundinmining.com",
+    "fuente": "https://distritocandelaria.cl/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Interior Puente Ojancos Km. 9, Tierra Amarilla, Copiapó, Región de Atacama",
+    "fuente": "https://www.guiaminera.cl/compania-contractual-minera-candelaria",
+    "oficial": false
+   }
+  ],
+  "nota": "Lundin Mining lanzó en 2026 un portal de proveedores locales para Candelaria y Caserones.",
+  "nota_fuente": "https://www.reporteminero.cl/noticia/noticias/2026/08/lundin-mining-portal-proveedores-atacama"
+ },
+ {
+  "empresa": "CL-teck-quebrada-blanca",
+  "sitio": "https://www.teck.com/",
+  "sitio_fuente": "https://www.teck.com/operations/chile/operations/quebrada-blanca",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+56 2 2464 5700",
+    "fuente": "https://www.teck.com/about/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Alonso de Córdova 4580, Piso 10, Las Condes, Santiago",
+    "fuente": "https://www.teck.com/about/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Esmeralda 340, Piso 10, Iquique",
+    "fuente": "https://www.teck.com/acerca-de-es/contacto-es/",
+    "oficial": true
+   }
+  ],
+  "nota": "El teléfono es el de Teck Resources Chile Limitada en Santiago; los números de la oficina de Iquique difieren entre versiones de la página y se omitieron.",
+  "nota_fuente": "https://www.teck.com/acerca-de-es/contacto-es/"
+ },
+ {
+  "empresa": "CL-cerro-colorado",
+  "sitio": "https://www.bhp.com/es/what-we-do/global-locations/chile/pampa-norte",
+  "sitio_fuente": "https://www.bhp.com/es/what-we-do/global-locations/chile/pampa-norte",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+56 22579 5000",
+    "fuente": "https://www.bhp.com/es/what-we-do/global-locations/offices",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Cerro El Plomo 6000, Las Condes 7560623, Santiago, Chile",
+    "fuente": "https://www.bhp.com/es/what-we-do/global-locations/offices",
+    "oficial": true
+   }
+  ],
+  "nota": "Contacto de la oficina corporativa de BHP en Santiago. BHP inició obras previas para la reapertura de la mina.",
+  "nota_fuente": "https://www.df.cl/empresas/mineria/bhp-parte-obras-previas-para-reapertura-de-cerro-colorado-y-comunidades"
+ },
+ {
+  "empresa": "CL-spence",
+  "sitio": "https://www.bhp.com/es/what-we-do/global-locations/chile/pampa-norte",
+  "sitio_fuente": "https://www.bhp.com/es/what-we-do/global-locations/chile/pampa-norte",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+56 22579 5000",
+    "fuente": "https://www.bhp.com/es/what-we-do/global-locations/offices",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Cerro El Plomo 6000, Las Condes 7560623, Santiago, Chile",
+    "fuente": "https://www.bhp.com/es/what-we-do/global-locations/offices",
+    "oficial": true
+   }
+  ],
+  "nota": "Contacto de la oficina corporativa de BHP en Santiago. El alta de proveedores se gestiona en la página de proveedores de BHP.",
+  "nota_fuente": "https://www.bhp.com/es/suppliers/become-a-supplier"
+ },
+ {
+  "empresa": "CL-sierra-gorda-m",
+  "sitio": "https://www.sgscm.cl/",
+  "sitio_fuente": "https://www.sgscm.cl/wp-content/uploads/2024/11/SGSCM-2022_VF_2410.pdf",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+56 2 23665200",
+    "fuente": "https://www.sgscm.cl/wp-content/uploads/2024/11/SGSCM-2022_VF_2410.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "comunicaciones.externassg@sgscm.cl",
+    "fuente": "https://www.sgscm.cl/wp-content/uploads/2024/11/SGSCM-2022_VF_2410.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Roger de Flor 2775, piso 13, Las Condes, Santiago",
+    "fuente": "https://www.sgscm.cl/wp-content/uploads/2025/10/FAQ-13-10-2025.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "José Manuel Balmaceda 2455, piso 3, Edificio Puerto Nuevo, Antofagasta",
+    "fuente": "https://www.sgscm.cl/wp-content/uploads/2025/10/FAQ-13-10-2025.pdf",
+    "oficial": true
+   }
+  ],
+  "nota": "Teléfono y correo tomados del reporte de sustentabilidad 2022; el correo es del área de comunicaciones.",
+  "nota_fuente": "https://www.sgscm.cl/wp-content/uploads/2024/11/SGSCM-2022_VF_2410.pdf"
+ },
+ {
+  "empresa": "CL-san-geronimo",
+  "sitio": "https://cmsg.cl/",
+  "sitio_fuente": "https://cmsg.cl/contacto/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(56-51) 257 1100",
+    "fuente": "https://cmsg.cl/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@cmsg.cl",
+    "fuente": "https://cmsg.cl/contacto/",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "CL-pacifico-sur",
+  "sitio": "https://minerapacificodelsur.cl/",
+  "sitio_fuente": "https://minerapacificodelsur.cl/trabaja-con-nosotros/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "2-22947690",
+    "fuente": "https://minerapacificodelsur.cl/trabaja-con-nosotros/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Alto Mañihuales S/N, Coyhaique",
+    "fuente": "https://minerapacificodelsur.cl/trabaja-con-nosotros/",
+    "oficial": true
+   }
+  ],
+  "nota": "La Corte de Apelaciones de Santiago confirmó una multa y la obligación de constituir garantías de cierre por El Toqui.",
+  "nota_fuente": "https://www.diariosostenible.cl/noticia/actualidad/2026/05/justicia-obliga-a-minera-pacifico-del-sur-a-pagar-millonaria-deuda-por-plan-de-cierre-en-aysen"
+ },
+ {
+  "empresa": "CL-molyb",
+  "sitio": "https://www.molyb.cl/",
+  "sitio_fuente": "https://www.molyb.cl/",
+  "canales": [
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Av. Prolongación Longitudinal 5700, Barrio Industrial, Mejillones, Región de Antofagasta, Chile",
+    "fuente": "https://www.molyb.cl/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+56 552329963",
+    "fuente": "https://www.zoominfo.com/c/molyb/462767290",
+    "oficial": false
+   }
+  ],
+  "nota": "Teléfono tomado de un directorio de terceros, sin confirmar en el sitio oficial.",
+  "nota_fuente": "https://www.zoominfo.com/c/molyb/462767290"
+ },
+ {
+  "empresa": "CL-meridian",
+  "sitio": "https://panamericansilver.com/",
+  "sitio_fuente": "https://panamericansilver.com/about/contact/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+56 2 2428 2200",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Cerro Colorado 5240, Torres del Parque II Piso 9, Las Condes, RM",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@panamericansilver.com",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   }
+  ],
+  "nota": "Filial de Pan American Silver, que posee el 100% de El Peñón a través de Minera Meridian Limitada. La oficina de Santiago figura a nombre de Minera Yamana Chile SpA y el correo es el general de la matriz.",
+  "nota_fuente": "https://www.sec.gov/Archives/edgar/data/771992/000077199225000006/panamericansilverelpenonni.htm"
+ },
+ {
+  "empresa": "CL-fosfatos-naturales",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [],
+  "nota": "Sin contacto confirmado. Bifox Limited (Australia) publica datos propios, pero su folleto atribuye la planta de Caldera a otra sociedad, Fosfatos de Caldera SpA; por esa duda se omiten.",
+  "nota_fuente": "https://wp-bifoxau-2023.s3.ap-southeast-2.amazonaws.com/media/2025/09/BF_Flyer_digitaling.pdf"
+ },
+ {
+  "empresa": "CL-cerro-negro",
+  "sitio": "https://cerronegro.cl/",
+  "sitio_fuente": "https://cerronegro.cl/",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "contacto@cerronegro.cl",
+    "fuente": "https://cerronegro.cl/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "332713900",
+    "fuente": "http://cerronegro.cl/comunicaciones/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Hacienda Los Angeles S/N, Pitipeumo - Cabildo",
+    "fuente": "https://cerronegro.cl/",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "CL-rockwood-lithium",
+  "sitio": "https://www.albemarle.com/",
+  "sitio_fuente": "https://www.albemarle.com/cl/es/albemarle-chile-latest-news",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+56.55.235.1008",
+    "fuente": "https://www.albemarle.com/us/en/location/santiago-chile",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Apoquindo Nº2730, Torre 1, piso 10, Las Condes, Santiago",
+    "fuente": "https://www.albemarle.com/us/en/location/santiago-chile",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "proveedores",
+    "valor": "proveedores.rwl@albemarle.com",
+    "fuente": "https://www.albemarle.com/sites/default/files/2026-08/albemarle-chile-invoicing-guide-2026-es.pdf",
+    "oficial": true
+   }
+  ],
+  "nota": "Contactos de Albemarle Limitada, que adoptó ese nombre por escritura del 1 de noviembre de 2017 (constituida en 1980 como Sociedad Chilena de Litio Ltda.). Los resultados leídos no mencionan expresamente el nombre Rockwood. El correo es para consultas de cuentas por pagar.",
+  "nota_fuente": "https://www.albemarle.com/sites/default/files/2025-07/albemarle-limitada-2024.pdf"
+ },
+ {
+  "empresa": "CL-toqui",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [],
+  "nota": "La sociedad pidió su liquidación voluntaria ante el 1° Juzgado de Letras de Coyhaique; la mina pasó a Sociedad Minera Pacífico del Sur (ver CL-pacifico-sur).",
+  "nota_fuente": "https://www.latercera.com/la-tercera-pm/noticia/minera-australiana-pide-la-quiebra-filial-chile-toqui-suma-deudas-39-000-millones/499255/"
+ },
+ {
+  "empresa": "CL-tesoro",
+  "sitio": "https://www.aminerals.cl/",
+  "sitio_fuente": "https://www.aminerals.cl/contacto",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+562 2 798 7000",
+    "fuente": "https://www.antofagasta.co.uk/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Apoquindo 4001, Piso 18, Las Condes, Santiago, Chile",
+    "fuente": "https://www.antofagasta.co.uk/contact/",
+    "oficial": true
+   }
+  ],
+  "nota": "Se integró con Minera Esperanza en 2014 para formar Minera Centinela (Antofagasta Minerals). Los contactos son de la matriz.",
+  "nota_fuente": "https://www.df.cl/empresas/mineria/amsa-reorganiza-operacion-y-crea-minera-centinela-para-poder-capturar"
+ },
+ {
+  "empresa": "CL-valle-central",
+  "sitio": "https://mineravallecentral.cl/",
+  "sitio_fuente": "https://mineravallecentral.cl/contacto/",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "proveedores",
+    "valor": "abastecimientos@mineravallecentral.cl",
+    "fuente": "https://mineravallecentral.cl/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "contacto@mineravallecentral.cl",
+    "fuente": "https://mineravallecentral.cl/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(56) 72 2 330 100",
+    "fuente": "https://mineravallecentral.cl/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Colihues Km.13, Requínoa – Casilla 637, Rancagua – Chile",
+    "fuente": "https://mineravallecentral.cl/contacto/",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "CL-godoy-schwenger",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [],
+  "nota": "Sin resultados que mencionen a la empresa.",
+  "nota_fuente": null
+ },
+ {
+  "empresa": "CL-groupo-cenizas",
+  "sitio": "https://www.cenizas.cl/",
+  "sitio_fuente": "https://www.cenizas.cl/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+56 2 2368 8300",
+    "fuente": "https://www.cenizas.cl/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "contacto@cenizas.cl",
+    "fuente": "https://www.cenizas.cl/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Av. Apoquindo 3885, piso 14, Las Condes, Santiago",
+    "fuente": "https://www.cenizas.cl/",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "CL-cesar-b-formas-ortiz",
+  "sitio": "http://www.mineraformas.cl",
+  "sitio_fuente": "https://mercantil.com/empresa/minera-formas/cerrillos/300004099/esp",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(56-51) 2611060",
+    "fuente": "https://mercantil.com/empresa/minera-formas/cerrillos/300004099/esp",
+    "oficial": false
+   },
+   {
+    "tipo": "telefono",
+    "area": "comercial",
+    "valor": "(56-2) 2432 6900",
+    "fuente": "https://mercantil.com/empresa/minera-formas/cerrillos/300004099/esp",
+    "oficial": false
+   }
+  ],
+  "nota": "Opera como Minera Formas (fosfatos). Datos de un directorio comercial, sin confirmar en el sitio oficial; no se halló referencia a Chañaral.",
+  "nota_fuente": "https://www.genealog.cl/Geneanexus/empresa/CHILE/TNDcxTwMzIwMy03jTw/nombre-y-rut/MINERA-FORMAS-4713203-7"
+ },
+ {
+  "empresa": "CL-sauce",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [],
+  "nota": "Sin resultados que identifiquen a esta empresa; la «Mina Sauce» que aparece es de Minera Las Cenizas y no se relaciona.",
+  "nota_fuente": null
+ },
+ {
+  "empresa": "CL-glencore",
+  "sitio": "https://www.glencore.cl/",
+  "sitio_fuente": "https://www.glencore.cl/abastecimiento-y-proveedores",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "comunicaciones.lomasbayas@glencore.cl",
+    "fuente": "https://www.glencore.com/.rest/api/v1/documents/3dd9cc0075b7e02a1ac176a0dd46ea31/2021-Lomas-Bayas-Reporte-de-Sostenibilidad.pdf",
+    "oficial": true
+   }
+  ],
+  "nota": "Glencore vendió Punitaqui (Minera Altos de Punitaqui) a Xiana Mining en 2018. El correo es de comunicaciones de su filial Lomas Bayas (reporte 2021).",
+  "nota_fuente": "https://www.mining.com/xiana-pays-glencore-25m-chilean-operation/"
+ },
+ {
+  "empresa": "CL-alfa-quintay",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [],
+  "nota": "Sin resultados que mencionen a la empresa.",
+  "nota_fuente": null
+ },
+ {
+  "empresa": "CL-vecchiola",
+  "sitio": "https://www.vecchiola.cl/",
+  "sitio_fuente": "https://www.vecchiola.cl/contactenos/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(56-52) 2203100",
+    "fuente": "https://www.vecchiola.cl/contactenos/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "vecchiola@vecchiola.cl",
+    "fuente": "https://www.vecchiola.cl/contactenos/",
+    "oficial": true
+   },
+   {
+    "tipo": "formulario",
+    "area": "general",
+    "valor": "https://www.vecchiola.cl/contactenos/",
+    "fuente": "https://www.vecchiola.cl/contactenos/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Panamericana Norte Km 809, Copiapó",
+    "fuente": "https://www.vecchiola.cl/contactenos/",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ }
+]

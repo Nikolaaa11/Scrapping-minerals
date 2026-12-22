@@ -1,0 +1,1164 @@
+[
+ {
+  "empresa": "AR-borax-argentina",
+  "sitio": "https://boraxargentina.com/",
+  "sitio_fuente": "https://boraxargentina.com/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+54 387 426 8000",
+    "fuente": "https://boraxargentina.com/donde-estamos/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "comercial",
+    "valor": "info@boraxargentina.com",
+    "fuente": "https://boraxargentina.com/donde-estamos/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "comercial",
+    "valor": "+54 387 426 8056",
+    "fuente": "https://boraxargentina.com/donde-estamos/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Huaytiquina 227, Campo Quijano, Salta",
+    "fuente": "https://boraxargentina.com/donde-estamos/",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "AR-fluorita-cordoba",
+  "sitio": "https://fluoritacordoba.com.ar/",
+  "sitio_fuente": "https://fluoritacordoba.com.ar/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "3514517353-4513661",
+    "fuente": "https://fluoritacordoba.com.ar/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "fluorita@fluoritacordoba.com",
+    "fuente": "https://fluoritacordoba.com.ar/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Cochabamba 1662, barrio Pueyrredón, Córdoba",
+    "fuente": "https://www.guiasenior.com/directorio/empresas/60934/fluorita-cordoba-sa.htm",
+    "oficial": false
+   }
+  ],
+  "nota": "El sitio publica los teléfonos como '3514517353-4513661'; parecen dos números.",
+  "nota_fuente": "https://fluoritacordoba.com.ar/"
+ },
+ {
+  "empresa": "AR-aluar-aluminio-argentino-i",
+  "sitio": "https://www.aluar.com.ar/",
+  "sitio_fuente": "https://www.aluar.com.ar/",
+  "canales": [
+   {
+    "tipo": "formulario",
+    "area": "proveedores",
+    "valor": "https://www.aluar.com.ar/contacto",
+    "fuente": "https://www.aluar.com.ar/contacto",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+54 280 4459 000",
+    "fuente": "https://www.aluar.com.ar/contacto",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+54 11 4313-7593",
+    "fuente": "https://cdn.aluar.com.ar/files/proveedores/Condiciones%20de%20entrega%20-%20Página%20Web.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Marcelo T. de Alvear 590, 3er. piso, C1058AAF, Ciudad Autónoma de Buenos Aires",
+    "fuente": "https://cdn.aluar.com.ar/files/proveedores/Condiciones%20de%20entrega%20-%20Página%20Web.pdf",
+    "oficial": true
+   }
+  ],
+  "nota": "La página de contacto tiene formularios separados por área, incluido Proveedores.",
+  "nota_fuente": "https://www.aluar.com.ar/contacto"
+ },
+ {
+  "empresa": "AR-procesadora-boratos-argentinos",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [],
+  "nota": "Sin teléfono, correo ni sitio propio en los resultados.",
+  "nota_fuente": null
+ },
+ {
+  "empresa": "AR-exar",
+  "sitio": "https://www.exar.com.ar/",
+  "sitio_fuente": "https://www.exar.com.ar/contacto/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+54 388 483-1000",
+    "fuente": "https://www.exar.com.ar/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@exar.com.ar",
+    "fuente": "https://puentenet.com/contenido/recursos/MINERA_EXAR_CLASE_2_-_Aviso_de_Suscripcion_31-10-24_.pdf",
+    "oficial": false
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Palma R. Carrillo 54 PB, San Salvador de Jujuy (CP4600)",
+    "fuente": "https://www.exar.com.ar/contacto/",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "AR-sales-jujuy",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [],
+  "nota": "Rio Tinto figura como operador de Olaroz. Su página de compras locales en Sudamérica publica solo el correo del proyecto Rincon (rincon.proveedores@riotinto.com); no se confirmó que atienda a Olaroz, por eso no se carga como canal.",
+  "nota_fuente": "https://www.riotinto.com/en/about/suppliers/local-suppliers/compras-locales-en-america-del-sur"
+ },
+ {
+  "empresa": "AR-posco-argentina-u",
+  "sitio": "https://www.poscoargentina.com/",
+  "sitio_fuente": "https://www.poscoargentina.com/en/index.php",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@poscoargentina.com",
+    "fuente": "https://poscoargentina.com/en/contacto.php",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(+54) 0387 4367500",
+    "fuente": "https://poscoargentina.com/en/contacto.php",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "La Almudena, Ruta Prov. 28 Manzana 937 A - Casa 10. Salta 4400 - Argentina",
+    "fuente": "https://poscoargentina.com/en/contacto.php",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "AR-cerrado-gold",
+  "sitio": "https://www.cerradogold.com/",
+  "sitio_fuente": "https://www.cerradogold.com/contact/contact",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@cerradogold.com",
+    "fuente": "https://www.miningweekly.com/article/minera-don-nicols-argentina-2022-03-11",
+    "oficial": false
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "54 (0) 11 5353-1120",
+    "fuente": "https://panorama-minero.com/en/mining-compendium/argentina/project/don-nicolas",
+    "oficial": false
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "200 Bay St. Suite 3205 Toronto, On M5J 2T6",
+    "fuente": "https://www.cerradogold.com/contact/contact",
+    "oficial": true
+   }
+  ],
+  "nota": "Opera Minera Don Nicolás. El teléfono de Buenos Aires viene de un compendio de terceros, sin confirmar en el sitio de la empresa.",
+  "nota_fuente": "https://panorama-minero.com/en/mining-compendium/argentina/project/don-nicolas"
+ },
+ {
+  "empresa": "AR-ulex",
+  "sitio": "https://www.ulex.com.ar/",
+  "sitio_fuente": "https://www.ulex.com.ar/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "comercial",
+    "valor": "+54 011 4574-1555",
+    "fuente": "https://www.ulex.com.ar/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@ulex.com.ar",
+    "fuente": "https://www.ulex.com.ar/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "informes@ulex.com.ar",
+    "fuente": "https://www.ulex.com.ar/img/pdf/Hoja%20de%20Seguridad%20-%20Hidroboracita%202019.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "comercial",
+    "valor": "Asunción 2135, CABA, Argentina",
+    "fuente": "https://www.ulex.com.ar/",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "AR-ar-zinc",
+  "sitio": "https://mineraaguilar.com/",
+  "sitio_fuente": "https://mineraaguilar.com/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+54 11 5530 9920",
+    "fuente": "https://mineraaguilar.com/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "bue@aguilar-arzinc.com",
+    "fuente": "https://mineraaguilar.com/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@mineraaguilar.com",
+    "fuente": "https://mineraaguilar.com/novedades/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Maipu 1252 Piso 9, Ciudad Autónoma de Buenos Aires, 1006",
+    "fuente": "https://panorama-minero.com/event/gold-silver-copper/2024/sponsorships/profile/minera-aguilar",
+    "oficial": false
+   }
+  ],
+  "nota": "Compañía Minera Aguilar y AR Zinc pasaron de Glencore al Grupo Integra.",
+  "nota_fuente": "https://mineraaguilar.com/grupo-integra-llega-a-un-acuerdo-con-la-multinacional-glencore/"
+ },
+ {
+  "empresa": "AR-mom-mining",
+  "sitio": "https://mommining.com.ar/",
+  "sitio_fuente": "https://mommining.com.ar/",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@mommining.com.ar",
+    "fuente": "https://mommining.com.ar/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "3886851595",
+    "fuente": "https://www.bst.com.ar/wp-content/uploads/2025/12/FF-Martin-Bronce-Adenda-al-Prospecto.pdf",
+    "oficial": false
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Coronel Puch 638, San Salvador de Jujuy",
+    "fuente": "https://mommining.com.ar/",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "AR-ssr-mining",
+  "sitio": "https://www.ssrmining.com/",
+  "sitio_fuente": "https://www.ssrmining.com/connect/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "54 (388) 483-0400",
+    "fuente": "https://www.ssrmining.com/connect/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "comunidad",
+    "valor": "comunitarias.mpi@ssrmining.com",
+    "fuente": "https://ssrmining.com/corporate_responsibility/our-community/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "inversionistas",
+    "valor": "invest@ssrmining.com",
+    "fuente": "https://www.ssrmining.com/connect/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "San Martin 116 - Piso #1, 4600 San Salvador de Jujuy, Argentina",
+    "fuente": "https://www.ssrmining.com/connect/",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "AR-altiplano",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [],
+  "nota": "Subsidiaria de Rio Tinto. No apareció un canal propio; el correo de compras que Rio Tinto publica corresponde al proyecto Rincon y no se confirmó que atienda a Fénix.",
+  "nota_fuente": "https://mase.lmneuquen.com/mineria/litio-catamarca-el-proyecto-fenix-recibio-la-aprobacion-del-rigi-n1234083"
+ },
+ {
+  "empresa": "AR-eramet-tsingshan-holding-joint-venture",
+  "sitio": "https://eramine.eramet.com/es/",
+  "sitio_fuente": "https://eramine.eramet.com/es/",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "proveedores",
+    "valor": "AR-SAL-PURCHASING@eramet.com",
+    "fuente": "https://eramine.eramet.com/en/eramine/suppliers/",
+    "oficial": true
+   }
+  ],
+  "nota": "Opera como Eramine Sudamérica (Eramet).",
+  "nota_fuente": "https://eramine.eramet.com/es/"
+ },
+ {
+  "empresa": "AR-liex",
+  "sitio": "https://www.liex.com.ar/",
+  "sitio_fuente": "https://www.liex.com.ar/contacto.php",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+54 261 439-6273",
+    "fuente": "https://www.liex.com.ar/contacto.php",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "comunidad",
+    "valor": "0800-345-3637",
+    "fuente": "https://www.liex.com.ar/contacto.php",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Callejón S/N, Barrio Centro, CP 5345, Fiambalá, Catamarca, Argentina",
+    "fuente": "https://www.liex.com.ar/contacto.php",
+    "oficial": true
+   }
+  ],
+  "nota": "Filial de Zijin Mining. La página de contacto tiene un correo, pero el resultado lo mostró oculto.",
+  "nota_fuente": "https://www.liex.com.ar/contacto.php"
+ },
+ {
+  "empresa": "AR-andina-sol",
+  "sitio": "https://veladero.com/",
+  "sitio_fuente": "https://veladero.com/public/pdf/ariba-network/Preguntas%20Frecuentes%20de%20los%20Proveedores%20de%20Barrick.pdf",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "054-264-4298100",
+    "fuente": "https://www.barrick.com/Spanish/contactanos/default.aspx",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Francisco de Villagra 531 (este), Capital, San Juan, Argentina J5402CPI",
+    "fuente": "https://www.barrick.com/Spanish/contactanos/default.aspx",
+    "oficial": true
+   }
+  ],
+  "nota": "La página de Barrick muestra el correo 'comunicacione@veladero.com', con apariencia de errata; no se carga como canal.",
+  "nota_fuente": "https://www.barrick.com/Spanish/contactanos/default.aspx"
+ },
+ {
+  "empresa": "AR-newmont",
+  "sitio": "https://operations.newmont.com/latin-america/cerro-negro-argentina/",
+  "sitio_fuente": "https://operations.newmont.com/latin-america/cerro-negro-argentina/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+54 2963 432464",
+    "fuente": "https://operations.newmont.com/latin-america/cerro-negro-argentina/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Av. San Martin 1207-Z9040 Perito Moreno, Santa Cruz Argentina",
+    "fuente": "https://operations.newmont.com/latin-america/cerro-negro-argentina/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "inversionistas",
+    "valor": "investor.relations@newmont.com",
+    "fuente": "https://www.engineeringnews.co.za/article/cerro-negro-mine-argentina-2026-06-12",
+    "oficial": false
+   }
+  ],
+  "nota": "El teléfono de Buenos Aires aparece incompleto en el resultado y se omitió.",
+  "nota_fuente": "https://operations.newmont.com/latin-america/cerro-negro-argentina/"
+ },
+ {
+  "empresa": "AR-cerro-vanguardia",
+  "sitio": "https://cerrovanguardia.com.ar/",
+  "sitio_fuente": "https://cerrovanguardia.com.ar/contacto/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+54 2962 496260",
+    "fuente": "https://cerrovanguardia.com.ar/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "formulario",
+    "area": "general",
+    "valor": "https://cerrovanguardia.com.ar/contacto/",
+    "fuente": "https://cerrovanguardia.com.ar/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Avda. San Martín 1032, CP 9310, Puerto San Julián, Santa Cruz",
+    "fuente": "https://cerrovanguardia.com.ar/contacto/",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "AR-santa-cruz",
+  "sitio": "https://www.hochschildmining.com/es/donde-operamos/operaciones-en-marcha/san-jose/",
+  "sitio_fuente": "https://www.hochschildmining.com/es/donde-operamos/operaciones-en-marcha/san-jose/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+54 11 41327900",
+    "fuente": "https://www.hochschildmining.com/es/contactos/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@hocplc.com",
+    "fuente": "https://www.hochschildmining.com/contacts/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Av. Santa Fe 2755 piso 9 (C1425BGC) Capital Federal Argentina",
+    "fuente": "https://www.hochschildmining.com/es/contactos/",
+    "oficial": true
+   }
+  ],
+  "nota": "El correo es el general de la matriz Hochschild Mining (Reino Unido), no de la filial argentina.",
+  "nota_fuente": "https://www.hochschildmining.com/contacts/"
+ },
+ {
+  "empresa": "AR-yacimientos-mineros-agua-dionisio",
+  "sitio": "https://ymad.ar/",
+  "sitio_fuente": "https://ymad.ar/ymad/",
+  "canales": [
+   {
+    "tipo": "formulario",
+    "area": "proveedores",
+    "valor": "https://www.ymad.com.ar/proveedores.php",
+    "fuente": "https://www.ymad.com.ar/proveedores.php",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "ymadcat@ymad.com.ar",
+    "fuente": "https://ymad.ar/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+54 (0383) 442-0148 / 443-1656",
+    "fuente": "https://ymad.ar/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "ymadtuc@ymad.com.ar",
+    "fuente": "https://ymad.ar/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+54 (0381) 432-5943 / 432-4997",
+    "fuente": "https://ymad.ar/contacto/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "proveedores",
+    "valor": "pliegos@ymad.com.ar",
+    "fuente": "https://www.panorama-minero.com/en/news/catamarca-ymad-calls-tender-for-mineral-transport-at-farallon-negro",
+    "oficial": false
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Salta 1127, San Fernando del Valle de Catamarca",
+    "fuente": "https://ymad.ar/contacto/",
+    "oficial": true
+   }
+  ],
+  "nota": "pliegos@ymad.com.ar es el correo indicado para licitaciones.",
+  "nota_fuente": "https://www.panorama-minero.com/en/news/catamarca-ymad-calls-tender-for-mineral-transport-at-farallon-negro"
+ },
+ {
+  "empresa": "AR-pan-american-silver",
+  "sitio": "https://panamericansilver.com/",
+  "sitio_fuente": "https://panamericansilver.com/about/contact/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+54 11 5533-8700",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@panamericansilver.com",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "inversionistas",
+    "valor": "ir@panamericansilver.com",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Avenida Eduardo Madero 1020, 11th floor, Ciudad Autónoma de Buenos Aires",
+    "fuente": "https://panamericansilver.com/about/contact/",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "AR-austral-gold",
+  "sitio": "https://australgold.com/",
+  "sitio_fuente": "https://australgold.com/contact-us/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+54 11 4323 7500",
+    "fuente": "https://australgold.com/contact-us/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@australgold.com",
+    "fuente": "https://australgold.com/contact-us/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Bolivar 108 - CABA (1066) - Argentina",
+    "fuente": "https://panorama-minero.com/en/mining-compendium/argentina/project/casposo",
+    "oficial": false
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "AR-hanaq-group",
+  "sitio": "https://www.hanaqgroup.com/",
+  "sitio_fuente": "https://www.hanaqgroup.com/contact/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+54 387 4218489",
+    "fuente": "https://www.hanaqgroup.com/contact/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "contacto@hanaqgroup.com",
+    "fuente": "https://www.panorama-minero.com/en/event/lithium-in-south-america/2026/sponsorships/profile/hanaq",
+    "oficial": false
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Avenida Belgrano 498, Salta, 4400",
+    "fuente": "https://www.panorama-minero.com/en/event/lithium-in-south-america/2026/sponsorships/profile/hanaq",
+    "oficial": false
+   }
+  ],
+  "nota": "Direcciones distintas: la página de contacto indica Sarmiento 447, Salta; el perfil de 2026 indica Av. Belgrano 498.",
+  "nota_fuente": "https://www.panorama-minero.com/en/event/lithium-in-south-america/2026/sponsorships/profile/hanaq"
+ },
+ {
+  "empresa": "AR-patagonia-gold-fomicuz-joint-venture",
+  "sitio": "https://patagoniagold.com/",
+  "sitio_fuente": "https://patagoniagold.com/contact-us/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+54 (0)11 5278 6950",
+    "fuente": "https://patagoniagold.com/contact-us/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@patagoniagold.com",
+    "fuente": "https://patagoniagold.com/contact-us/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Suite 3100, 666 Burrard Street, Vancouver, BC V6C 2X8, Canada",
+    "fuente": "https://patagoniagold.com/contact-us/",
+    "oficial": true
+   }
+  ],
+  "nota": "Canales de Patagonia Gold, no de Fomicruz.",
+  "nota_fuente": "https://patagoniagold.com/contact-us/"
+ },
+ {
+  "empresa": "AR-glencore",
+  "sitio": "https://www.glencore.com/",
+  "sitio_fuente": "https://www.glencore.com/en/careers/jobs/2451",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "comunicaciones.elpachon@glencore.com.ar",
+    "fuente": "https://www.panorama-minero.com/en/event/san-juan-mining-expo/2026/sponsorships/profile/glencore-el-pachon",
+    "oficial": false
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Avenida José Ignacio de la Roza 125 Este, 4to piso, San Juan, 5400",
+    "fuente": "https://www.panorama-minero.com/en/event/san-juan-mining-expo/2026/sponsorships/profile/glencore-el-pachon",
+    "oficial": false
+   }
+  ],
+  "nota": "Glencore vendió sus operaciones de zinc en Argentina (Minera Aguilar y AR Zinc) al Grupo Integra; para la fundición ver AR-ar-zinc. Los canales son de Glencore Pachón (cobre).",
+  "nota_fuente": "https://www.riotimesonline.com/glencore-sold-its-zinc-operations-in-argentina-to-the-local-ontegra-capital-group/"
+ },
+ {
+  "empresa": "AR-alumbrera",
+  "sitio": "https://www.infomara.com.ar/",
+  "sitio_fuente": "https://www.infomara.com.ar/tu-pregunta-sobre-minera-alumbrera/",
+  "canales": [
+   {
+    "tipo": "formulario",
+    "area": "proveedores",
+    "valor": "https://www.infomara.com.ar/tu-pregunta-sobre-minera-alumbrera/",
+    "fuente": "https://www.infomara.com.ar/tu-pregunta-sobre-minera-alumbrera/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "comunicaciones@glencore.com.ar",
+    "fuente": "https://www.panorama-minero.com/en/event/expo-sanjuan/exhibitors/profile/yamana",
+    "oficial": false
+   }
+  ],
+  "nota": "Integrada en el proyecto MARA (Minera Agua Rica-Alumbrera), de Glencore. La página enlaza el registro de proveedores, pero tiene varios años.",
+  "nota_fuente": "https://www.ambito.com/economia/mineria-catamarca-capacitan-proveedores-mineros-fortalecer-cadena-suministros-n5702100"
+ },
+ {
+  "empresa": "AR-silver-standard-resources",
+  "sitio": "https://www.ssrmining.com/",
+  "sitio_fuente": "https://www.ssrmining.com/connect/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "54 (388) 483-0400",
+    "fuente": "https://www.ssrmining.com/connect/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "comunidad",
+    "valor": "comunitarias.mpi@ssrmining.com",
+    "fuente": "https://ssrmining.com/corporate_responsibility/our-community/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "inversionistas",
+    "valor": "invest@ssrmining.com",
+    "fuente": "https://www.ssrmining.com/connect/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "San Martin 116 - Piso #1, 4600 San Salvador de Jujuy, Argentina",
+    "fuente": "https://www.ssrmining.com/connect/",
+    "oficial": true
+   }
+  ],
+  "nota": "Silver Standard Resources cambió su nombre a SSR Mining Inc. el 1 de agosto de 2017; misma empresa que AR-ssr-mining.",
+  "nota_fuente": "https://ir.ssrmining.com/investors/news/press-release-details/2017/Silver-Standard-Name-Change-to-SSR-Mining-Effective-August-1-2017/default.aspx"
+ },
+ {
+  "empresa": "BR-geral-minas",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [],
+  "nota": "Sin canales propios en los resultados; no se confirmó en ellos un vínculo con Alcoa, por eso no se cargan contactos de esa empresa.",
+  "nota_fuente": null
+ },
+ {
+  "empresa": "BR-amg-brasil",
+  "sitio": "https://www.amg-br.com/pt/",
+  "sitio_fuente": "https://www.amg-br.com/pt/contato/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(32) 3322-3012",
+    "fuente": "https://www.amg-br.com/pt/contato/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(32) 3379-3500",
+    "fuente": "https://www.amg-br.com/pt/contato/",
+    "oficial": true
+   },
+   {
+    "tipo": "formulario",
+    "area": "general",
+    "valor": "https://www.amg-br.com/pt/contato/",
+    "fuente": "https://www.amg-br.com/pt/contato/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Rodovia LMG 841, Volta Grande, Zona Rural, Nazareno, MG, CEP 36370-000",
+    "fuente": "https://www.amg-br.com/pt/contato/",
+    "oficial": true
+   }
+  ],
+  "nota": "3322-3012 es Minerais Críticos (Nazareno); 3379-3500 es Materiais Especiais (São João del-Rei).",
+  "nota_fuente": "https://www.amg-br.com/pt/contato/"
+ },
+ {
+  "empresa": "BR-cooperativa-produtores-estanho-brasil-coopertin",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Rodovia BR-421, nº 940, Apoio BR-421, Ariquemes/RO, CEP 76877-073",
+    "fuente": "https://cnpj-api.com/en/cnpj/26021163000144",
+    "oficial": false
+   }
+  ],
+  "nota": "Solo apareció la dirección del registro CNPJ; sin teléfono, correo ni sitio.",
+  "nota_fuente": "https://cnpj-api.com/en/cnpj/26021163000144"
+ },
+ {
+  "empresa": "BR-caldense",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(35) 3729-7650",
+    "fuente": "https://cnpja.com/municipality/3151800",
+    "oficial": false
+   }
+  ],
+  "nota": "Teléfono tomado de un listado de CNPJ de terceros; no confirmado en un canal de la empresa.",
+  "nota_fuente": "https://cnpja.com/municipality/3151800"
+ },
+ {
+  "empresa": "BR-brasileira-aluminio",
+  "sitio": "https://www.cba.com.br/",
+  "sitio_fuente": "https://www.cba.com.br/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+55 11 5508-6800",
+    "fuente": "https://www.cba.com.br/en/contact-us/",
+    "oficial": true
+   },
+   {
+    "tipo": "formulario",
+    "area": "general",
+    "valor": "https://www.cba.com.br/en/contact-us/",
+    "fuente": "https://www.cba.com.br/en/contact-us/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "inversionistas",
+    "valor": "ri@cba.com.br",
+    "fuente": "https://ri.cba.com.br/en/investor-services/frequently-asked-questions/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "inversionistas",
+    "valor": "+55 (11) 5508-6934",
+    "fuente": "https://ri.cba.com.br/en/investor-services/frequently-asked-questions/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Av. Luis Carlos Berrini, 105, 14º andar – Cidade Monções – São Paulo – SP",
+    "fuente": "https://www.cba.com.br/en/contact-us/",
+    "oficial": true
+   }
+  ],
+  "nota": "El sitio tiene además una sección de registro de proveedores (Supplier Registration).",
+  "nota_fuente": "https://www.cba.com.br/en/contact-us/"
+ },
+ {
+  "empresa": "BR-curimbaba",
+  "sitio": "https://www.curimbaba.com.br/",
+  "sitio_fuente": "https://www.curimbaba.com.br/pt/faleconosco",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "comercial",
+    "valor": "(35) 3729-7600",
+    "fuente": "http://www.elfusa.com.br/en/representantes",
+    "oficial": false
+   },
+   {
+    "tipo": "correo",
+    "area": "comercial",
+    "valor": "comercial@grupocurimbaba.com.br",
+    "fuente": "http://www.elfusa.com.br/en/representantes",
+    "oficial": false
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Av. João Pinheiro, 3665, Poços de Caldas (MG)",
+    "fuente": "http://www.elfusa.com.br/en/representantes",
+    "oficial": false
+   }
+  ],
+  "nota": "Datos publicados en el sitio de Elfusa, empresa del mismo grupo.",
+  "nota_fuente": "http://www.elfusa.com.br/en/representantes"
+ },
+ {
+  "empresa": "BR-caraiba",
+  "sitio": "http://erobrasil.com/",
+  "sitio_fuente": "http://erobrasil.com/",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "info@ero.com",
+    "fuente": "https://erocopper.com/",
+    "oficial": true
+   }
+  ],
+  "nota": "Opera como Ero Brasil Caraíba (Ero Copper). El correo es el general de la matriz; no apareció un teléfono fiable en Brasil.",
+  "nota_fuente": "http://erobrasil.com/en/minas/caraiba/"
+ },
+ {
+  "empresa": "BR-ferro-ligas-bahia-ferbasa",
+  "sitio": "https://www.ferbasa.com.br/",
+  "sitio_fuente": "https://www.ferbasa.com.br/en/contact-us/form/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+55 (71) 3404-3000",
+    "fuente": "https://www.ferbasa.com.br/en/contact-us/form/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+55 (74) 3529-5800",
+    "fuente": "https://www.ferbasa.com.br/en/contact-us/form/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "comercial",
+    "valor": "vendas@ferbasa.com.br",
+    "fuente": "https://www.ferbasa.com.br/en/contact-us/form/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "inversionistas",
+    "valor": "dri@ferbasa.com.br",
+    "fuente": "https://www.ferbasa.com.br/en/investors-services/frequently-asked-questions/",
+    "oficial": true
+   }
+  ],
+  "nota": "3404-3000 es la central corporativa; 3529-5800 es minería.",
+  "nota_fuente": "https://www.ferbasa.com.br/en/contact-us/form/"
+ },
+ {
+  "empresa": "BR-mosaic-fertilizantes-p-k",
+  "sitio": "https://mosaicco.com.br/",
+  "sitio_fuente": "https://mosaicco.com.br/fileLibrary/publicFiles/0-10539216.pdf",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "proveedores",
+    "valor": "(34) 3352-2150",
+    "fuente": "https://mosaicco.com.br/fileLibrary/publicFiles/0-10539216.pdf",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "proveedores",
+    "valor": "Centraldeatendimento.CSC@mosaicco.com",
+    "fuente": "https://mosaicco.com.br/fileLibrary/publicFiles/0-10539216.pdf",
+    "oficial": true
+   }
+  ],
+  "nota": "Central de Atendimento publicada en una guía para proveedores.",
+  "nota_fuente": "https://mosaicco.com.br/fileLibrary/publicFiles/0-10539216.pdf"
+ },
+ {
+  "empresa": "BR-cmoc-brasil-industria-participacoes",
+  "sitio": "https://cmocbrasil.com/",
+  "sitio_fuente": "https://cmocbrasil.com/fornecedores/",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "proveedores",
+    "valor": "0800 726 1035",
+    "fuente": "https://cmocbrasil.com/fornecedores/",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "proveedores",
+    "valor": "faleconosco@br.cmoc.com",
+    "fuente": "https://cmocbrasil.com/fornecedores/",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(64) 3441-8100",
+    "fuente": "https://cmocbrasil.com/niobio/",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Rodovia GO 503, Km 11,5, s/nº, Fazenda Chapadão, CEP: 75715-000, Ouvidor - GO",
+    "fuente": "https://cmocbrasil.com/niobio/",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "BR-nacional-grafite",
+  "sitio": "https://www.grafite.com/",
+  "sitio_fuente": "https://www.grafite.com/en/units-and-head-office",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "comercial",
+    "valor": "+55 11 2179 1300",
+    "fuente": "https://www.grafite.com/en/units-and-head-office",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "comercial",
+    "valor": "infoweb@grafite.com",
+    "fuente": "https://www.grafite.com/en/units-and-head-office",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "comercial",
+    "valor": "Avenida Paulista, 460, 11th floor, Bela Vista, São Paulo, SP, 01310-904",
+    "fuente": "https://www.grafite.com/en/units-and-head-office",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "BR-anglo-american-niquel-brasil",
+  "sitio": "https://brasil.angloamerican.com/",
+  "sitio_fuente": "https://brasil.angloamerican.com/pt-pt/nossos-negocios/niquel",
+  "canales": [
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "0800 941 7100",
+    "fuente": "https://brasil.angloamerican.com/pt-pt/site-services/fale-conosco",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "(31) 3516-7367",
+    "fuente": "https://brasil.angloamerican.com/pt-pt/site-services/fale-conosco",
+    "oficial": true
+   },
+   {
+    "tipo": "formulario",
+    "area": "proveedores",
+    "valor": "https://brasil.angloamerican.com/pt-pt/fornecedores/entre-em-contato",
+    "fuente": "https://brasil.angloamerican.com/pt-pt/fornecedores/entre-em-contato",
+    "oficial": true
+   }
+  ],
+  "nota": "Anglo American acordó en febrero de 2025 vender su negocio de níquel en Brasil a MMG; no se encontró confirmación del cierre.",
+  "nota_fuente": "https://www.opovo.com.br/noticias/economia/2025/02/18/anglo-american-vende-negocio-de-niquel-no-brasil-para-mmg-singapore-por-ate-uss-500-milhoes.html"
+ },
+ {
+  "empresa": "BR-ligas-aluminio-liasa",
+  "sitio": "https://liasa.com.br/",
+  "sitio_fuente": "https://liasa.com.br/fale-conosco",
+  "canales": [
+   {
+    "tipo": "correo",
+    "area": "comercial",
+    "valor": "comercial@liasa.com.br",
+    "fuente": "https://liasa.com.br/comercial/contato-comercial",
+    "oficial": true
+   },
+   {
+    "tipo": "correo",
+    "area": "general",
+    "valor": "liasa@liasa.com.br",
+    "fuente": "https://liasa.com.br/fale-conosco",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+55 38 3749 6700",
+    "fuente": "https://liasa.com.br/fale-conosco",
+    "oficial": true
+   },
+   {
+    "tipo": "telefono",
+    "area": "general",
+    "valor": "+55 31 3249 2000",
+    "fuente": "https://liasa.com.br/fale-conosco",
+    "oficial": true
+   },
+   {
+    "tipo": "direccion",
+    "area": "general",
+    "valor": "Av. Dr. José Patrus de Sousa, 1000, Distrito Industrial, Pirapora/MG, CEP 39.274-012",
+    "fuente": "https://liasa.com.br/fale-conosco",
+    "oficial": true
+   }
+  ],
+  "nota": null,
+  "nota_fuente": null
+ },
+ {
+  "empresa": "BR-mineracoes-gerais",
+  "sitio": null,
+  "sitio_fuente": null,
+  "canales": [],
+  "nota": "Ningún resultado corresponde a esta razón social; solo aparecieron empresas de nombre parecido.",
+  "nota_fuente": null
+ }
+]

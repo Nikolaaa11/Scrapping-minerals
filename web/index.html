@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Minerales críticos de Latinoamérica</title>
+  <meta name="description" content="Mapa de minas y plantas de minerales críticos en Latinoamérica: quién opera cada sitio, qué produce y cómo contactar a la empresa, con la fuente de cada dato.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/vendor/maplibre-gl.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/minerales.css">
+</head>
+<body>
+  <a class="skip" href="#mapa">Saltar al mapa</a>
+  <header class="nav">
+    <a class="nav__brand" href="#inicio"><span class="marca"><img src="assets/favicon.svg" alt="" style="width:30px" width="30" height="30">Minerales críticos</span></a>
+    <nav class="nav__links" aria-label="Secciones">
+      <a href="#minerales">Minerales</a><a href="#mapa">Mapa</a><a href="#cobertura">Cobertura</a><a href="#datos">Datos</a>
+    </nav>
+    <a class="btn btn--sm" href="#datos">Descargar</a>
+  </header>
+  <main id="inicio">
+    <section class="hero" aria-labelledby="t-hero">
+      <div>
+        <h1 id="t-hero" class="display">Quién produce los minerales críticos de <span class="accent">Latinoamérica</span>.</h1>
+        <p class="lede" id="lede">Cargando los sitios mineros.</p>
+        <dl class="readout mono" id="cifras"></dl>
+        <div class="hero__cta"><a class="btn" href="#mapa">Explorar el mapa</a><a class="btn btn--ghost" href="#minerales">Elegir un mineral</a></div>
+      </div>
+      <figure class="atlas" id="atlas"></figure>
+    </section>
+
+    <section class="section section--mist" id="minerales" aria-labelledby="t-min">
+      <header class="section__head"><h2 id="t-min" class="display h2">Elige qué mineral buscas.</h2>
+        <p class="section__lede">Un mineral entra si está en la lista crítica de Estados Unidos (2025), la Unión Europea (2023) o India (2023). El número indica cuántos sitios hay.</p></header>
+      <div class="elementos__bar">
+        <div class="segmented" role="radiogroup" aria-label="Lista de minerales críticos" id="f-lista">
+          <button type="button" role="radio" aria-checked="true" data-v="">Todas las listas</button><button type="button" role="radio" aria-checked="false" data-v="U">EE. UU.</button><button type="button" role="radio" aria-checked="false" data-v="E">UE</button><button type="button" role="radio" aria-checked="false" data-v="I">India</button>
+        </div>
+        <button class="linkbtn" type="button" id="min-limpiar" hidden>Quitar minerales</button>
+      </div>
+      <div class="elementos" id="elementos"></div>
+    </section>
+
+    <section class="section" id="mapa" aria-labelledby="t-mapa">
+      <header class="section__head"><h2 id="t-mapa" class="display h2">Cada sitio, con su empresa y su contacto.</h2>
+        <p class="section__lede">Toca un punto para ver quién opera, qué produce y el canal más directo que encontramos. Cada canal enlaza a la página donde confirmarlo.</p></header>
+      <form class="filters" id="filtros" role="search" aria-label="Filtrar sitios">
+        <label class="field field--grow"><span class="sr">Buscar</span><input type="search" id="f-q" placeholder="Buscar mina, empresa o lugar" autocomplete="off"></label>
+        <label class="field"><span class="sr">País</span><select id="f-pais"><option value="">Todos los países</option></select></label>
+        <label class="field"><span class="sr">Mineral</span><select id="f-min"><option value="">Todos los minerales</option></select></label>
+        <label class="field"><span class="sr">Tipo</span><select id="f-tipo"><option value="">Minas y plantas</option><option>Mina</option><option>Planta</option></select></label>
+        <label class="field"><span class="sr">Contacto</span><select id="f-niv"><option value="">Todo nivel de contacto</option><option value="3">Con canal de área</option><option value="2">Con correo</option><option value="1">Con algún contacto</option><option value="0">Sin contacto todavía</option></select></label>
+        <label class="field"><span class="sr">Seguimiento</span><select id="f-seg"><option value="">Todo seguimiento</option></select></label>
+        <button class="linkbtn" type="reset">Limpiar filtros</button>
+      </form>
+      <div class="explorer">
+        <div class="explorer__map"><div id="map" class="map" aria-label="Mapa interactivo de sitios mineros"></div><p class="map__count mono" id="conteo" aria-live="polite"></p>
+          <div class="legend legend--inline" id="leyenda"></div></div>
+        <aside class="ficha" id="ficha" aria-live="polite" tabindex="-1"></aside>
+      </div>
+      <div class="tablewrap">
+        <div class="tablewrap__bar"><h3 style="margin:0;font-size:17px">Empresas en este filtro</h3><button class="linkbtn" type="button" id="exportar">Descargar esta selección</button></div>
+        <div class="table-scroll"><table class="table"><thead><tr><th scope="col">Empresa</th><th scope="col">País</th><th scope="col">Minerales</th><th scope="col">Sitios</th><th scope="col">Contacto más directo</th></tr></thead><tbody id="filas"></tbody></table></div>
+        <button class="btn btn--ghost btn--sm mas" type="button" id="mas" hidden>Mostrar más empresas</button>
+      </div>
+    </section>
+
+    <section class="section section--mist" id="cobertura" aria-labelledby="t-cob">
+      <header class="section__head"><h2 id="t-cob" class="display h2">Qué cubre y qué falta.</h2>
+        <p class="section__lede">Esta base no contiene todas las mineras. Reúne lo que publican dos servicios geológicos y mineros; la pequeña minería y muchas cooperativas todavía no aparecen.</p></header>
+      <div class="card card--flush"><div class="table-scroll" style="margin:0;border:0;max-height:none"><table class="table cob"><thead><tr><th scope="col">País</th><th scope="col">Sitios</th><th scope="col">Empresas</th><th scope="col">Contacto buscado</th><th scope="col">Con contacto</th><th scope="col">Con correo</th></tr></thead><tbody id="cob"></tbody></table></div></div>
+      <div class="grid-2">
+        <div class="card"><h3 style="margin-top:0">Precisión de la ubicación</h3><ul class="quality" id="precision"></ul></div>
+        <div class="card"><h3 style="margin-top:0">Lo que todavía falta</h3><ul class="prose" id="falta" style="padding-left:18px"></ul></div>
+      </div>
+    </section>
+
+    <section class="section" id="datos" aria-labelledby="t-datos">
+      <header class="section__head"><h2 id="t-datos" class="display h2">Llévate los datos.</h2></header>
+      <ul class="downloads">
+        <li><a class="dl" href="downloads/minerales_criticos_empresas.csv" download><span class="dl__ext mono">CSV</span><strong>Empresas y contactos</strong><em>Una fila por empresa, con la fuente de cada canal.</em></a></li>
+        <li><a class="dl" href="downloads/minerales_criticos_sitios.csv" download><span class="dl__ext mono">CSV</span><strong>Sitios mineros</strong><em>Operador, minerales, ubicación y precisión.</em></a></li>
+        <li><a class="dl" href="downloads/minerales_criticos_sitios.geojson" download><span class="dl__ext mono">GeoJSON</span><strong>Para SIG</strong><em>QGIS, ArcGIS y mapas web.</em></a></li>
+        <li><a class="dl" href="downloads/minerales_criticos_sitios.kml" download><span class="dl__ext mono">KML</span><strong>Google Earth</strong><em>Los mismos sitios, por país.</em></a></li>
+      </ul>
+      <details open><summary>Fuentes</summary><ul class="sources" style="margin-top:12px" id="fuentes"></ul></details>
+      <details><summary>Cómo se arma un contacto</summary><p class="prose">Solo se publican canales de la empresa: sitio, central, correos de área y formularios. No se incluyen personas ni correos deducidos por patrón. Los canales se leyeron en resultados de un buscador el 22 de diciembre de 2026, sin abrir cada página: el enlace lleva a la que mejor corresponde. Nadie los ha probado todavía; confírmalos antes de una campaña.</p></details>
+      <details><summary>Tu seguimiento</summary><p class="prose">El estado y las notas que escribas en una ficha se guardan solo en este navegador. Usa «Descargar esta selección» para respaldarlos.</p></details>
+    </section>
+  </main>
+  <footer class="footer"><p class="footer__meta" id="pie"></p></footer>
+  <div class="tooltip" id="tooltip" hidden></div>
+  <script src="assets/vendor/maplibre-gl.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
