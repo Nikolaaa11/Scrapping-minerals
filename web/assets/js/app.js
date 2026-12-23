@@ -19,10 +19,10 @@
   let seg = {}; try { seg = JSON.parse(localStorage.getItem('mincrit-seguimiento') || '{}'); } catch (e) { /* sin almacenamiento */ }
   const guardaSeg = () => { try { localStorage.setItem('mincrit-seguimiento', JSON.stringify(seg)); return true; } catch (e) { return false; } };
 
-  Promise.all(['data/app.json', 'data/paises.json'].map((u) => fetch(u).then((r) => { if (!r.ok) throw new Error(u); return r.json(); }))).then(iniciar)
+  fetch('data/app.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(iniciar)
     .catch((e) => { console.error(e); $('#lede').textContent = t('No se pudieron cargar los datos. Recarga la página para intentarlo de nuevo.'); });
 
-  function iniciar([d, paises]) {
+  function iniciar(d) {
     const E = new Map(d.empresas.map((e) => [e.id, e]));
     d.sitios.forEach((s) => { s.e = E.get(s.empresa); s.niv = s.e ? s.e.nivel : 0; s.busca = plano([s.nombre, s.nombre_en, ...(EN ? [s.pais, ...s.minerales].map((x) => t(x)) : []), s.e && s.e.nombre, s.lugar, s.region, s.pais, s.minerales.join(' ')].join(' ')); });
     const con = d.empresas.filter((e) => e.nivel > 0), correo = d.empresas.filter((e) => e.canales.some((c) => c.tipo === 'correo'));
@@ -30,14 +30,6 @@
     $('#lede').textContent = t('{0} minas y plantas en {1} países, con la empresa que las opera. Ya encontramos un canal de contacto para {2} empresas.', fmt(d.sitios.length), nPais, fmt(con.length));
     $('#cifras').innerHTML = [['Empresas', d.empresas.length], ['Sitios', d.sitios.length], ['Minerales', new Set(d.sitios.flatMap((s) => s.minerales)).size], ['Con correo', correo.length]].map(([a, b]) => `<div><dt>${t(a)}</dt><dd>${fmt(b)}</dd></div>`).join('');
 
-    // ---------- atlas de portada
-    (function () {
-      const k = 9, X = (l) => (l + 118) * k, Y = (l) => { const m = (a) => Math.log(Math.tan(Math.PI / 4 + a * Math.PI / 360)) * 180 / Math.PI; return (m(33) - m(l)) * k; };
-      const camino = (p) => p.map((r) => 'M' + r.map((c) => X(c[0]).toFixed(1) + ' ' + Y(c[1]).toFixed(1)).join('L') + 'Z').join('');
-      const g = paises.map((p) => `<path class="pais" d="${(p.g === 'Polygon' ? [p.c] : p.c).map(camino).join('')}"/>`).join('');
-      const pts = d.sitios.filter((s) => s.lat !== null).sort((a, b) => a.niv - b.niv).map((s) => `<circle cx="${X(s.lon).toFixed(1)}" cy="${Y(s.lat).toFixed(1)}" r="4.2" fill="${NIV[s.niv].c}"/>`).join('');
-      $('#atlas').innerHTML = `<svg viewBox="0 0 ${84 * k} ${Y(-56)}" role="img" aria-label="${t('Mapa de Latinoamérica con los sitios mineros, más oscuros cuanto más directo es el contacto')}">${g}${pts}</svg><figcaption class="legend">${[3, 2, 1, 0].map((i) => `<span><i class="swatch" style="background:${NIV[i].c}"></i>${t(NIV[i].t)}</span>`).join('')}</figcaption>`;
-    })();
     $('#leyenda').innerHTML = [3, 2, 1, 0].map((i) => `<span><i class="swatch" style="background:${NIV[i].c}"></i>${t(NIV[i].t)}</span>`).join('') + `<span>${t('Punto hueco: ubicación solo por localidad o región')}</span>`;
 
     // ---------- filtros
@@ -54,11 +46,13 @@
       && (F.niv === '' || (F.niv === '0' ? s.niv === 0 : F.niv === '2' ? !!s.e && s.e.canales.some((c) => c.tipo === 'correo') : s.niv >= +F.niv))
       && (!F.seg || (s.e && estado(s.e) === F.seg)) && plano(F.q).split(/\s+/).every((w) => s.busca.includes(w));
 
+    let todos = false;
     function elementos() {
-      $('#elementos').innerHTML = mins.filter(enLista).map((m) => `<button type="button" class="elemento" aria-pressed="${F.min.has(m)}" data-m="${esc(m)}"><b>${SIMB[m]}</b><span>${esc(t(m))}</span><i>${cuenta[m]}</i></button>`).join('');
-      $('#min-limpiar').hidden = !F.min.size;
+      $('#elementos').innerHTML = mins.filter(enLista).filter((m, i) => todos || i < 12 || F.min.has(m)).map((m) => `<button type="button" class="elemento" aria-pressed="${F.min.has(m)}" data-m="${esc(m)}"><b>${SIMB[m]}</b><span>${esc(t(m))}</span><i>${cuenta[m]}</i></button>`).join('');
+      $('#min-limpiar').hidden = !F.min.size; $('#min-todos').textContent = t(todos ? 'Ver menos' : 'Ver todos los minerales');
     }
     $('#elementos').addEventListener('click', (ev) => { const b = ev.target.closest('[data-m]'); if (!b) return; const m = b.dataset.m; if (F.min.has(m)) F.min.delete(m); else F.min.add(m); $('#f-min').value = F.min.size === 1 ? [...F.min][0] : ''; b.setAttribute('aria-pressed', F.min.has(m)); $('#min-limpiar').hidden = !F.min.size; aplicar(true); });
+    $('#min-todos').addEventListener('click', () => { todos = !todos; elementos(); });
     $('#min-limpiar').addEventListener('click', () => { F.min.clear(); $('#f-min').value = ''; elementos(); aplicar(true); });
     $('#f-lista').addEventListener('click', (ev) => { const b = ev.target.closest('button'); if (!b) return; F.lista = b.dataset.v; document.querySelectorAll('#f-lista button').forEach((x) => x.setAttribute('aria-checked', x === b)); [...F.min].forEach((m) => { if (!enLista(m)) F.min.delete(m); }); elementos(); aplicar(true); });
     [['#f-q', 'q', 'input'], ['#f-pais', 'pais', 'change'], ['#f-tipo', 'tipo', 'change'], ['#f-niv', 'niv', 'change'], ['#f-seg', 'seg', 'change']].forEach(([s, k, ev]) => $(s).addEventListener(ev, (x) => { F[k] = x.target.value.trim(); aplicar(k !== 'q'); }));
@@ -80,7 +74,7 @@
     document.dispatchEvent(new CustomEvent('minerales-listos', { detail: mins.map((m) => SIMB[m]) }));
 
     // ---------- mapa
-    let map = null, listo = false, sel = [], emp = [], tope = 40;
+    let map = null, pendiente = false, listo = false, sel = [], emp = [], tope = 40;
     const fc = (xs) => ({ type: 'FeatureCollection', features: xs.filter((s) => s.lat !== null).map((s) => ({ type: 'Feature', geometry: { type: 'Point', coordinates: [s.lon, s.lat] }, properties: { id: s.id, niv: s.niv, vago: s.precision === 'región' || s.precision === 'localidad' ? 1 : 0 } })) });
     const byId = new Map(d.sitios.map((s) => [s.id, s]));
     try {
@@ -102,6 +96,7 @@
       });
     } catch (e) { console.error(e); $('#map').innerHTML = `<p class="vacio">${t('Este navegador no puede mostrar el mapa. La tabla de abajo tiene las mismas empresas.')}</p>`; }
 
+    document.addEventListener('vista', (ev) => { if (ev.detail === 'mapa' && map) { map.resize(); if (pendiente) { pendiente = false; aplicar(true); } } });
     function aplicar(encuadrar) {
       sel = d.sitios.filter(pasa); const n = {}; sel.forEach((s) => { if (s.e) n[s.e.id] = (n[s.e.id] || 0) + 1; });
       emp = Object.keys(n).map((i) => E.get(i)).sort((a, b) => b.nivel - a.nivel || n[b.id] - n[a.id] || a.nombre.localeCompare(b.nombre, LOC)); emp.n = n; tope = 40;
@@ -109,7 +104,8 @@
       if (listo) {
         map.getSource('s').setData(fc(sel));
         const p = sel.filter((s) => s.lat !== null);
-        if (encuadrar && p.length) { const b = new maplibregl.LngLatBounds(); p.forEach((s) => b.extend([s.lon, s.lat])); map.fitBounds(b, { padding: 50, maxZoom: 8, duration: matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 700 }); }
+        if (encuadrar && $('#mapa').hidden) pendiente = true;
+        else if (encuadrar && p.length) { const b = new maplibregl.LngLatBounds(); p.forEach((s) => b.extend([s.lon, s.lat])); map.fitBounds(b, { padding: 50, maxZoom: 8, duration: matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 700 }); }
       }
       tabla(); direccion();
     }

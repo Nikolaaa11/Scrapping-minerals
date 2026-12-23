@@ -192,9 +192,127 @@
   "Oro": "Gold",
   "Platino": "Platinum",
   "Paladio": "Palladium",
-  "Rodio": "Rhodium"
+  "Rodio": "Rhodium",
+  "Buscar": "Search",
+  "País": "Country",
+  "Mineral": "Mineral",
+  "Buscar persona, empresa o material": "Search person, company or material",
+  "Todos los países": "All countries",
+  "Todos los minerales": "All minerals",
+  "Todas las empresas": "All companies",
+  "Con correo directo": "With direct email",
+  "Con persona identificada": "With a named person",
+  "Prioridad 1 del comprador": "Buyer priority 1",
+  "Compatibles con la lista": "Compatible with the list",
+  "Limpiar filtros": "Clear filters",
+  "Descargar esta selección": "Download this selection",
+  "Mostrar más empresas": "Show more companies",
+  "Prioridad {0}": "Priority {0}",
+  "Por confirmar": "To be confirmed",
+  "Sin persona identificada": "No named person yet",
+  "Sin canal general": "No general channel",
+  "Empresas: {0}. Personas: {1}. Correos directos: {2}.": "Companies: {0}. People: {1}. Direct emails: {2}.",
+  "Empresa": "Company",
+  "Prioridad": "Priority",
+  "Persona": "Person",
+  "Cargo": "Role",
+  "Correo directo": "Direct email",
+  "Teléfono directo": "Direct phone",
+  "Correos de la empresa": "Company emails",
+  "Teléfonos de la empresa": "Company phones",
+  "Qué buscar primero": "What to look for first",
+  "Qué cuidar": "What to watch",
+  "Cómo avanza un lote": "How a lot moves forward",
+  "Qué se puede enviar a India": "What can be shipped to India",
+  "Lectura preliminar. Un abogado debe confirmarla antes de embarcar.": "Preliminary reading. A lawyer must confirm it before shipping.",
+  "Calendario 2027": "2027 calendar",
+  "Para el comprador": "For the buyer",
+  "Para proveedores": "For suppliers",
+  "Para la operación": "For the operation",
+  "Descargar": "Download",
+  "La clave no es correcta. Revísala e inténtalo de nuevo.": "That code is not correct. Check it and try again.",
+  "Demasiados intentos. Prueba de nuevo en 15 minutos.": "Too many attempts. Try again in 15 minutes.",
+  "No se pudo abrir. Inténtalo de nuevo en un minuto.": "It could not be opened. Try again in a minute.",
+  "Ver menos": "Show fewer",
+  "Ver todos los minerales": "Show all minerals"
  },
  "html": [
+  [
+   "Quién produce los minerales críticos de Latinoamérica</h1>",
+   "Who produces the critical minerals of Latin America</h1>"
+  ],
+  [
+   "Qué material tienes para vender",
+   "What material do you have to sell"
+  ],
+  [
+   "Elige el tuyo y completa la ficha que pide una refinería para evaluarlo.",
+   "Choose yours and complete the data sheet a refinery needs to assess it."
+  ],
+  [
+   "Contactos de gerencia",
+   "Management contacts"
+  ],
+  [
+   "Personas y canales de cada empresa. Primero las que tienen correo directo.",
+   "People and channels for each company, with direct emails first."
+  ],
+  [
+   "Plan de trabajo",
+   "Work plan"
+  ],
+  [
+   "Qué buscar primero, qué se puede enviar a India y el calendario de 2027.",
+   "What to look for first, what can be shipped to India and the 2027 calendar."
+  ],
+  [
+   "class=\"display vista__t\">Documentos<",
+   "class=\"display vista__t\">Documents<"
+  ],
+  [
+   "Archivos de Word listos para completar. Los contratos son borradores y los debe revisar un abogado.",
+   "Word files ready to complete. The contracts are drafts and need legal review."
+  ],
+  [
+   "Datos y cobertura",
+   "Data and coverage"
+  ],
+  [
+   "Cobertura por país",
+   "Coverage by country"
+  ],
+  [
+   "Ingresa la clave",
+   "Enter the code"
+  ],
+  [
+   "Es la misma clave para contactos, plan y documentos.",
+   "The same code opens contacts, plan and documents."
+  ],
+  [
+   "<label for=\"ac-k\">Clave</label>",
+   "<label for=\"ac-k\">Code</label>"
+  ],
+  [
+   "type=\"submit\">Entrar<",
+   "type=\"submit\">Open<"
+  ],
+  [
+   ">Salir</button>",
+   ">Sign out</button>"
+  ],
+  [
+   "<a href=\"#mapa\">Mapa</a><a href=\"#materiales\">Materiales</a><a href=\"#datos\">Datos</a>",
+   "<a href=\"#mapa\">Map</a><a href=\"#materiales\">Materials</a><a href=\"#datos\">Data</a>"
+  ],
+  [
+   "data-cand>Contactos<",
+   "data-cand>Contacts<"
+  ],
+  [
+   "data-cand>Documentos<",
+   "data-cand>Documents<"
+  ],
   [
    "<html lang=\"es-CL\">",
    "<html lang=\"en\">"
@@ -220,10 +338,6 @@
    "aria-label=\"Sections\""
   ],
   [
-   "<a href=\"#minerales\">Minerales</a><a href=\"#mapa\">Mapa</a><a href=\"#materiales\">Materiales</a><a href=\"#cobertura\">Cobertura</a><a href=\"#datos\">Datos</a>",
-   "<a href=\"#minerales\">Minerals</a><a href=\"#mapa\">Map</a><a href=\"#materiales\">Materials</a><a href=\"#cobertura\">Coverage</a><a href=\"#datos\">Data</a>"
-  ],
-  [
    "aria-label=\"Idioma\"",
    "aria-label=\"Language\""
   ],
@@ -232,32 +346,8 @@
    "<a href=\"/\" lang=\"es\" hreflang=\"es\" title=\"Español\">ES</a><a href=\"/en\" lang=\"en\" hreflang=\"en\" aria-current=\"true\">EN</a>"
   ],
   [
-   "href=\"#datos\">Descargar</a>",
-   "href=\"#datos\">Download</a>"
-  ],
-  [
-   "Quién produce los minerales críticos de <span class=\"accent\">Latinoamérica</span>.",
-   "Who produces the critical minerals of <span class=\"accent\">Latin America</span>."
-  ],
-  [
    "Cargando los sitios mineros.",
    "Loading the mining sites."
-  ],
-  [
-   "Explorar el mapa",
-   "Explore the map"
-  ],
-  [
-   "Elegir un mineral",
-   "Choose a mineral"
-  ],
-  [
-   "Elige qué mineral buscas.",
-   "Choose the mineral you need."
-  ],
-  [
-   "Un mineral entra si está en la lista crítica de Estados Unidos (2025), la Unión Europea (2023) o India (2023). El número indica cuántos sitios hay.",
-   "A mineral is included if it is on the critical list of the United States (2025), the European Union (2023) or India (2023). The number shows how many sites there are."
   ],
   [
    "aria-label=\"Lista de minerales críticos\"",
@@ -278,14 +368,6 @@
   [
    "Quitar minerales",
    "Clear minerals"
-  ],
-  [
-   "Cada sitio, con su empresa y su contacto.",
-   "Every site, with its company and contact."
-  ],
-  [
-   "Toca un punto para ver quién opera, qué produce y el canal más directo que encontramos. Cada canal enlaza a la página donde confirmarlo.",
-   "Select a dot to see who operates it, what it produces and the most direct channel we found. Each channel links to the page where you can confirm it."
   ],
   [
    "aria-label=\"Filtrar sitios\"",
@@ -384,10 +466,6 @@
    "Show more companies"
   ],
   [
-   "Qué cubre y qué falta.",
-   "What it covers and what is missing."
-  ],
-  [
    "Esta base no contiene todas las mineras. Reúne lo que publican dos servicios geológicos y mineros; la pequeña minería y muchas cooperativas todavía no aparecen.",
    "This database does not contain every mining company. It brings together what two geological and mining agencies publish; small-scale mining and many cooperatives are not here yet."
   ],
@@ -402,10 +480,6 @@
   [
    "Lo que todavía falta",
    "What is still missing"
-  ],
-  [
-   "Llévate los datos.",
-   "Take the data with you."
   ],
   [
    "minerales_criticos_empresas.csv",
@@ -470,14 +544,6 @@
   [
    "El estado y las notas que escribas en una ficha se guardan solo en este navegador. Usa «Descargar esta selección» para respaldarlos.",
    "The stage and notes you write on a site are saved only in this browser. Use “Download this selection” to back them up."
-  ],
-  [
-   "Qué material tienes para vender.",
-   "What material do you have to sell."
-  ],
-  [
-   "Concentrados, escorias, polvos, lodos y chatarra con metales recuperables. Elige el tuyo y completa la ficha que pide una refinería para evaluarlo.",
-   "Concentrates, slags, dusts, sludges and scrap with recoverable metals. Choose yours and complete the data sheet a refinery needs to assess it."
   ],
   [
    "Metal que contiene",

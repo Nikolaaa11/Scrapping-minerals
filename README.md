@@ -39,9 +39,13 @@ python3 scripts/publicar.py
 
 Los filtros quedan en la dirección, por ejemplo `/?mineral=Plomo&pais=Bolivia`, para compartir una vista. Los valores van siempre en español.
 
+## Parte privada
+
+Las pestañas Contactos, Plan y Documentos piden una clave. `api/privado.js` la comprueba y recién entonces entrega `seguro/datos.enc`, cifrado con AES-256-GCM. En Vercel van dos variables: `CLAVE` (la que escribe la persona) y `LLAVE` (64 caracteres hexadecimales). Ninguna está en este repositorio.
+
 ## Reglas
 
-- Solo canales de la empresa. Sin personas, correos nominales ni correos deducidos por patrón.
+- En la parte abierta, solo canales de la empresa. Sin personas, correos nominales ni correos deducidos por patrón.
 - Los titulares que son personas naturales se excluyen.
 - Un sitio ubicado solo por localidad o región se dibuja como punto hueco.
 - Si la empresa vendió o cerró el sitio, sus canales no se muestran.

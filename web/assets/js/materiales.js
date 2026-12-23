@@ -20,7 +20,7 @@
   $('#mt-metal').addEventListener('change', pinta);
   $('#mt-grupos').addEventListener('click', (ev) => {
     const m = ev.target.closest('[data-m]'), n = ev.target.closest('[data-n]');
-    if (m) { document.dispatchEvent(new CustomEvent('filtrar-minerales', { detail: m.dataset.m.split(',') })); $('#mapa').scrollIntoView(); }
+    if (m) { location.hash = 'mapa'; window.verVista(); document.dispatchEvent(new CustomEvent('filtrar-minerales', { detail: m.dataset.m.split(',') })); }
     if (n) {
       elegido = n.dataset.n; $('#mt-c0').value = elegido; aviso('');
       document.querySelectorAll('#mt-grupos .mat').forEach((b) => b.setAttribute('aria-pressed', b === n));
