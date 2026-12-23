@@ -41,3 +41,8 @@
 @media (max-width: 640px) { .elementos { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .section--mist .section__head { max-width: calc(var(--max) - 2 * var(--pad-x)); }
 @media (min-width: 641px) { .elementos { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); } }
+.idioma { display: inline-flex; background: var(--mist); border-radius: 999px; padding: 3px; }
+.idioma a { display: inline-flex; align-items: center; height: 30px; padding: 0 11px; border-radius: 999px; font: 500 13px/1 var(--f-body); color: var(--ink-2); text-decoration: none; }
+.idioma a[aria-current] { background: var(--paper); color: var(--ink); box-shadow: 0 1px 3px rgba(22, 24, 29, .12); }
+@media (max-width: 1080px) { .idioma { margin-left: auto; } .nav .btn { margin-left: 0; } .nav { gap: 12px; } }
+@media (max-width: 400px) { .nav .marca { font-size: 15px; gap: 6px; } .nav .btn { padding: 0 12px; } .idioma a { padding: 0 8px; } }

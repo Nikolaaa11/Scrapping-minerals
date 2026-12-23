@@ -11,6 +11,7 @@ for f in sorted((R/'fuentes/contactos').glob('*.json')):
     for x in json.load(open(f, encoding='utf8')): contactos[x['empresa']] = x
 AREA = ('proveedores','comercial'); url = lambda u: isinstance(u,str) and urlparse(u).scheme in ('http','https') and bool(urlparse(u).netloc)
 LIBRE = {'gmail.com','hotmail.com','yahoo.com','outlook.com','live.com','yahoo.es','yahoo.com.br'}
+T = json.load(open(R/'scripts/en.json', encoding='utf8'))  # textos en inglés
 fuera = []
 # Empresas que ya vendieron, cerraron o perdieron el sitio: sus canales no sirven para llegar a quien lo opera hoy
 EX = {'BO-himalaya','CL-glencore','AR-glencore','CL-franke','CL-toqui','MX-fortuna-mining','MX-golden-minerals','PE-southern-peaks-mining-lp','HN-american-pacific-honduras','PE-doe-run-peru-r-l'}
@@ -60,11 +61,15 @@ for k, v in g.items():
     empresas[k] = dict(id=k, nombre=bonito(v[0]['operador']), pais=v[0]['pais'], minerales=[m for m,_ in C(m for s in v for m in s['minerales']).most_common()],
         n=len(v), buscado=k in contactos, nivel=nivel, sitio=web, canales=can,
         ex=k in EX, nota=nota(c.get('nota')) if url(c.get('nota_fuente')) else None, nota_fuente=c.get('nota_fuente') if url(c.get('nota_fuente')) else None)
+for e in empresas.values():
+    if e['nota']:
+        if e['id'] not in T['notas']: sys.exit('en.json: falta traducir la nota de '+e['id'])
+        e['nota_en'] = T['notas'][e['id']]
 for s in sitios:  # nombres descriptivos en español
     for a,b in ((r'^(.+?) (?:underground |open pit )?mine$','Mina '),(r'^(.+?) plant$','Planta '),(r'^(.+?) smelter$','Fundición '),(r'^(.+?) refinery$','Refinería '),(r'^mines? in (.+)$','Mina en ' if s['nombre'].lower().startswith('mine ') else 'Minas en '),(r'^plant in (.+)$','Planta en '),(r'^refinery in (.+)$','Refinería en '),(r'^smelter in (.+)$','Fundición en ')):
         m = re.match(a, s['nombre'] or '', re.I)
-        if m: s['nombre'] = b + m[1]; break
-json.dump(dict(corte='22-12-2026', criticos=CRIT, empresas=list(empresas.values()), sitios=sitios), open(R/'web/data/app.json','w',encoding='utf8'), ensure_ascii=False, separators=(',',':'))
+        if m: s['nombre_en'] = s['nombre']; s['nombre'] = b + m[1]; break
+json.dump(dict(corte='2026-12-22', criticos=CRIT, empresas=list(empresas.values()), sitios=sitios), open(R/'web/data/app.json','w',encoding='utf8'), ensure_ascii=False, separators=(',',':'))
 if len(sys.argv) > 1:  # contornos de Natural Earth
     AM = {'South America','North America'}; q = []
     def r(o): return [r(x) for x in o] if isinstance(o[0], list) else [round(o[0],2), round(o[1],2)]
@@ -76,17 +81,31 @@ seguro = lambda v: "'"+v if isinstance(v,str) and v[:1] in '=+-@' else v  # evit
 def tabla(p, cab, filas):
     with open(R/'web/downloads'/p,'w',encoding='utf-8-sig',newline='') as h: w = csv.writer(h); w.writerow(cab); w.writerows([seguro(c) for c in f] for f in filas)
 pri = lambda e,t: next((c for c in e['canales'] if c['tipo']==t), {})
-tabla('minerales_criticos_empresas.csv', ['empresa','pais','minerales','sitios','nivel_contacto','web','correo','correo_area','correo_fuente','telefono','telefono_fuente','formulario','direccion','nota','nota_fuente'],
-  [[e['nombre'],e['pais'],'; '.join(e['minerales']),e['n'],['sin contacto','web o teléfono','correo general','canal de área'][e['nivel']],e['sitio'],pri(e,'correo').get('valor'),pri(e,'correo').get('area'),pri(e,'correo').get('fuente'),pri(e,'telefono').get('valor'),pri(e,'telefono').get('fuente'),pri(e,'formulario').get('valor'),pri(e,'direccion').get('valor'),e['nota'],e['nota_fuente']] for e in sorted(empresas.values(), key=lambda e:(e['pais'],e['nombre']))])
 nom = lambda s: empresas[s['empresa']]['nombre'] if s['empresa'] else ''
-tabla('minerales_criticos_sitios.csv', ['id','sitio','tipo','pais','region','lugar','operador','minerales','estado','lat','lon','precision','anio_dato','fuente'],
-  [[s['id'],s['nombre'],s['tipo'],s['pais'],s['region'],s['lugar'],nom(s),'; '.join(s['minerales']),s['estado'],s['lat'],s['lon'],s['precision'],s['anio'],s['fuente']] for s in sitios])
 geo = [s for s in sitios if s['lat'] is not None]
-json.dump(dict(type='FeatureCollection', features=[dict(type='Feature', geometry=dict(type='Point',coordinates=[s['lon'],s['lat']]), properties=dict(sitio=s['nombre'],tipo=s['tipo'],pais=s['pais'],operador=nom(s),minerales='; '.join(s['minerales']),precision=s['precision'],anio=s['anio'],fuente=s['fuente'])) for s in geo]), open(R/'web/downloads/minerales_criticos_sitios.geojson','w',encoding='utf8'), ensure_ascii=False)
-k = '<?xml version="1.0" encoding="UTF-8"?><kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>Minerales críticos de Latinoamérica</name>'
-for p in sorted({s['pais'] for s in geo}):
-    k += f'<Folder><name>{p}</name>' + ''.join(f"<Placemark><name>{escape(s['nombre'] or '')}</name><description>{escape(nom(s)+'. '+', '.join(s['minerales'])+'. Ubicación: '+s['precision'])}</description><Point><coordinates>{s['lon']},{s['lat']}</coordinates></Point></Placemark>" for s in geo if s['pais']==p) + '</Folder>'
-open(R/'web/downloads/minerales_criticos_sitios.kml','w',encoding='utf8').write(k+'</Document></kml>')
+def descargas(en):
+    v = (lambda x: x and T['valores'][x]) if en else (lambda x: x)
+    ms = lambda o: '; '.join(v(m) for m in o['minerales']); ns = lambda s: s.get('nombre_en') or s['nombre'] if en else s['nombre']
+    base, emp, sit = ('critical_minerals_','companies','sites') if en else ('minerales_criticos_','empresas','sitios')
+    tabla(f'{base}{emp}.csv', 'company country minerals sites contact_level website email email_department email_source phone phone_source form address note note_source'.split() if en else 'empresa pais minerales sitios nivel_contacto web correo correo_area correo_fuente telefono telefono_fuente formulario direccion nota nota_fuente'.split(),
+      [[e['nombre'],v(e['pais']),ms(e),e['n'],v(['sin contacto','web o teléfono','correo general','canal de área'][e['nivel']]),e['sitio'],pri(e,'correo').get('valor'),v(pri(e,'correo').get('area')),pri(e,'correo').get('fuente'),pri(e,'telefono').get('valor'),pri(e,'telefono').get('fuente'),pri(e,'formulario').get('valor'),pri(e,'direccion').get('valor'),e.get('nota_en') if en else e['nota'],e['nota_fuente']] for e in sorted(empresas.values(), key=lambda e:(v(e['pais']),e['nombre']))])
+    cab = 'id site type country region place operator minerals status lat lon accuracy data_year source'.split() if en else 'id sitio tipo pais region lugar operador minerales estado lat lon precision anio_dato fuente'.split()
+    tabla(f'{base}{sit}.csv', cab, [[s['id'],ns(s),v(s['tipo']),v(s['pais']),s['region'],s['lugar'],nom(s),ms(s),v(s['estado']),s['lat'],s['lon'],v(s['precision']),s['anio'],s['fuente']] for s in sitios])
+    ks = 'site type country operator minerals accuracy year source'.split() if en else 'sitio tipo pais operador minerales precision anio fuente'.split()
+    json.dump(dict(type='FeatureCollection', features=[dict(type='Feature', geometry=dict(type='Point',coordinates=[s['lon'],s['lat']]), properties=dict(zip(ks,[ns(s),v(s['tipo']),v(s['pais']),nom(s),ms(s),v(s['precision']),s['anio'],s['fuente']]))) for s in geo]), open(R/f'web/downloads/{base}{sit}.geojson','w',encoding='utf8'), ensure_ascii=False)
+    k = f'<?xml version="1.0" encoding="UTF-8"?><kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>{"Critical minerals of Latin America" if en else "Minerales críticos de Latinoamérica"}</name>'
+    for p in sorted({s['pais'] for s in geo}, key=v):
+        k += f'<Folder><name>{v(p)}</name>' + ''.join(f"<Placemark><name>{escape(ns(s) or '')}</name><description>{escape(nom(s)+'. '+ms(s)+('. Location: ' if en else '. Ubicación: ')+v(s['precision']))}</description><Point><coordinates>{s['lon']},{s['lat']}</coordinates></Point></Placemark>" for s in geo if s['pais']==p) + '</Folder>'
+    open(R/f'web/downloads/{base}{sit}.kml','w',encoding='utf8').write(k+'</Document></kml>')
+descargas(False); descargas(True)
+# página en inglés: index.html con los textos de en.json; se detiene si alguno ya no coincide
+h = open(R/'web/index.html', encoding='utf8').read()
+for a,b in T['html']:
+    if a not in h: sys.exit('en.json: este texto ya no está en index.html: '+a)
+    h = h.replace(a, b)
+h = h.replace('  <script src="assets/js/app.js">', '  <script src="assets/js/en.js"></script>\n  <script src="assets/js/app.js">')
+open(R/'web/en.html','w',encoding='utf8').write(h)
+open(R/'web/assets/js/en.js','w',encoding='utf8').write('/* Generado por scripts/publicar.py desde scripts/en.json */\nwindow.TEXTOS_EN = '+json.dumps({**T['valores'],**T['interfaz']}, ensure_ascii=False, indent=1)+';\n')
 huer = set(contactos) - set(empresas)
 print(len(empresas),'empresas', C(e['nivel'] for e in empresas.values()), 'buscadas', sum(e['buscado'] for e in empresas.values()), 'huérfanas', huer)
 for x in fuera: print('descartado', x)

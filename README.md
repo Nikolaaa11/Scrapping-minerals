@@ -12,6 +12,10 @@ python3 -m http.server 8000 -d web
 
 El sitio es HTML, CSS y JavaScript sin compilación. Vercel publica la carpeta `web/`.
 
+## Idiomas
+
+El español está en `/` y el inglés en `/en`. Los textos en inglés viven en `scripts/en.json`. `web/en.html` y `web/assets/js/en.js` se generan: no los edites a mano. Después de cambiar un texto en `web/index.html` o una nota de contacto, actualiza `en.json` y ejecuta `python3 scripts/publicar.py`; el script se detiene si falta una traducción.
+
 ## Datos
 
 | Archivo | Contenido |

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Critical minerals of Latin America</title>
+  <meta name="description" content="Map of critical mineral mines and plants in Latin America: who operates each site, what it produces and how to contact the company, with the source of each item.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="es" href="/">
+  <link rel="alternate" hreflang="en" href="/en">
+  <link rel="stylesheet" href="assets/vendor/maplibre-gl.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/minerales.css">
+</head>
+<body>
+  <a class="skip" href="#mapa">Skip to the map</a>
+  <header class="nav">
+    <a class="nav__brand" href="#inicio"><span class="marca"><img src="assets/favicon.svg" alt="" style="width:30px" width="30" height="30">Critical minerals</span></a>
+    <nav class="nav__links" aria-label="Sections">
+      <a href="#minerales">Minerals</a><a href="#mapa">Map</a><a href="#cobertura">Coverage</a><a href="#datos">Data</a>
+    </nav>
+    <nav class="idioma" aria-label="Language"><a href="/" lang="es" hreflang="es" title="Español">ES</a><a href="/en" lang="en" hreflang="en" aria-current="true">EN</a></nav>
+    <a class="btn btn--sm" href="#datos">Download</a>
+  </header>
+  <main id="inicio">
+    <section class="hero" aria-labelledby="t-hero">
+      <div>
+        <h1 id="t-hero" class="display">Who produces the critical minerals of <span class="accent">Latin America</span>.</h1>
+        <p class="lede" id="lede">Loading the mining sites.</p>
+        <dl class="readout mono" id="cifras"></dl>
+        <div class="hero__cta"><a class="btn" href="#mapa">Explore the map</a><a class="btn btn--ghost" href="#minerales">Choose a mineral</a></div>
+      </div>
+      <figure class="atlas" id="atlas"></figure>
+    </section>
+
+    <section class="section section--mist" id="minerales" aria-labelledby="t-min">
+      <header class="section__head"><h2 id="t-min" class="display h2">Choose the mineral you need.</h2>
+        <p class="section__lede">A mineral is included if it is on the critical list of the United States (2025), the European Union (2023) or India (2023). The number shows how many sites there are.</p></header>
+      <div class="elementos__bar">
+        <div class="segmented" role="radiogroup" aria-label="Critical minerals list" id="f-lista">
+          <button type="button" role="radio" aria-checked="true" data-v="">All lists</button><button type="button" role="radio" aria-checked="false" data-v="U">US</button><button type="button" role="radio" aria-checked="false" data-v="E">EU</button><button type="button" role="radio" aria-checked="false" data-v="I">India</button>
+        </div>
+        <button class="linkbtn" type="button" id="min-limpiar" hidden>Clear minerals</button>
+      </div>
+      <div class="elementos" id="elementos"></div>
+    </section>
+
+    <section class="section" id="mapa" aria-labelledby="t-mapa">
+      <header class="section__head"><h2 id="t-mapa" class="display h2">Every site, with its company and contact.</h2>
+        <p class="section__lede">Select a dot to see who operates it, what it produces and the most direct channel we found. Each channel links to the page where you can confirm it.</p></header>
+      <form class="filters" id="filtros" role="search" aria-label="Filter sites">
+        <label class="field field--grow"><span class="sr">Search</span><input type="search" id="f-q" placeholder="Search mine, company or place" autocomplete="off"></label>
+        <label class="field"><span class="sr">Country</span><select id="f-pais"><option value="">All countries</option></select></label>
+        <label class="field"><span class="sr">Mineral</span><select id="f-min"><option value="">All minerals</option></select></label>
+        <label class="field"><span class="sr">Type</span><select id="f-tipo"><option value="">Mines and plants</option><option value="Mina">Mine</option><option value="Planta">Plant</option></select></label>
+        <label class="field"><span class="sr">Contact</span><select id="f-niv"><option value="">Any contact level</option><option value="3">With a department channel</option><option value="2">With email</option><option value="1">With any contact</option><option value="0">No contact yet</option></select></label>
+        <label class="field"><span class="sr">Tracking</span><select id="f-seg"><option value="">Any tracking stage</option></select></label>
+        <button class="linkbtn" type="reset">Clear filters</button>
+      </form>
+      <div class="explorer">
+        <div class="explorer__map"><div id="map" class="map" aria-label="Interactive map of mining sites"></div><p class="map__count mono" id="conteo" aria-live="polite"></p>
+          <div class="legend legend--inline" id="leyenda"></div></div>
+        <aside class="ficha" id="ficha" aria-live="polite" tabindex="-1"></aside>
+      </div>
+      <div class="tablewrap">
+        <div class="tablewrap__bar"><h3 style="margin:0;font-size:17px">Companies in this filter</h3><button class="linkbtn" type="button" id="exportar">Download this selection</button></div>
+        <div class="table-scroll"><table class="table"><thead><tr><th scope="col">Company</th><th scope="col">Country</th><th scope="col">Minerals</th><th scope="col">Sites</th><th scope="col">Most direct contact</th></tr></thead><tbody id="filas"></tbody></table></div>
+        <button class="btn btn--ghost btn--sm mas" type="button" id="mas" hidden>Show more companies</button>
+      </div>
+    </section>
+
+    <section class="section section--mist" id="cobertura" aria-labelledby="t-cob">
+      <header class="section__head"><h2 id="t-cob" class="display h2">What it covers and what is missing.</h2>
+        <p class="section__lede">This database does not contain every mining company. It brings together what two geological and mining agencies publish; small-scale mining and many cooperatives are not here yet.</p></header>
+      <div class="card card--flush"><div class="table-scroll" style="margin:0;border:0;max-height:none"><table class="table cob"><thead><tr><th scope="col">Country</th><th scope="col">Sites</th><th scope="col">Companies</th><th scope="col">Contact searched</th><th scope="col">With contact</th><th scope="col">With email</th></tr></thead><tbody id="cob"></tbody></table></div></div>
+      <div class="grid-2">
+        <div class="card"><h3 style="margin-top:0">Location accuracy</h3><ul class="quality" id="precision"></ul></div>
+        <div class="card"><h3 style="margin-top:0">What is still missing</h3><ul class="prose" id="falta" style="padding-left:18px"></ul></div>
+      </div>
+    </section>
+
+    <section class="section" id="datos" aria-labelledby="t-datos">
+      <header class="section__head"><h2 id="t-datos" class="display h2">Take the data with you.</h2></header>
+      <ul class="downloads">
+        <li><a class="dl" href="downloads/critical_minerals_companies.csv" download><span class="dl__ext mono">CSV</span><strong>Companies and contacts</strong><em>One row per company, with the source of each channel.</em></a></li>
+        <li><a class="dl" href="downloads/critical_minerals_sites.csv" download><span class="dl__ext mono">CSV</span><strong>Mining sites</strong><em>Operator, minerals, location and accuracy.</em></a></li>
+        <li><a class="dl" href="downloads/critical_minerals_sites.geojson" download><span class="dl__ext mono">GeoJSON</span><strong>For GIS</strong><em>QGIS, ArcGIS and web maps.</em></a></li>
+        <li><a class="dl" href="downloads/critical_minerals_sites.kml" download><span class="dl__ext mono">KML</span><strong>Google Earth</strong><em>The same sites, by country.</em></a></li>
+      </ul>
+      <details open><summary>Sources</summary><ul class="sources" style="margin-top:12px" id="fuentes"></ul></details>
+      <details><summary>How a contact is put together</summary><p class="prose">Only company channels are published: website, switchboard, department emails and forms. People and emails guessed from a pattern are not included. The channels were read in search engine results on 22 December 2026, without opening each page: the link goes to the best match. Nobody has tested them yet; confirm them before a campaign.</p></details>
+      <details><summary>Your tracking</summary><p class="prose">The stage and notes you write on a site are saved only in this browser. Use “Download this selection” to back them up.</p></details>
+    </section>
+  </main>
+  <footer class="footer"><p class="footer__meta" id="pie"></p></footer>
+  <div class="tooltip" id="tooltip" hidden></div>
+  <script src="assets/vendor/maplibre-gl.js"></script>
+  <script src="assets/js/en.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

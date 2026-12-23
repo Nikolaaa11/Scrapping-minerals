@@ -1,0 +1,600 @@
+{
+ "valores": {
+  "Brasil": "Brazil",
+  "México": "Mexico",
+  "Panamá": "Panama",
+  "Perú": "Peru",
+  "República Dominicana": "Dominican Republic",
+  "Surinam": "Suriname",
+  "Cobre": "Copper",
+  "Plata": "Silver",
+  "Zinc": "Zinc",
+  "Plomo": "Lead",
+  "Molibdeno": "Molybdenum",
+  "Litio": "Lithium",
+  "Estaño": "Tin",
+  "Aluminio": "Aluminium",
+  "Antimonio": "Antimony",
+  "Níquel": "Nickel",
+  "Fosfato": "Phosphate",
+  "Boro": "Boron",
+  "Grafito": "Graphite",
+  "Tungsteno": "Tungsten",
+  "Manganeso": "Manganese",
+  "Barita": "Barite",
+  "Indio": "Indium",
+  "Cobalto": "Cobalt",
+  "Bismuto": "Bismuth",
+  "Potasio": "Potash",
+  "Fluorita": "Fluorspar",
+  "Tantalio": "Tantalum",
+  "Niobio": "Niobium",
+  "Silicio": "Silicon",
+  "Feldespato": "Feldspar",
+  "Magnesio": "Magnesium",
+  "Titanio": "Titanium",
+  "Circonio": "Zirconium",
+  "Cadmio": "Cadmium",
+  "Cromo": "Chromium",
+  "Tierras raras": "Rare earths",
+  "Renio": "Rhenium",
+  "Arsénico": "Arsenic",
+  "Uranio": "Uranium",
+  "Vanadio": "Vanadium",
+  "Estroncio": "Strontium",
+  "Selenio": "Selenium",
+  "En operación (supuesta por USGS)": "Operating (assumed by USGS)",
+  "Con título de explotación (ANM)": "Holds a mining title (ANM)",
+  "Por revalidar (dato 2014)": "To be revalidated (2014 data)",
+  "Inactiva": "Inactive",
+  "Mina": "Mine",
+  "Planta": "Plant",
+  "sitio": "site",
+  "sitio aproximado": "approximate site",
+  "localidad": "locality",
+  "región": "region",
+  "general": "general",
+  "proveedores": "suppliers",
+  "comercial": "sales",
+  "inversionistas": "investors",
+  "comunidad": "community",
+  "pagos": "payments",
+  "sin contacto": "no contact",
+  "web o teléfono": "website or phone",
+  "correo general": "company email",
+  "canal de área": "department channel",
+  "Persona natural": "Private individual",
+  "Argentina": "Argentina",
+  "Bolivia": "Bolivia",
+  "Chile": "Chile",
+  "Colombia": "Colombia",
+  "Cuba": "Cuba",
+  "Ecuador": "Ecuador",
+  "Guatemala": "Guatemala",
+  "Guyana": "Guyana",
+  "Honduras": "Honduras",
+  "Jamaica": "Jamaica",
+  "Venezuela": "Venezuela"
+ },
+ "interfaz": {
+  "Sin contacto todavía": "No contact yet",
+  "Web o teléfono": "Website or phone",
+  "Otro correo de la empresa": "Other company email",
+  "Área comercial o proveedores": "Sales or supplier department",
+  "EE. UU.": "US",
+  "UE": "EU",
+  "India": "India",
+  "Sin contactar": "Not contacted",
+  "Contactada": "Contacted",
+  "Respondió": "Replied",
+  "Reunión": "Meeting",
+  "Propuesta": "Proposal",
+  "Descartada": "Ruled out",
+  "General": "General",
+  "Proveedores": "Suppliers",
+  "Comercial": "Sales",
+  "Inversionistas": "Investors",
+  "Comunidad": "Community",
+  "Solo pagos y facturas": "Payments and invoices only",
+  "Coordenada del sitio": "Site coordinates",
+  "Coordenada aproximada (USGS)": "Approximate coordinates (USGS)",
+  "Localidad cercana": "Nearby town",
+  "Solo la región": "Region only",
+  "Sin ubicación": "No location",
+  "No se pudieron cargar los datos. Recarga la página para intentarlo de nuevo.": "The data could not be loaded. Reload the page to try again.",
+  "{0} minas y plantas en {1} países, con la empresa que las opera. Ya encontramos un canal de contacto para {2} empresas.": "{0} mines and plants in {1} countries, with the company that operates each one. We have found a contact channel for {2} companies so far.",
+  "Empresas": "Companies",
+  "Sitios": "Sites",
+  "Minerales": "Minerals",
+  "Con correo": "With email",
+  "Mapa de Latinoamérica con los sitios mineros, más oscuros cuanto más directo es el contacto": "Map of Latin America with the mining sites, darker where the contact is more direct",
+  "Punto hueco: ubicación solo por localidad o región": "Hollow dot: located only by town or region",
+  "{0} sitios aquí": "{0} sites here",
+  "Operador no publicado": "Operator not published",
+  "Este navegador no puede mostrar el mapa. La tabla de abajo tiene las mismas empresas.": "This browser cannot show the map. The table below has the same companies.",
+  "{0} sitios, {1} empresas": "{0} sites, {1} companies",
+  "Ya no opera": "No longer operates",
+  "No encontrado": "Not found",
+  "Por investigar": "Not searched yet",
+  "Formulario de contacto": "Contact form",
+  " y {0} más": " and {0} more",
+  "Ninguna empresa coincide. Quita un filtro o busca otro nombre.": "No company matches. Remove a filter or search another name.",
+  "Selecciona un sitio en el mapa o una empresa en la tabla.": "Select a site on the map or a company in the table.",
+  "Los puntos más oscuros tienen un contacto más directo.": "Darker dots have a more direct contact.",
+  "{0} sitios en este punto": "{0} sites at this point",
+  "Lista:": "List:",
+  "Empresa operadora": "Operating company",
+  "Fuente": "Source",
+  "Contacto": "Contact",
+  "Copiar": "Copy",
+  "Copiado": "Copied",
+  "No se pudo": "Failed",
+  "página de la empresa": "company page",
+  "página de terceros:": "third-party page:",
+  "Esta empresa ya no opera el sitio o está en liquidación, por eso no mostramos sus canales.": "This company no longer operates the site or is in liquidation, so we do not show its channels.",
+  "Encontramos su sitio web, pero ningún correo ni teléfono con fuente.": "We found its website, but no email or phone with a source.",
+  "Buscamos y no encontramos un canal con fuente confiable.": "We searched and found no channel with a reliable source.",
+  "Todavía no buscamos el contacto de esta empresa.": "We have not searched for this company's contact yet.",
+  "La fuente no publica el nombre del operador.": "The source does not publish the operator's name.",
+  "Sitio": "Site",
+  "Lugar": "Place",
+  "Sin dato": "No data",
+  "Ubicación": "Location",
+  "Estado": "Status",
+  "Proceso ANM": "ANM process",
+  "Propiedad": "Ownership",
+  "Privados sin identificar": "Unidentified private owners",
+  "Capacidad anual": "Annual capacity",
+  " (compartida)": " (shared)",
+  "ANM Brasil, 2025": "ANM Brazil, 2025",
+  "USGS, edición 2024": "USGS, 2024 edition",
+  "USGS, datos de 2014": "USGS, 2014 data",
+  "Tu seguimiento": "Your tracking",
+  "Etapa": "Stage",
+  "Notas": "Notes",
+  "Otros sitios de la empresa": "Other sites of this company",
+  "Total": "Total",
+  "{0} empresas, casi todas de Brasil, aún sin búsqueda de contacto.": "{0} companies, almost all in Brazil, have not had a contact search yet.",
+  "{0} sitios vienen de datos de 2014 y pueden haber cambiado de dueño o cerrado.": "{0} sites come from 2014 data and may have changed owner or closed.",
+  "Los proyectos en exploración, incluidos muchos de litio, no están incluidos.": "Exploration projects, including many lithium ones, are not included.",
+  "USGS, Minerals Yearbook 2024, volumen III: tabla de instalaciones": "USGS, Minerals Yearbook 2024, volume III: facilities table",
+  "USGS, Mineral facilities of Latin America and the Caribbean (datos de 2013 a 2015)": "USGS, Mineral facilities of Latin America and the Caribbean (2013 to 2015 data)",
+  "Agência Nacional de Mineração de Brasil: minas de minerales críticos 2025": "Brazil's Agência Nacional de Mineração: critical mineral mines 2025",
+  "Lista de minerales críticos de EE. UU., 2025": "US critical minerals list, 2025",
+  "Materias primas críticas de la Unión Europea": "European Union critical raw materials",
+  "Minerales críticos de India, informe de 2023": "India's critical minerals, 2023 report",
+  "Localidades: GeoNames (CC BY 4.0)": "Places: GeoNames (CC BY 4.0)",
+  "Límites: Natural Earth": "Boundaries: Natural Earth",
+  "Datos al {0}. Los límites del mapa son referenciales. Verifica cada contacto antes de usarlo.": "Data as of {0}. Map boundaries are for reference only. Verify each contact before using it.",
+  "Los catastros mineros de Chile, Bolivia, Perú y Argentina no están incluidos.": "The mining registries of Chile, Bolivia, Peru and Argentina are not included."
+ },
+ "html": [
+  [
+   "<html lang=\"es-CL\">",
+   "<html lang=\"en\">"
+  ],
+  [
+   "<title>Minerales críticos de Latinoamérica</title>",
+   "<title>Critical minerals of Latin America</title>"
+  ],
+  [
+   "Mapa de minas y plantas de minerales críticos en Latinoamérica: quién opera cada sitio, qué produce y cómo contactar a la empresa, con la fuente de cada dato.",
+   "Map of critical mineral mines and plants in Latin America: who operates each site, what it produces and how to contact the company, with the source of each item."
+  ],
+  [
+   "Saltar al mapa",
+   "Skip to the map"
+  ],
+  [
+   ">Minerales críticos</span></a>",
+   ">Critical minerals</span></a>"
+  ],
+  [
+   "aria-label=\"Secciones\"",
+   "aria-label=\"Sections\""
+  ],
+  [
+   "<a href=\"#minerales\">Minerales</a><a href=\"#mapa\">Mapa</a><a href=\"#cobertura\">Cobertura</a><a href=\"#datos\">Datos</a>",
+   "<a href=\"#minerales\">Minerals</a><a href=\"#mapa\">Map</a><a href=\"#cobertura\">Coverage</a><a href=\"#datos\">Data</a>"
+  ],
+  [
+   "aria-label=\"Idioma\"",
+   "aria-label=\"Language\""
+  ],
+  [
+   "<a href=\"/\" lang=\"es\" hreflang=\"es\" aria-current=\"true\">ES</a><a href=\"/en\" lang=\"en\" hreflang=\"en\" title=\"English\">EN</a>",
+   "<a href=\"/\" lang=\"es\" hreflang=\"es\" title=\"Español\">ES</a><a href=\"/en\" lang=\"en\" hreflang=\"en\" aria-current=\"true\">EN</a>"
+  ],
+  [
+   "href=\"#datos\">Descargar</a>",
+   "href=\"#datos\">Download</a>"
+  ],
+  [
+   "Quién produce los minerales críticos de <span class=\"accent\">Latinoamérica</span>.",
+   "Who produces the critical minerals of <span class=\"accent\">Latin America</span>."
+  ],
+  [
+   "Cargando los sitios mineros.",
+   "Loading the mining sites."
+  ],
+  [
+   "Explorar el mapa",
+   "Explore the map"
+  ],
+  [
+   "Elegir un mineral",
+   "Choose a mineral"
+  ],
+  [
+   "Elige qué mineral buscas.",
+   "Choose the mineral you need."
+  ],
+  [
+   "Un mineral entra si está en la lista crítica de Estados Unidos (2025), la Unión Europea (2023) o India (2023). El número indica cuántos sitios hay.",
+   "A mineral is included if it is on the critical list of the United States (2025), the European Union (2023) or India (2023). The number shows how many sites there are."
+  ],
+  [
+   "aria-label=\"Lista de minerales críticos\"",
+   "aria-label=\"Critical minerals list\""
+  ],
+  [
+   ">Todas las listas<",
+   ">All lists<"
+  ],
+  [
+   ">EE. UU.<",
+   ">US<"
+  ],
+  [
+   ">UE<",
+   ">EU<"
+  ],
+  [
+   "Quitar minerales",
+   "Clear minerals"
+  ],
+  [
+   "Cada sitio, con su empresa y su contacto.",
+   "Every site, with its company and contact."
+  ],
+  [
+   "Toca un punto para ver quién opera, qué produce y el canal más directo que encontramos. Cada canal enlaza a la página donde confirmarlo.",
+   "Select a dot to see who operates it, what it produces and the most direct channel we found. Each channel links to the page where you can confirm it."
+  ],
+  [
+   "aria-label=\"Filtrar sitios\"",
+   "aria-label=\"Filter sites\""
+  ],
+  [
+   "<span class=\"sr\">Buscar</span>",
+   "<span class=\"sr\">Search</span>"
+  ],
+  [
+   "Buscar mina, empresa o lugar",
+   "Search mine, company or place"
+  ],
+  [
+   "<span class=\"sr\">País</span>",
+   "<span class=\"sr\">Country</span>"
+  ],
+  [
+   "Todos los países",
+   "All countries"
+  ],
+  [
+   "<span class=\"sr\">Mineral</span>",
+   "<span class=\"sr\">Mineral</span>"
+  ],
+  [
+   "Todos los minerales",
+   "All minerals"
+  ],
+  [
+   "<span class=\"sr\">Tipo</span>",
+   "<span class=\"sr\">Type</span>"
+  ],
+  [
+   "Minas y plantas",
+   "Mines and plants"
+  ],
+  [
+   "<option value=\"Mina\">Mina</option><option value=\"Planta\">Planta</option>",
+   "<option value=\"Mina\">Mine</option><option value=\"Planta\">Plant</option>"
+  ],
+  [
+   "<span class=\"sr\">Contacto</span>",
+   "<span class=\"sr\">Contact</span>"
+  ],
+  [
+   "Todo nivel de contacto",
+   "Any contact level"
+  ],
+  [
+   "Con canal de área",
+   "With a department channel"
+  ],
+  [
+   ">Con correo</option>",
+   ">With email</option>"
+  ],
+  [
+   "Con algún contacto",
+   "With any contact"
+  ],
+  [
+   "Sin contacto todavía",
+   "No contact yet"
+  ],
+  [
+   "<span class=\"sr\">Seguimiento</span>",
+   "<span class=\"sr\">Tracking</span>"
+  ],
+  [
+   "Todo seguimiento",
+   "Any tracking stage"
+  ],
+  [
+   "Limpiar filtros",
+   "Clear filters"
+  ],
+  [
+   "Mapa interactivo de sitios mineros",
+   "Interactive map of mining sites"
+  ],
+  [
+   "Empresas en este filtro",
+   "Companies in this filter"
+  ],
+  [
+   "Descargar esta selección</button>",
+   "Download this selection</button>"
+  ],
+  [
+   "<th scope=\"col\">Empresa</th><th scope=\"col\">País</th><th scope=\"col\">Minerales</th><th scope=\"col\">Sitios</th><th scope=\"col\">Contacto más directo</th>",
+   "<th scope=\"col\">Company</th><th scope=\"col\">Country</th><th scope=\"col\">Minerals</th><th scope=\"col\">Sites</th><th scope=\"col\">Most direct contact</th>"
+  ],
+  [
+   "Mostrar más empresas",
+   "Show more companies"
+  ],
+  [
+   "Qué cubre y qué falta.",
+   "What it covers and what is missing."
+  ],
+  [
+   "Esta base no contiene todas las mineras. Reúne lo que publican dos servicios geológicos y mineros; la pequeña minería y muchas cooperativas todavía no aparecen.",
+   "This database does not contain every mining company. It brings together what two geological and mining agencies publish; small-scale mining and many cooperatives are not here yet."
+  ],
+  [
+   "<th scope=\"col\">País</th><th scope=\"col\">Sitios</th><th scope=\"col\">Empresas</th><th scope=\"col\">Contacto buscado</th><th scope=\"col\">Con contacto</th><th scope=\"col\">Con correo</th>",
+   "<th scope=\"col\">Country</th><th scope=\"col\">Sites</th><th scope=\"col\">Companies</th><th scope=\"col\">Contact searched</th><th scope=\"col\">With contact</th><th scope=\"col\">With email</th>"
+  ],
+  [
+   "Precisión de la ubicación",
+   "Location accuracy"
+  ],
+  [
+   "Lo que todavía falta",
+   "What is still missing"
+  ],
+  [
+   "Llévate los datos.",
+   "Take the data with you."
+  ],
+  [
+   "minerales_criticos_empresas.csv",
+   "critical_minerals_companies.csv"
+  ],
+  [
+   "minerales_criticos_sitios.csv",
+   "critical_minerals_sites.csv"
+  ],
+  [
+   "minerales_criticos_sitios.geojson",
+   "critical_minerals_sites.geojson"
+  ],
+  [
+   "minerales_criticos_sitios.kml",
+   "critical_minerals_sites.kml"
+  ],
+  [
+   "Empresas y contactos",
+   "Companies and contacts"
+  ],
+  [
+   "Una fila por empresa, con la fuente de cada canal.",
+   "One row per company, with the source of each channel."
+  ],
+  [
+   "<strong>Sitios mineros</strong>",
+   "<strong>Mining sites</strong>"
+  ],
+  [
+   "Operador, minerales, ubicación y precisión.",
+   "Operator, minerals, location and accuracy."
+  ],
+  [
+   "Para SIG",
+   "For GIS"
+  ],
+  [
+   "QGIS, ArcGIS y mapas web.",
+   "QGIS, ArcGIS and web maps."
+  ],
+  [
+   "Los mismos sitios, por país.",
+   "The same sites, by country."
+  ],
+  [
+   "<summary>Fuentes</summary>",
+   "<summary>Sources</summary>"
+  ],
+  [
+   "Cómo se arma un contacto",
+   "How a contact is put together"
+  ],
+  [
+   "Solo se publican canales de la empresa: sitio, central, correos de área y formularios. No se incluyen personas ni correos deducidos por patrón. Los canales se leyeron en resultados de un buscador el 22 de diciembre de 2026, sin abrir cada página: el enlace lleva a la que mejor corresponde. Nadie los ha probado todavía; confírmalos antes de una campaña.",
+   "Only company channels are published: website, switchboard, department emails and forms. People and emails guessed from a pattern are not included. The channels were read in search engine results on 22 December 2026, without opening each page: the link goes to the best match. Nobody has tested them yet; confirm them before a campaign."
+  ],
+  [
+   "<summary>Tu seguimiento</summary>",
+   "<summary>Your tracking</summary>"
+  ],
+  [
+   "El estado y las notas que escribas en una ficha se guardan solo en este navegador. Usa «Descargar esta selección» para respaldarlos.",
+   "The stage and notes you write on a site are saved only in this browser. Use “Download this selection” to back them up."
+  ]
+ ],
+ "notas": {
+  "AR-aluar-aluminio-argentino-i": "The contact page has separate forms by department, including Suppliers.",
+  "AR-ar-zinc": "Compañía Minera Aguilar and AR Zinc passed from Glencore to Grupo Integra.",
+  "AR-fluorita-cordoba": "The site publishes the phones as '3514517353-4513661'; they appear to be two numbers.",
+  "AR-sales-jujuy": "Rio Tinto is listed as the operator of Olaroz. Its South America local purchasing page only publishes the email for the Rincon project (rincon.proveedores@riotinto.com); we could not confirm that it serves Olaroz, so it is not listed as a channel.",
+  "AR-altiplano": "Rio Tinto subsidiary. We found no channel of its own; the purchasing email Rio Tinto publishes belongs to the Rincon project and we could not confirm that it serves Fénix.",
+  "AR-eramet-tsingshan-holding-joint-venture": "Operates as Eramine Sudamérica (Eramet).",
+  "AR-liex": "Zijin Mining subsidiary. The contact page has an email, but the search result showed it hidden.",
+  "AR-andina-sol": "Barrick's page shows the email 'comunicacione@veladero.com', which looks like a typo; it is not listed as a channel.",
+  "AR-newmont": "The Buenos Aires phone number appears incomplete in the search result and was left out.",
+  "AR-santa-cruz": "The email is the general one of the parent company, Hochschild Mining (UK), not of the Argentine subsidiary.",
+  "AR-yacimientos-mineros-agua-dionisio": "pliegos@ymad.com.ar is the email given for tenders.",
+  "AR-hanaq-group": "Addresses differ: the contact page gives Sarmiento 447, Salta; the 2026 profile gives Av. Belgrano 498.",
+  "AR-patagonia-gold-fomicuz-joint-venture": "Channels belong to Patagonia Gold, not Fomicruz.",
+  "AR-cerrado-gold": "Operates Minera Don Nicolás. The Buenos Aires phone number comes from a third-party compendium and is not confirmed on the company's site.",
+  "BO-amg-raptor-joint-venture": "No verifiable channels. A German directory indicates that Amalgamated Gold and Silver Inc. is no longer listed on a stock exchange.",
+  "BO-unificada": "Data from a state exporter registry, with no official site to confirm it; it may be out of date. Another directory shows the phone as (+591) 2423131.",
+  "BO-fundestano-oruro": "No verifiable channels; only historical mentions appear and we could not confirm whether it still operates.",
+  "BO-metalurgica-vinto": "Phone read in a 2018 audit report published on the official site (listed with an extension); it may be out of date. The contact page (vinto.gob.bo/?page_id=694) showed no details in the search results.",
+  "BO-bernal-hermanos": "Data from a third-party directory; no official site to confirm it.",
+  "BO-pan-american-silver": "The email is the general one of the parent company in Vancouver.",
+  "BO-paititi": "The site and phone 416 369 1629 belong to the parent company, Orvana Minerals (Toronto). The Santa Cruz details come from a third-party directory.",
+  "BO-corocobre": "No channels of its own. USGS (2016) describes Coro Coro as owned by Korea Resource Corp. and COMIBOL through Corocobre; contact via COMIBOL. The state-owned Empresa Minera Corocoro is a different entity.",
+  "BO-comibol-smi-joint-venture": "Bolívar and Porco belong to the Illapa joint operation between Santacruz Silver and COMIBOL; the channel belongs to the parent, Santacruz. For the operation in Bolivia, see also Sinchi Wayra.",
+  "BO-colquiri": "Phone numbers differ between official documents: (591-2) 2126152 is from 2022 and 22136245 from 2024.",
+  "BO-sinchi-wayra": "Subsidiary of Santacruz Silver Mining Ltd.",
+  "BO-san-cristobal": "The suppliers page links to a supplier and contractor portal and to public tenders.",
+  "BO-santa-lucia": "Address from a business directory; the legal name matches, but the link to the mine is not confirmed.",
+  "BO-yacimientos-litio-bolivianos": "Another page on the same site publishes info@ylb.gob.bo as the general email; we could not determine which one is current.",
+  "BO-inti-raymi": "Address taken from a business directory; no phone, email or official site was found.",
+  "BO-manquiri": "The andeanpm.com site and emails belong to the parent, Andean Precious Metals; the Manquiri email is for the environmental department.",
+  "BO-barrosquira": "Data from a third-party directory. According to COMIBOL, Caracoles became its own production unit in 2007, so this company may no longer operate the mine.",
+  "BO-himalaya": "The mine reverted to the State in 2013 and was assigned to Cooperativa Minera Cerro Negro; this company is no longer listed as operator. The directory gives it the same details as Barrosquira.",
+  "BR-brasileira-aluminio": "The site also has a Supplier Registration section.",
+  "BR-caraiba": "Operates as Ero Brasil Caraíba (Ero Copper). The email is the general one of the parent company; no reliable phone number in Brazil was found.",
+  "BR-anglo-american-niquel-brasil": "In February 2025 Anglo American agreed to sell its nickel business in Brazil to MMG; we found no confirmation of closing.",
+  "GT-minas-guatemala": "No verifiable channels. A secondary guide lists its Clavito and Torlon mines as inactive.",
+  "GT-pan-american-silver": "Escobal is on care and maintenance, with its licence suspended pending the consultation. The emails belong to the parent company.",
+  "HN-american-pacific-honduras": "Ascendant Resources sold the company to Kirungu Corporation in April 2020. A third-party listing gives kirungu.com as its site, unconfirmed; no current channels were found.",
+  "PA-panama": "The mine is under a Preservation and Safe Management Plan. Purchases are announced as Expressions of Interest on cobrepanama.com.",
+  "CL-sqm-salar": "Corporate channels of the parent company, SQM. The supplier portal is at sqm.com/en/portal-proveedores.",
+  "CL-corporacion-nacional-cobre": "The procurement help desk is also listed with the email portalcompras@codelco.cl in codelco.com search results, but the exact page could not be identified.",
+  "CL-sierra-gorda-m": "Phone and email taken from the 2022 sustainability report; the email is for the communications department.",
+  "CL-antofagasta-minerals": "The info@ email belongs to the registered office of the parent company (Antofagasta plc) in London.",
+  "CL-candelaria": "In 2026 Lundin Mining launched a local supplier portal for Candelaria and Caserones.",
+  "CL-dona-ines-collahuasi": "The supplier email is for questions about access to the payments portal, not for commercial offers.",
+  "CL-lundin-mining": "Corporate channels (Toronto) taken from an old technical report; no phone or email was found for the operation in Chile.",
+  "CL-teck-quebrada-blanca": "The phone belongs to Teck Resources Chile Limitada in Santiago; the numbers for the Iquique office differ between versions of the page and were left out.",
+  "CL-anglo-american-sur": "The emails appear hidden in the search results, so they are not included.",
+  "CL-carmen-andacollo": "The phone 56 2 2 4645700 and the Las Condes address belong to Teck's Santiago office. Teck has a local supplier network with Corfo in Andacollo.",
+  "CL-cerro-colorado": "Contact for BHP's corporate office in Santiago. BHP has started early works to reopen the mine.",
+  "CL-lomas-bayas": "The communications email comes from the 2021 sustainability report, hosted on a third-party site.",
+  "CL-mantos-blancos": "Capstone Copper operation; the email is the parent company's corporate address (investors and communications).",
+  "CL-escondida": "New and existing suppliers manage their profile on BHP's GCMS platform.",
+  "CL-spence": "Contact for BHP's corporate office in Santiago. Supplier registration is handled on BHP's suppliers page.",
+  "CL-complejo-metalurgico-altonorte": "The supplier phone handles invoice questions, Monday to Friday from 16:00 to 17:00. The general phone in the 2021 report (+56 2 2628100) was left out because it looks incomplete or has the wrong area code.",
+  "CL-nacional-mineria": "The search results (enami.cl and guiaminera.cl) show these details, but the exact page for each could not be identified: Copiapó, Colipí 260, (56-52) 2536199, oficinadepartes@enami.cl; Santiago, Mac Iver 459, (56-2) 2435 5000, info@enami.cl. Several of the sources date from 2009 to 2015: confirm on the \"Dónde Estamos\" page. Not to be confused with ENAMI EP of Ecuador.",
+  "CL-pacifico-sur": "The Santiago Court of Appeals upheld a fine and the obligation to provide closure guarantees for El Toqui.",
+  "CL-albemarle": "The supplier email is for accounts payable (invoicing), not purchasing.",
+  "CL-lumina-copper-chile": "The supplier email is for payment questions. Pages on caserones.cl also list the phone (56 2) 2628 5000 and the community email informaciones@caserones.cl, but the exact page could not be identified.",
+  "CL-molyb": "Phone taken from a third-party directory, not confirmed on the official site.",
+  "CL-guano-rojo": "Official site found, but no phone, email or address in the search results.",
+  "CL-mantos-oro": "Channels of the parent company, Kinross Chile. Proveedores.Chile is for invoicing; Administracion.Proveedores is for guarantee documents.",
+  "CL-meridian": "Subsidiary of Pan American Silver, which owns 100% of El Peñón through Minera Meridian Limitada. The Santiago office is listed under Minera Yamana Chile SpA and the email is the parent company's general address.",
+  "CL-florida": "Phone and address belong to Pan American Silver's office in Chile (Minera Yamana Chile SpA); the emails are corporate ones in Vancouver.",
+  "CO-atico-mineral-roble-joint-venture": "Channels of the parent company, Atico Mining; the email comes from a 2022 press fact sheet.",
+  "CO-cerro-matoso": "South32 sold Cerro Matoso to CoreX Holding (closed in December 2025). The email belongs to the supplier portal hosted on South32's domain and may have stopped working.",
+  "CO-fostatos-huila": "The email only receives electronic invoices from suppliers and is not for commercial contact. The correct name is Fosfatos del Huila.",
+  "CU-moa-nickel": "Channels of Sherritt, 50% partner in the Moa joint venture. Sherritt reported that it suspended its direct participation in activities in Cuba as of 7 May 2026.",
+  "MX-united-states-antimony": "Corporate contact in the US; none was found for the Madero smelter in Coahuila.",
+  "MX-buenavista-cobre": "Channels of the parent company (Grupo México / Southern Copper); no channel of this subsidiary was found.",
+  "MX-mexicana-cobre": "Channels of the parent company (Grupo México / Southern Copper); no channel of this subsidiary was found.",
+  "MX-metalurgica-boleo-p-i": "The details come from a 2023 industry directory; a news outlet reported that the mine is for sale.",
+  "MX-sierra-metals": "Alpayana completed its purchase of Sierra Metals in August 2025; the contacts may have changed.",
+  "MX-gold-resource": "A subsidiary of Goldgroup Mining since 17 July 2026; the contacts may have changed.",
+  "MX-capstone-copper": "Capstone agreed to sell Cozamin to Luca Mining, with closing expected in the fourth quarter of 2026. The first phone is the mine's.",
+  "MX-cobre-mayo": "Frontera Copper and Kupari announced a sale process for the Piedras Verdes complex.",
+  "MX-parrena": "Channels of the parent company, Industrias Peñoles; no channel of this subsidiary was found.",
+  "MX-maria": "A mining database indicates that Minera Real de Ángeles absorbed Minera María on 1 October 2024; not confirmed by an official source. Channels of the parent company, Minera Frisco.",
+  "MX-red-tiger-mining": "The company announced the end of mining at Luz del Cobre. Only contacts from 2012 were found and they were left out as too old.",
+  "MX-mexichem-fluor": "Operates under the trade name Orbia Fluor & Energy Materials (formerly Koura). The phone belongs to the innovation centre in San Luis Potosí.",
+  "MX-fluorita-mexico": "Subsidiary of Koura (Orbia); the email and the Mexico City office belong to the parent company.",
+  "MX-grafitos-mexicanos": "Asbury's site lists it as \"Graphitos Mexicanos de Asbury\"; confirm that it is the same legal entity.",
+  "MX-industrial-mexico": "Channels of the parent company (Grupo México / Southern Copper); no channel of this subsidiary was found.",
+  "MX-san-francisco-oro": "The first phone belongs to the San Francisco del Oro unit; the rest belong to the parent company, Minera Frisco.",
+  "MX-tayahua": "The first phone belongs to the Tayahua unit; the rest belong to the parent company, Minera Frisco.",
+  "MX-tizapa": "Channels of the parent company, Industrias Peñoles; no channel of this subsidiary was found.",
+  "MX-first-majestic-silver-dowa-mining-joint-venture": "Los Gatos is 70% First Majestic and 30% Dowa Metals & Mining; channels of First Majestic.",
+  "MX-fresnillo-pan-american-silver-joint-venture": "Pan American Silver acquired MAG Silver in September 2025 and with it 44% of Juanicipio; Fresnillo plc holds 56% and is the operator. Channels of the partners.",
+  "MX-primero": "Subsidiary of First Majestic Silver; channels of the parent company.",
+  "MX-mexicana-cienega": "Channels of the parent company, Fresnillo plc; no channel of this subsidiary was found.",
+  "MX-sabinas": "Channels of the parent company, Industrias Peñoles; no channel of this subsidiary was found.",
+  "MX-fortuna-mining": "Fortuna sold the San José mine (Compañía Minera Cuzcatlán) to JRC Ingeniería y Construcción in April 2025; it no longer operates it.",
+  "MX-golden-minerals": "The company sold Velardeña (closed in October 2025) and states that it no longer has an interest in those properties.",
+  "MX-plata-panamericana": "Subsidiary of Pan American Silver; the emails belong to the parent company.",
+  "MX-minas-celestita": "Phone without an area code, taken from an old privacy notice; it should be verified.",
+  "PE-agregados-calcareos": "Holcim bought 100% of the shares of Comacsa.",
+  "PE-nexa-resources-atacocha": "Corporate channels of the Nexa group in Peru; no channels of this company were found. Formerly Compañía Minera Atacocha S.A.A.",
+  "PE-nexa-resources-porvenir": "Corporate channels of the Nexa group in Peru; no channels of this company were found.",
+  "PE-nexa-resources-cajamarquilla": "Corporate channels of the Nexa group in Peru; no channels of this company were found.",
+  "PE-anglo-american-quellaveco": "The supplier email appears in an official guide from 2020; confirm it is current.",
+  "PE-antamina": "The supplier email is for companies already registered; new ones use the portal.",
+  "PE-antapaccay": "Glencore Peru's suppliers page, with enrolment for new Antapaccay suppliers. No current email or phone was found.",
+  "PE-hudbay-peru": "Channels of the parent company in Toronto, from a page that may be out of date; no channels were found for the Peru office.",
+  "PE-las-bambas": "One version of the site lists 478-4444 instead of 418-4444; the latter matches on MMG's site and on the Spanish contact page.",
+  "PE-shouxin-peru": "Only compliance, whistleblowing and recruitment emails were found; they are left out because they are not commercial channels.",
+  "PE-cerro-verde": "Another version of the contact page gives CVE-GSC-Proveedores@fmi.com for suppliers; confirm which one is current.",
+  "PE-minas-buenaventura": "The shareholder services email comes from a 2024 notice to shareholders.",
+  "PE-chungar": "Subsidiary of Volcan Compañía Minera; channel of the parent company. Formerly Empresa Administradora Chungar S.A.C.",
+  "PE-volcan": "Phone and address come from a third-party stock market profile; confirm they are current.",
+  "PE-raura": "According to Mining Data Online, the company came under the control of NFC (China) in early 2026; the contact details may predate the change.",
+  "PE-miski-mayo-r-l": "Pages on the site give different Lima addresses, and the published email uses the domain of Vale, which is not the current owner; both are left out.",
+  "PE-ares": "Subsidiary of Hochschild Mining plc; the email is the parent company's general address.",
+  "PE-shahuindo": "Subsidiary of Pan American Silver; channels of Pan American Silver Peru S.A.C. and of the parent company.",
+  "PE-minsur": "Data from Minsur's 2024 Sustainability Report, hosted on a server outside the minsur.com domain.",
+  "PE-catalina-huanca": "Registered tax address according to a third-party directory; a press notice gives a different office. No official site, phone or email was found.",
+  "PE-brocal": "Data from a third-party stock market profile; the phone matches the switchboard of its parent company, Buenaventura.",
+  "AR-glencore": "Glencore sold its zinc operations in Argentina (Minera Aguilar and AR Zinc) to Grupo Integra. The channels belong to Glencore Pachón (copper).",
+  "AR-alumbrera": "Integrated into Glencore's MARA project (Minera Agua Rica-Alumbrera). The page links to the supplier registry, but it is several years old.",
+  "CL-fosfatos-naturales": "No confirmed contact. Bifox Limited (Australia) publishes its own details, but its brochure attributes the Caldera plant to another company, Fosfatos de Caldera SpA; they are left out because of that doubt.",
+  "CL-rockwood-lithium": "Contacts of Albemarle Limitada, which adopted that name by deed of 1 November 2017 (incorporated in 1980 as Sociedad Chilena de Litio Ltda.). The email is for accounts payable questions.",
+  "CL-cerro-bayo": "The mine closed in 2022 and Andean Silver (Australia) is now restarting it; the channels belong to that parent company. Its ASX announcements cite info@andeansilver.com, but the exact document could not be identified.",
+  "CL-toqui": "The company filed for voluntary liquidation before the 1st Civil Court of Coyhaique; the mine passed to Sociedad Minera Pacífico del Sur.",
+  "CL-cemin": "Not to be confused with cemin.cl, which is a medical centre in Villa Alemana.",
+  "CL-tesoro": "Merged with Minera Esperanza in 2014 to form Minera Centinela (Antofagasta Minerals). The contacts belong to the parent company.",
+  "CL-korea-resources": "The agency in Chile has been listed since 2022 as Korea Mine Rehabilitation and Mineral Resources (KOMIR). We could not confirm that it still holds the Estrellita mine.",
+  "CL-franke": "KGHM sold 100% of SCM Franke to Grupo Minero Las Cenizas in 2022. No current contact was found; only a directory with undated details.",
+  "CL-acf": "Only a support portal with no contact details and a 2015 inspection report with a named person's email appeared; the email was left out. The link with acfnitratos.cl is not confirmed.",
+  "CL-michilla": "Antofagasta plc sold Michilla to Haldeman Mining Company (HMC) in 2016; the channels belong to HMC.",
+  "CL-cesar-b-formas-ortiz": "Operates as Minera Formas (phosphates). Data from a business directory, not confirmed on the official site; no reference to Chañaral was found.",
+  "CL-capacho-viejo": "No verifiable institutional channel. The company is seeking environmental approval to restart its operation in Tocopilla (2026).",
+  "CL-glencore": "Glencore sold Punitaqui (Minera Altos de Punitaqui) to Xiana Mining in 2018. The email is for communications at its Lomas Bayas subsidiary (2021 report).",
+  "CL-bahia-inglesa": "No results under this company's name. Bifox is developing the Selaqueos phosphate project in Bahía Inglesa, but we could not confirm that it is the same owner.",
+  "GT-quetzal": "No results about the company. Quetzal Copper Corp. (Canada) has a similar name, with no proven link.",
+  "GT-goldcorp": "Goldcorp combined with Newmont in April 2019; the channels belong to Newmont. Production at Marlin ended in May 2017.",
+  "PE-milpo": "Milpo was renamed Nexa Resources Perú. The Chapi mine was sold to Quilla Resources, so these channels no longer correspond to that mine.",
+  "PE-doe-run-peru-r-l": "Company in liquidation; sources disagree on who the current liquidator is. No contact channels were found.",
+  "PE-condestable": "On 30 January 2026 Rio2 completed the purchase of 99.1% of Condestable from Southern Peaks Mining. No channels were found for it or for Rio2; those of the former owner are left out.",
+  "PE-casapalca": "Compañía Minera Casapalca was renamed Alpayana at the end of 2019.",
+  "PE-los-quenuales": "Now part of the Alpayana group; its supplier portal covers Yauliyacu and Iscaycruz.",
+  "PE-malaga": "In May 2013 Malaga warned that it might sell its Peruvian assets because of financial problems; neither the current owner nor current channels were identified.",
+  "PE-southern-peaks-mining-lp": "Sold its 99.1% stake in Condestable to Rio2 in January 2026; the channels may predate the sale.",
+  "PE-corona": "A stock market profile lists another phone, 51 1610 1200; confirm which one is current.",
+  "BR-ferro-ligas-bahia-ferbasa": "3404-3000 is the corporate switchboard; 3529-5800 is mining.",
+  "BR-amg-brasil": "3322-3012 is Minerais Críticos (Nazareno); 3379-3500 is Materiais Especiais (São João del-Rei).",
+  "BR-mosaic-fertilizantes-p-k": "Service centre published in a guide for suppliers.",
+  "BR-caldense": "Phone taken from a third-party CNPJ listing; not confirmed on a company channel.",
+  "BR-cooperativa-produtores-estanho-brasil-coopertin": "Only the address in the CNPJ registry was found; no phone, email or site.",
+  "BR-curimbaba": "Details published on the site of Elfusa, a company in the same group.",
+  "CO-zijin-mining": "The local subsidiary is Zijin-Continental Gold. The tenders email comes from a call that has already closed; contactzj@ belongs to the parent company in China."
+ }
+}
