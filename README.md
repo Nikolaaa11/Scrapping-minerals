@@ -33,6 +33,12 @@ python3 scripts/publicar.py
 
 `scripts/datos.py` rehace los sitios. Necesita además `cities500.json` (GeoNames) y las divisiones de primer nivel de Natural Earth.
 
+## Materiales y ficha
+
+`web/data/materiales.json` tiene 11 familias de materiales en español e inglés. La ficha se arma en el navegador: no se envía ni se guarda nada.
+
+Los filtros quedan en la dirección, por ejemplo `/?mineral=Plomo&pais=Bolivia`, para compartir una vista. Los valores van siempre en español.
+
 ## Reglas
 
 - Solo canales de la empresa. Sin personas, correos nominales ni correos deducidos por patrón.

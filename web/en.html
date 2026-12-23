@@ -18,7 +18,7 @@
   <header class="nav">
     <a class="nav__brand" href="#inicio"><span class="marca"><img src="assets/favicon.svg" alt="" style="width:30px" width="30" height="30">Critical minerals</span></a>
     <nav class="nav__links" aria-label="Sections">
-      <a href="#minerales">Minerals</a><a href="#mapa">Map</a><a href="#cobertura">Coverage</a><a href="#datos">Data</a>
+      <a href="#minerales">Minerals</a><a href="#mapa">Map</a><a href="#materiales">Materials</a><a href="#cobertura">Coverage</a><a href="#datos">Data</a>
     </nav>
     <nav class="idioma" aria-label="Language"><a href="/" lang="es" hreflang="es" title="Español">ES</a><a href="/en" lang="en" hreflang="en" aria-current="true">EN</a></nav>
     <a class="btn btn--sm" href="#datos">Download</a>
@@ -70,7 +70,26 @@
       </div>
     </section>
 
-    <section class="section section--mist" id="cobertura" aria-labelledby="t-cob">
+    <section class="section section--mist" id="materiales" aria-labelledby="t-mat">
+      <header class="section__head"><h2 id="t-mat" class="display h2">What material do you have to sell.</h2>
+        <p class="section__lede">Concentrates, slags, dusts, sludges and scrap with recoverable metals. Choose yours and complete the data sheet a refinery needs to assess it.</p></header>
+      <div class="ofrecer">
+        <div>
+          <label class="field field--metal"><span class="sr">Metal it contains</span><select id="mt-metal"><option value="">All metals</option></select></label>
+          <div id="mt-grupos" class="grupos"></div>
+        </div>
+        <form class="card ofrecer__ficha" id="mt-ficha" aria-labelledby="t-ficha">
+          <h3 id="t-ficha">Material data sheet</h3>
+          <p class="ofrecer__nota">Nothing is sent or saved here. Copy the sheet and send it to your buyer with the assay and photographs.</p>
+          <div class="ofrecer__campos" id="mt-campos"></div>
+          <div class="ofrecer__acciones"><button class="btn btn--sm" type="submit">Copy sheet</button><button class="btn btn--ghost btn--sm" type="button" id="mt-wa">Send by WhatsApp</button><button class="linkbtn" type="button" id="mt-txt">Download sheet</button></div>
+          <p class="ofrecer__aviso" id="mt-aviso" role="status"></p>
+        </form>
+      </div>
+      <p class="ofrecer__pie">This list is not an offer to buy. Each lot depends on its assay, its impurities and the permits of the countries of origin and destination. Many dusts, sludges and slags are hazardous waste and cannot leave without authorisation.</p>
+    </section>
+
+    <section class="section" id="cobertura" aria-labelledby="t-cob">
       <header class="section__head"><h2 id="t-cob" class="display h2">What it covers and what is missing.</h2>
         <p class="section__lede">This database does not contain every mining company. It brings together what two geological and mining agencies publish; small-scale mining and many cooperatives are not here yet.</p></header>
       <div class="card card--flush"><div class="table-scroll" style="margin:0;border:0;max-height:none"><table class="table cob"><thead><tr><th scope="col">Country</th><th scope="col">Sites</th><th scope="col">Companies</th><th scope="col">Contact searched</th><th scope="col">With contact</th><th scope="col">With email</th></tr></thead><tbody id="cob"></tbody></table></div></div>
@@ -80,7 +99,7 @@
       </div>
     </section>
 
-    <section class="section" id="datos" aria-labelledby="t-datos">
+    <section class="section section--mist" id="datos" aria-labelledby="t-datos">
       <header class="section__head"><h2 id="t-datos" class="display h2">Take the data with you.</h2></header>
       <ul class="downloads">
         <li><a class="dl" href="downloads/critical_minerals_companies.csv" download><span class="dl__ext mono">CSV</span><strong>Companies and contacts</strong><em>One row per company, with the source of each channel.</em></a></li>
@@ -98,5 +117,6 @@
   <script src="assets/vendor/maplibre-gl.js"></script>
   <script src="assets/js/en.js"></script>
   <script src="assets/js/app.js"></script>
+  <script src="assets/js/materiales.js"></script>
 </body>
 </html>

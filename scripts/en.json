@@ -166,7 +166,33 @@
   "Localidades: GeoNames (CC BY 4.0)": "Places: GeoNames (CC BY 4.0)",
   "Límites: Natural Earth": "Boundaries: Natural Earth",
   "Datos al {0}. Los límites del mapa son referenciales. Verifica cada contacto antes de usarlo.": "Data as of {0}. Map boundaries are for reference only. Verify each contact before using it.",
-  "Los catastros mineros de Chile, Bolivia, Perú y Argentina no están incluidos.": "The mining registries of Chile, Bolivia, Peru and Argentina are not included."
+  "Los catastros mineros de Chile, Bolivia, Perú y Argentina no están incluidos.": "The mining registries of Chile, Bolivia, Peru and Argentina are not included.",
+  "Material": "Material",
+  "Proceso que lo genera": "Process that generates it",
+  "Laboratorio y fecha del ensaye": "Assay laboratory and date",
+  "Plata y oro, g/t": "Silver and gold, g/t",
+  "Otros metales, %": "Other metals, %",
+  "Azufre, arsénico, mercurio, cadmio y cloro": "Sulphur, arsenic, mercury, cadmium and chlorine",
+  "Humedad, %": "Moisture, %",
+  "Stock hoy, toneladas": "Stock today, tonnes",
+  "Producción mensual, toneladas": "Monthly output, tonnes",
+  "Ubicación y dueño del material": "Location and owner of the material",
+  "Envase y forma de carga": "Packaging and loading",
+  "Precio o pago esperado": "Expected price or payables",
+  "Permisos y hoja de seguridad": "Permits and safety data sheet",
+  "Sin completar": "Not provided",
+  "Ficha copiada. Ya puedes pegarla en un correo o mensaje.": "Sheet copied. You can now paste it into an email or message.",
+  "No se pudo copiar. Usa «Descargar ficha».": "Could not copy. Use “Download sheet”.",
+  "Escribe o elige primero el material.": "Enter or choose the material first.",
+  "Ver minas": "See mines",
+  "{0} materiales": "{0} materials",
+  "1 material": "1 material",
+  "Ver en el mapa quién produce {0}": "See on the map who produces {0}",
+  "No se pudo cargar la lista de materiales. Recarga la página para intentarlo de nuevo.": "The list of materials could not be loaded. Reload the page to try again.",
+  "Oro": "Gold",
+  "Platino": "Platinum",
+  "Paladio": "Palladium",
+  "Rodio": "Rhodium"
  },
  "html": [
   [
@@ -194,8 +220,8 @@
    "aria-label=\"Sections\""
   ],
   [
-   "<a href=\"#minerales\">Minerales</a><a href=\"#mapa\">Mapa</a><a href=\"#cobertura\">Cobertura</a><a href=\"#datos\">Datos</a>",
-   "<a href=\"#minerales\">Minerals</a><a href=\"#mapa\">Map</a><a href=\"#cobertura\">Coverage</a><a href=\"#datos\">Data</a>"
+   "<a href=\"#minerales\">Minerales</a><a href=\"#mapa\">Mapa</a><a href=\"#materiales\">Materiales</a><a href=\"#cobertura\">Cobertura</a><a href=\"#datos\">Datos</a>",
+   "<a href=\"#minerales\">Minerals</a><a href=\"#mapa\">Map</a><a href=\"#materiales\">Materials</a><a href=\"#cobertura\">Coverage</a><a href=\"#datos\">Data</a>"
   ],
   [
    "aria-label=\"Idioma\"",
@@ -444,6 +470,46 @@
   [
    "El estado y las notas que escribas en una ficha se guardan solo en este navegador. Usa «Descargar esta selección» para respaldarlos.",
    "The stage and notes you write on a site are saved only in this browser. Use “Download this selection” to back them up."
+  ],
+  [
+   "Qué material tienes para vender.",
+   "What material do you have to sell."
+  ],
+  [
+   "Concentrados, escorias, polvos, lodos y chatarra con metales recuperables. Elige el tuyo y completa la ficha que pide una refinería para evaluarlo.",
+   "Concentrates, slags, dusts, sludges and scrap with recoverable metals. Choose yours and complete the data sheet a refinery needs to assess it."
+  ],
+  [
+   "Metal que contiene",
+   "Metal it contains"
+  ],
+  [
+   "Todos los metales",
+   "All metals"
+  ],
+  [
+   "Ficha del material",
+   "Material data sheet"
+  ],
+  [
+   "Nada se envía ni se guarda aquí. Copia la ficha y mándala a tu comprador con el ensaye y las fotos.",
+   "Nothing is sent or saved here. Copy the sheet and send it to your buyer with the assay and photographs."
+  ],
+  [
+   ">Copiar ficha<",
+   ">Copy sheet<"
+  ],
+  [
+   "Enviar por WhatsApp",
+   "Send by WhatsApp"
+  ],
+  [
+   ">Descargar ficha<",
+   ">Download sheet<"
+  ],
+  [
+   "Esta lista no es una oferta de compra. Cada lote depende de su ensaye, sus impurezas y los permisos del país de origen y de destino. Muchos polvos, lodos y escorias son residuos peligrosos y no pueden salir sin autorización.",
+   "This list is not an offer to buy. Each lot depends on its assay, its impurities and the permits of the countries of origin and destination. Many dusts, sludges and slags are hazardous waste and cannot leave without authorisation."
   ]
  ],
  "notas": {

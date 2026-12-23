@@ -66,6 +66,19 @@
     $('#filtros').addEventListener('submit', (ev) => ev.preventDefault());
     $('#filtros').addEventListener('reset', () => { Object.assign(F, { q: '', pais: '', tipo: '', niv: '', seg: '', lista: '' }); F.min.clear(); document.querySelectorAll('#f-lista button').forEach((b) => b.setAttribute('aria-checked', b.dataset.v === '')); elementos(); aplicar(true); });
 
+    // ---------- filtro en la dirección, para compartir la vista
+    const url = new URLSearchParams(location.search), PARAM = { pais: '#f-pais', tipo: '#f-tipo', q: '#f-q' };
+    Object.entries(PARAM).forEach(([k, s]) => { const v = url.get(k); if (!v) return; $(s).value = v; F[k] = $(s).value; });
+    (url.get('mineral') || '').split(',').forEach((m) => { if (cuenta[m]) F.min.add(m); });
+    $('#f-min').value = F.min.size === 1 ? [...F.min][0] : '';
+    function direccion() {
+      const p = new URLSearchParams(); if (F.min.size) p.set('mineral', [...F.min].join(',')); Object.keys(PARAM).forEach((k) => { if (F[k]) p.set(k, F[k]); });
+      const q = p.toString().replace(/%2C/g, ',');
+      try { history.replaceState(null, '', location.pathname + (q ? '?' + q : '') + location.hash); } catch (e) { /* el navegador limita los cambios seguidos */ }
+    }
+    document.addEventListener('filtrar-minerales', (ev) => { $('#filtros').reset(); ev.detail.forEach((x) => { const m = mins.find((k) => SIMB[k] === x); if (m) F.min.add(m); }); $('#f-min').value = F.min.size === 1 ? [...F.min][0] : ''; elementos(); aplicar(true); });
+    document.dispatchEvent(new CustomEvent('minerales-listos', { detail: mins.map((m) => SIMB[m]) }));
+
     // ---------- mapa
     let map = null, listo = false, sel = [], emp = [], tope = 40;
     const fc = (xs) => ({ type: 'FeatureCollection', features: xs.filter((s) => s.lat !== null).map((s) => ({ type: 'Feature', geometry: { type: 'Point', coordinates: [s.lon, s.lat] }, properties: { id: s.id, niv: s.niv, vago: s.precision === 'región' || s.precision === 'localidad' ? 1 : 0 } })) });
@@ -85,7 +98,7 @@
         const tip = $('#tooltip');
         map.on('mousemove', 's', (ev) => { map.getCanvas().style.cursor = 'pointer'; const xs = cerca(ev.point); if (!xs.length) return; tip.innerHTML = xs.length > 1 ? `<b>${t('{0} sitios aquí', xs.length)}</b>` : `<b>${esc(nombre(xs[0]))}</b><br>${esc(xs[0].e ? xs[0].e.nombre : t('Operador no publicado'))}`; tip.hidden = false; tip.style.left = Math.min(ev.originalEvent.clientX + 14, innerWidth - 290) + 'px'; tip.style.top = ev.originalEvent.clientY + 14 + 'px'; });
         map.on('mouseleave', 's', () => { map.getCanvas().style.cursor = ''; tip.hidden = true; });
-        listo = true; aplicar(false);
+        listo = true; aplicar(!!(F.min.size || F.pais || F.q || F.tipo));
       });
     } catch (e) { console.error(e); $('#map').innerHTML = `<p class="vacio">${t('Este navegador no puede mostrar el mapa. La tabla de abajo tiene las mismas empresas.')}</p>`; }
 
@@ -98,7 +111,7 @@
         const p = sel.filter((s) => s.lat !== null);
         if (encuadrar && p.length) { const b = new maplibregl.LngLatBounds(); p.forEach((s) => b.extend([s.lon, s.lat])); map.fitBounds(b, { padding: 50, maxZoom: 8, duration: matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 700 }); }
       }
-      tabla();
+      tabla(); direccion();
     }
     const mejor = (e) => { const c = e.canales.find((x) => x.tipo !== 'direccion'); return c ? canal(c) : e.sitio ? `<a href="${esc(e.sitio)}" target="_blank" rel="noopener">${esc(host(e.sitio))}</a>` : `<span style="color:var(--ink-3)">${t(e.ex ? 'Ya no opera' : e.buscado ? 'No encontrado' : 'Por investigar')}</span>`; };
     const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return u; } };
@@ -157,7 +170,7 @@
     $('#falta').innerHTML = [t('{0} empresas, casi todas de Brasil, aún sin búsqueda de contacto.', fmt(sinB)), t('{0} sitios vienen de datos de 2014 y pueden haber cambiado de dueño o cerrado.', fmt(viejo)), t('Los catastros mineros de Chile, Bolivia, Perú y Argentina no están incluidos.'), t('Los proyectos en exploración, incluidos muchos de litio, no están incluidos.')].map((x) => `<li>${x}</li>`).join('');
     $('#fuentes').innerHTML = [['USGS, Minerals Yearbook 2024, volumen III: tabla de instalaciones', 'https://www.sciencebase.gov/catalog/item/6a8490171ba49b3133cd8055'], ['USGS, Mineral facilities of Latin America and the Caribbean (datos de 2013 a 2015)', 'https://www.sciencebase.gov/catalog/item/5809354ee4b0f497e78f3f02'], ['Agência Nacional de Mineração de Brasil: minas de minerales críticos 2025', 'https://geo.anm.gov.br/arcgis/rest/services/PEM_Minas_MinCriticos2025_v1/MapServer/0'], ['Lista de minerales críticos de EE. UU., 2025', 'https://www.govinfo.gov/content/pkg/FR-2025-11-07/html/2025-19813.htm'], ['Materias primas críticas de la Unión Europea', 'https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/critical-raw-materials_en'], ['Minerales críticos de India, informe de 2023', 'https://mines.gov.in/admin/download/649d4212cceb01688027666.pdf'], ['Localidades: GeoNames (CC BY 4.0)', 'https://www.geonames.org/'], ['Límites: Natural Earth', 'https://www.naturalearthdata.com/']].map(([x, u]) => `<li><a href="${u}" target="_blank" rel="noopener">${t(x)}</a></li>`).join('');
     $('#pie').textContent = t('Datos al {0}. Los límites del mapa son referenciales. Verifica cada contacto antes de usarlo.', new Date(d.corte + 'T12:00').toLocaleDateString(LOC, { day: 'numeric', month: 'long', year: 'numeric' }));
-    document.querySelectorAll('.idioma a').forEach((a) => a.addEventListener('click', () => { if (location.hash) a.hash = location.hash; }));
+    document.querySelectorAll('.idioma a').forEach((a) => a.addEventListener('click', () => { a.search = location.search; if (location.hash) a.hash = location.hash; }));
     vacia(); elementos(); aplicar(false);
   }
 })();
